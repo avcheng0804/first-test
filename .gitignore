@@ -1,0 +1,8 @@
+.env
+.env.*
+auth.json
+credentials.json
+node_modules/
+.opencode/node_modules/
+.DS_Store
+*.log
