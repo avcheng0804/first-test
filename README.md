@@ -24,6 +24,10 @@ The command calls Prospect Finder, Funding Reviewer, and Tracker Reviewer in ord
 
 The recorded first run uses fresh Codex agents in ChatGPT Work Mode, at the Researcher's request. It is not an OpenCode model run. OpenCode loaded the configuration; the Codex run followed the same role instructions and handoffs. The OpenCode permission engine was not enforcing the Codex agents' tool access.
 
+## Current run status
+
+Four source-passed records produced three Adds and one Update in `outputs/proposed-rows.csv`. The consolidated Fundación Biodiversidad record awaits a fresh source check; Craghoppers is held and the government prospect is excluded. Final tracker acceptance remains pending. See `outputs/source-review.md` and `run-note.md`.
+
 ## Privacy and scope
 
 Private people use role labels. Personal contacts, private document links, and employer identifiers are removed. Public funder and recipient organization names and official URLs remain so the evidence can be checked. The mock files are not an export of a live or historical tracker. No live tracker change, funder contact, or Manager approval is part of this run.
