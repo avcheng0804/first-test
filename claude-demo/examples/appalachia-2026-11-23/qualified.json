@@ -1,0 +1,103 @@
+{
+  "run_id": "recorded-appalachia-2026-11-23",
+  "records": [
+    {
+      "id": "P01",
+      "use_case": "APPALACHIA-01",
+      "funder": "Cornell Douglas Foundation",
+      "opportunity": "Existing-funder review",
+      "fit": "Past support includes SkyTruth tools addressing mountaintop removal and fracking. That is relevant funding history for this work.",
+      "support_type": "Historical project support and a separate general operating award",
+      "funding_level": "2022: $150,000 on January 4 for tools\n2022: $175,000 on December 19 for general operating support",
+      "access": "The public policy rejects unsolicited proposals and renewal requests, including from past grantees. Any current grant or invitation must be checked separately in internal records.",
+      "timing": "The cited awards are from 2022. No current public application window was established.",
+      "unknowns": [
+        "Current grant, relationship owner and invitation status are not included in this public sample.",
+        "The new project's budget and funding period are unspecified."
+      ],
+      "relationship": "Public historical awards to SkyTruth. Current private relationship context is absent from this recorded sample.",
+      "action": "Check current grant and relationship records before considering additional support.",
+      "why_review": "The funding precedent is strong. The useful next decision depends on existing relationship context, not a new unsolicited application.",
+      "sources": [
+        {
+          "url": "https://apps.irs.gov/pub/epostcard/cor/651287707_202212_990PF_2023102421773421.pdf",
+          "claim": "Two distinct SkyTruth awards and their separate purposes, dates and amounts.",
+          "checked": "2026-11-23",
+          "locator": "Downloaded 28-page PDF: physical pages 27 and 28, Grant Report pages 1 and 2, SkyTruth rows."
+        },
+        {
+          "url": "https://www.cornelldouglas.org/proposals",
+          "claim": "Current public restrictions on unsolicited proposals, renewals and requests to be considered.",
+          "checked": "2026-11-23",
+          "locator": "Current Proposals"
+        }
+      ]
+    },
+    {
+      "id": "P02",
+      "use_case": "APPALACHIA-01",
+      "funder": "Wallace Genetic Foundation",
+      "opportunity": "Existing-funder review",
+      "fit": "The 2018 Appalachian surface-mining mapping paper acknowledges financial support for SkyTruth-affiliated researchers.",
+      "support_type": "Historical research support; legal grant payee and award restrictions not established by the paper",
+      "funding_level": "Amount and grant term unknown in the cited research disclosure.",
+      "access": "The foundation's public site rejects unsolicited proposals and letters of inquiry. An internal invitation or relationship would need separate evidence.",
+      "timing": "Research published July 25, 2018. No current public deadline established.",
+      "unknowns": [
+        "Current relationship owner and invitation status are not supplied.",
+        "The paper does not name a legal grant payee or amount."
+      ],
+      "relationship": "Historical support is publicly documented. Current private context is absent from this sample.",
+      "action": "Check whether the existing relationship owner has a relevant invitation or next conversation.",
+      "why_review": "A close research precedent can support a relationship discussion, but does not establish a current application route.",
+      "sources": [
+        {
+          "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0197758",
+          "claim": "Wallace financial support to SkyTruth-affiliated authors in the mining-mapping research.",
+          "checked": "2026-11-23",
+          "locator": "Funding statement and author affiliations."
+        },
+        {
+          "url": "https://wallacegenetic.org/",
+          "claim": "Public policy rejects unsolicited proposals and letters of inquiry.",
+          "checked": "2026-11-23",
+          "locator": "History and Philosophy"
+        }
+      ]
+    },
+    {
+      "id": "P03",
+      "use_case": "APPALACHIA-01",
+      "funder": "National Geographic Society",
+      "opportunity": "Monitor for a matching research RFP",
+      "fit": "The CAMRA mine-recovery dataset and public map were supported by an NGS grant, a close match to geospatial recovery analysis for public users.",
+      "support_type": "Historical project support",
+      "funding_level": "CAMRA amount, formal payee and term not stated in the cited announcement. Current amounts depend on each RFP.",
+      "access": "Applications now require a specific RFP and an individual project leader. General project applications are not accepted.",
+      "timing": "CAMRA announcement: May 19, 2021. The page checked November 23, 2026 lists The Human Thread storytelling call due December 1, 2026. Fit for this mining brief was not established.",
+      "unknowns": [
+        "A matching current RFP has not been established.",
+        "An eligible project leader and project budget are not specified.",
+        "The detailed call portal did not return readable requirements."
+      ],
+      "relationship": "Past support to the CAMRA collaboration is public. Current private relationship context is absent from this sample.",
+      "action": "Recheck when NGS announces an RFP that covers mine-recovery analysis and public use of the findings.",
+      "why_review": "The relevant past grant justifies monitoring a specific future scope match. It does not justify preparing for the currently listed storytelling call.",
+      "sources": [
+        {
+          "url": "https://appvoices.org/2021/05/19/new-tool-tracks-reforestation-on-old-surface-mines/",
+          "claim": "The CAMRA dataset and map tool were funded through an NGS grant.",
+          "checked": "2026-11-23",
+          "locator": "Paragraph beginning Funded through a grant."
+        },
+        {
+          "url": "https://www.nationalgeographic.org/explore/grants-investments",
+          "claim": "Current RFP model, individual leader requirements and listed storytelling call.",
+          "checked": "2026-11-23",
+          "locator": "Current opportunities and Our Approach to Grantmaking"
+        }
+      ]
+    }
+  ],
+  "search_limits": "Recorded public-source research and corrections from 23 November 2026. Not a Claude-generated run, complete prospect search, current private context, human source pass or recommendation to contact a funder."
+}

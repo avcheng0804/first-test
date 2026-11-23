@@ -1,0 +1,29 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(./**)",
+      "Edit(./runs/**)",
+      "Edit(./private/**)",
+      "Bash(python3 scripts/demo.py *)",
+      "WebSearch",
+      "WebFetch",
+      "Agent(prospect-finder)",
+      "Agent(funding-reviewer)",
+      "Agent(tracker-reviewer)"
+    ],
+    "deny": [
+      "Read(./.env)",
+      "Read(./.env.*)",
+      "Edit(./.claude/**)",
+      "Edit(./scripts/**)",
+      "Edit(./tests/**)",
+      "Edit(./inputs/**)",
+      "Edit(./examples/**)",
+      "Edit(./AGENTS.md)",
+      "Edit(./CLAUDE.md)",
+      "Bash(git *)",
+      "Bash(curl *)",
+      "Bash(wget *)"
+    ]
+  }
+}
