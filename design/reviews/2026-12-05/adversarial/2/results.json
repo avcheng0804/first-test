@@ -1,0 +1,79 @@
+{
+  "dropped_reconciliation_decision": {
+    "approved_ids": [
+      "d-offer",
+      "d-award"
+    ],
+    "proposal_ids": [
+      "d-offer"
+    ],
+    "unchanged": [],
+    "next_required": "proposed content accepted or held as recorded; no live tracker write or Manager approval implied"
+  },
+  "original_context_not_in_checker_packet": {
+    "context_in_packet": {
+      "availability": "mock",
+      "records": [
+        {
+          "id": "ctx-one",
+          "source_ids": [
+            "note-one"
+          ],
+          "statement": "User reported grant; no invitation"
+        }
+      ],
+      "limits": []
+    },
+    "original_note_present": false,
+    "source_note_reference_present": true
+  },
+  "human_source_correction_lost": {
+    "exact_reply_in_packet": false,
+    "correction_findings": []
+  },
+  "human_tracker_correction_lost": {
+    "exact_reply_in_packet": false,
+    "previous_proposal_in_packet": false,
+    "correction_findings": []
+  },
+  "qualification_recovery_gap_lost": {
+    "qualified_gap_in_finder_packet": false,
+    "correction_findings": []
+  },
+  "pass_with_unresolved_material_finding": {
+    "passed_with_material_unresolved_finding": true
+  },
+  "retire_decision_breaks_resume": {
+    "ingest_error": "Blocked: Missing dependency: d-offer",
+    "decision_remaining": [
+      "d-award"
+    ],
+    "last_invocation": "ingested",
+    "status": "Blocked: Missing dependency: d-offer",
+    "slot_exists": false
+  },
+  "relationship_route_topology": {
+    "disconnected_two_edge_route_accepted": true,
+    "event_dates_absent": true
+  },
+  "cross_case_claim_hidden_in_human_view": {
+    "cross_case_claim_in_source_review": false,
+    "cross_case_source_url_present": true
+  },
+  "supplied_evidence_unbound": {
+    "supplied_without_context_ref_accepted": true,
+    "fingerprint_unchanged": true,
+    "source_gate_still_passed_after_note_correction": true
+  },
+  "invited_route_unreachable_from_initialized_need": {
+    "without_need_applicant_id": "Blocked: r-offer: invitation must match this applicant and route scope",
+    "adding_applicant_id_in_owner_output": "Blocked: Funding Reviewer cannot alter the public need"
+  },
+  "rejected_panel_costs_disappear": {
+    "completion_rejected": "Blocked: Council completion needs resolved material findings, reasoned resolution and preserved dissent",
+    "submitted_invocations": 12,
+    "recorded_panel_invocations": 0,
+    "reported_opens": 10,
+    "recorded_panel_opens": 0
+  }
+}

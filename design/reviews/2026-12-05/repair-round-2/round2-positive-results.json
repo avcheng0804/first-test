@@ -1,0 +1,52 @@
+{
+  "V05_three_call_panel": {
+    "packets": [
+      {
+        "role": "source-checker",
+        "body_present": true,
+        "reports": 12,
+        "from": "7e34c0673ae04225de668d2409265fdce3308c5c1fa21c1d8cb19b500e2de9dd",
+        "current": "7e34c0673ae04225de668d2409265fdce3308c5c1fa21c1d8cb19b500e2de9dd"
+      },
+      {
+        "role": "funding-reviewer",
+        "body_present": true,
+        "reports": 12,
+        "from": "7e34c0673ae04225de668d2409265fdce3308c5c1fa21c1d8cb19b500e2de9dd",
+        "current": "7e34c0673ae04225de668d2409265fdce3308c5c1fa21c1d8cb19b500e2de9dd"
+      },
+      {
+        "role": "source-checker",
+        "body_present": true,
+        "reports": 12,
+        "from": "7e34c0673ae04225de668d2409265fdce3308c5c1fa21c1d8cb19b500e2de9dd",
+        "current": "4834be8af13f2bc7613b6a1c90f3b4f838a34d722c498bffa53839ffb4fdfffc"
+      }
+    ],
+    "original_reports_unchanged": true,
+    "panel_current": true,
+    "source_passes": {
+      "d-offer": true,
+      "d-award": true
+    },
+    "calls": {
+      "panel": 12,
+      "panel_repair": 3
+    }
+  },
+  "V06_hold_resume_with_other_pending_work": {
+    "pending_status": "complete source checks, qualification review, and explicit human evidence decisions for pending decisions",
+    "missing_status": "tracker-reviewer: missing current dispositions for d-award",
+    "held_status": "reviewed held ending; unresolved questions remain with their owners: funding-reviewer: INDEPENDENT_HOLD: resolve exact identity before proceeding. Resume the named owner when the missing evidence or decision is available. No patch acceptance is implied for a hold.",
+    "resumed_status": "all current inputs accounted for: proposed content accepted/held, unchanged records checked, conflicts held as recorded; no live tracker write or Manager approval implied",
+    "accepted": true
+  },
+  "V02_all_targets_verification": {
+    "partial_verification_rejected": "Material correction verification omitted an affected decision",
+    "complete_verification_passed": true,
+    "resolved_versions": {
+      "d-award": "4a016b25fa3bfa59dec89fac08853ea207e81a4784445cd0dd850233a0c1672c",
+      "d-offer": "5c531fe77e0f0ee0ddabcce33f87a25ad810fe8f95be071ed784449fb1fc4ca7"
+    }
+  }
+}

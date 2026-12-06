@@ -1,0 +1,197 @@
+{
+  "date": "2026-12-05",
+  "kind": "custom local council adapted from public council/adversarial principles",
+  "baseline_remote_main": "3696a134238df2e26a589e20b12763a472263cbf",
+  "planned_design_members": 6,
+  "planned_adversarial_members": 4,
+  "host_counted_as_member": false,
+  "fresh_synthesis_each_stage": true,
+  "runtime": "Codex native subagents in Work Mode; no distinct model/provider claim",
+  "evidence_sha256": {
+    "AGENTS.md": "bd35292015a092ca55aeed6b0289060f5a7acff131f92d7545438afe1e59b7fa",
+    "README.md": "3480e08b16c5ff5df78bb97d22069a775ab4f154b41684f5801b6bace0f9b0fe",
+    ".opencode/commands/run.md": "7588534b9dd482f7e084e3d1d6547a99785a9c4d53dd97c41cbb66da3841184f",
+    "design/milestone-2-final.md": "9659f344239ec7b57c5ea44aca437c644399d2c3cd3e23113d2f8ef31a44b8b5",
+    ".opencode/agents/prospect-finder.md": "139b2417c5648ae25933c48ae979e18f6b817bf554e12843724e2dd72a697524",
+    ".opencode/agents/tracker-reviewer.md": "2d4dd18550437ab79d1efd26f1e4f1c3cc6ce43c57ade112c14dd977e18a85c2",
+    ".opencode/agents/funding-reviewer.md": "7b794703a0a303ec2dacdc3161cb6d010bf0702e8904278767cff09fe8bb2546",
+    ".opencode/skills/reconcile-tracker-rows/SKILL.md": "803ea42064a5e3cadc44aa967c7f7fc81849150f8118e1e2557980b44844fb7e",
+    ".opencode/skills/trace-a-comparable-project/SKILL.md": "13be330812eeb57d5cdea428a8276e1ab8105b88b1417dfcd9305ebc4a517025",
+    ".opencode/skills/check-funding-and-access/SKILL.md": "4aac40fa9a1595ade3f0bb8ab18f7e05475d0e99fbf4530677f4d3ffafe81c7e"
+  },
+  "status": "completed and independently verified; release content",
+  "design_members": [
+    {
+      "id": "/root/v2_council_1",
+      "status": "completed",
+      "report": "council/1/response.md",
+      "sha256": "cfe6ffa17c6667d8e5cde931a9ab1b523dcb28e2723679e04daf24da15cf92cd"
+    },
+    {
+      "id": "/root/v2_council_2",
+      "status": "completed",
+      "report": "council/2/response.md",
+      "sha256": "2595f92a094aedbbe3d66c9cdda65bc228983755c1f228f639577666628ef349"
+    },
+    {
+      "id": "/root/v2_council_3",
+      "status": "completed",
+      "report": "council/3/response.md",
+      "sha256": "22d83a8e9920a33b91984a8e4005d306e6b776fccf8b63801d29cf21e728dad4"
+    },
+    {
+      "id": "/root/v2_council_4",
+      "status": "completed",
+      "report": "council/4/response.md",
+      "sha256": "bea36c9b268c643cbb9803edfdace3deb04c9ac60afede1b8ce32857785fc210"
+    },
+    {
+      "id": "/root/v2_council_5",
+      "status": "completed",
+      "report": "council/5/response.md",
+      "sha256": "74203cd0c49e25d7d0cdbfe6b3c2e5c3891bee38f01d24ba3e0a5657b530e2ba"
+    },
+    {
+      "id": "/root/v2_council_6",
+      "status": "completed",
+      "report": "council/6/response.md",
+      "sha256": "69196047cfe0a76348ef7304b3d90be66d2b0b9678b6d49488e887786762c1eb"
+    }
+  ],
+  "evidence_unchanged_after_council": true,
+  "design_synthesis": {
+    "execution_id": "/root/v2_design_synthesis",
+    "status": "completed",
+    "report": "design-synthesis.md"
+  },
+  "implementation_review": {
+    "frozen_files": 51,
+    "unchanged_during_independent_review": true,
+    "baseline_remote_main": "3696a134238df2e26a589e20b12763a472263cbf",
+    "patch": "frozen-implementation.patch.gz",
+    "patch_sha256": "ad49f9c7c6d859558157f444600a1bafbd1605dbcdcb9b07e7e53a8e65850f26",
+    "hash_manifest": "frozen-sha256.json",
+    "members": [
+      {
+        "execution_id": "/root/v2_adversarial_1",
+        "status": "completed",
+        "report": "adversarial/1/response.md",
+        "sha256": "b6a8d61101a37d29d4e0916c1dc48a58a2905949cc5894949cd7ebfabad24846"
+      },
+      {
+        "execution_id": "/root/v2_adversarial_2",
+        "status": "completed",
+        "report": "adversarial/2/response.md",
+        "sha256": "33159a231f637d582f5b64576cff95f46cb2d7d323566d09790aca548cb9aff8"
+      },
+      {
+        "execution_id": "/root/v2_adversarial_3",
+        "status": "completed",
+        "report": "adversarial/3/response.md",
+        "sha256": "76276dd3a436dfeec6af58defde3a1327c7ad9d203e484287637e2d9813b2cbf"
+      },
+      {
+        "execution_id": "/root/v2_adversarial_4",
+        "status": "completed",
+        "report": "adversarial/4/response.md",
+        "sha256": "42843bd666c6e5ee7a4ff469e99f36e98ea1e95d13c2033e72e736dfa8f17b5b"
+      }
+    ]
+  },
+  "adversarial_synthesis": {
+    "execution_id": "/root/v2_adversarial_synthesis",
+    "status": "completed",
+    "report": "adversarial-synthesis.md",
+    "sha256": "bb39ed5dff4b14b12a1d1949a9fd8a15a5896e8b16d098cf2f7259be604b82c7",
+    "verdict": "needs correction",
+    "accepted_findings": [
+      "F01",
+      "F02",
+      "F03",
+      "F04",
+      "F05",
+      "F06",
+      "F07",
+      "F08",
+      "F09",
+      "F10",
+      "F11",
+      "F12"
+    ]
+  },
+  "repair_round_1": {
+    "verifier_execution_id": "/root/v2_repair_verifier",
+    "status": "completed",
+    "report": "repair-round-1/verification.md",
+    "sha256": "fcf3eee78612de16d264b6fd0ff71652240eb83fafd107e41c04b4551abc0786",
+    "frozen_files": 53,
+    "frozen_files_unchanged": true,
+    "tests_passed": 33,
+    "verdict": "not yet ready",
+    "mechanically_closed": [
+      "F01",
+      "F04",
+      "F06",
+      "F07",
+      "F08",
+      "F12"
+    ],
+    "open": [
+      "F02",
+      "F05",
+      "F09",
+      "F11"
+    ],
+    "limited": [
+      "F03",
+      "F10"
+    ],
+    "remaining_defects": [
+      "V01",
+      "V02",
+      "V03",
+      "V04",
+      "V05",
+      "V06"
+    ]
+  },
+  "repair_round_2": {
+    "verifier_execution_id": "/root/v2_repair_verifier",
+    "report": "repair-round-2/verification.md",
+    "sha256": "8a7186db6b923a4cb5bcbe4858260bebaaf42a1ec9256f07f29830f605ab1168",
+    "frozen_files": 54,
+    "frozen_files_unchanged": true,
+    "tests_passed": 41,
+    "preserved_failure_probes_passed": 8,
+    "independent_positive_scenarios_passed": 3,
+    "verdict": "ready for bounded supervised live pilot with stated limits",
+    "accepted_findings_closed": [
+      "F01",
+      "F02",
+      "F03",
+      "F04",
+      "F05",
+      "F06",
+      "F07",
+      "F08",
+      "F09",
+      "F10",
+      "F11",
+      "F12"
+    ],
+    "remaining_defects_closed": [
+      "V01",
+      "V02",
+      "V03",
+      "V04",
+      "V05",
+      "V06"
+    ],
+    "post_verification_status_only_updates": [
+      "design/revision-v2-status.md",
+      "design/revision-v2-review.md",
+      "design/board-v2.md"
+    ],
+    "pre_update_status_files": "repair-round-2/status-before/"
+  }
+}

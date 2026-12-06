@@ -6,3 +6,9 @@ node_modules/
 .opencode/node_modules/
 .DS_Store
 *.log
+
+# Local run state and prepared role packets. Never publish raw private inputs.
+work/
+runs/
+__pycache__/
+*.pyc

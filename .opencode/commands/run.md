@@ -1,16 +1,61 @@
 ---
-description: Run the first funding-research path and pause at each human decision.
+description: Run the revised original funding workflow with fresh checks and two clear human decisions.
 ---
 
-Run the first path for: $ARGUMENTS
+Run this funding task: $ARGUMENTS
 
-Act as the coordinator. Follow AGENTS.md. Use the named agents as separate subagents in order; do not do their research yourself. Send each only its allowed input paths and task. The @ names below identify the agents to invoke with the subagent/task tool, not roles to simulate in one response.
+Act as coordinator. Read AGENTS.md, spec/run-contract-v2.md, config/pilot-v2.json and design/review-protocol-v2.md. Use the helper's documented CLI and output contracts. Invoke real named subagents in fresh contexts; do not simulate their roles in your response. The helper prepares and validates files, not model calls.
 
-1. Show sources/use-case.md and confirm that the Researcher selected this brief. An explicit request to run this named brief is that selection. If the input or scope is missing or differs, stop for the Researcher's choice. Do not invent a use case. Do not reuse an old source pass on new or changed qualified rows.
-2. Invoke @prospect-finder in a fresh context with only the public-safe handbook, its agent instructions, its skill, and sources/use-case.md. It searches public pages and writes drafts/candidates.md. Do not send the design, named-funder evidence, notes, tracker, prior outputs, or acceptance checks. Wait for the completed candidates file before continuing.
-3. Invoke @funding-reviewer with sources/use-case.md, drafts/candidates.md, sources/relationship-notes.md, and sources/public-evidence.md. It opens official sources and writes drafts/qualified.csv. Do not send the tracker. Wait for the completed CSV.
-4. STOP for the Researcher's source check. Show every proposed row, its official URLs, unresolved terms, and Action. Ask the Researcher to open the sources and record pass or specific fixes for each Prospect ID in outputs/source-review.md. A pass means faithful evidence, not eligibility. Do not mark pass yourself or launch the Tracker Reviewer while approval is missing. If the Researcher gives explicit row decisions in chat, record those decisions with attribution and the qualified version reviewed; do not add approvals they did not give.
-5. On the Researcher's reply, hold rows needing fixes. Send those fixes to @funding-reviewer, then return to the source-check stop for the corrected rows. Corrections are manual pauses in this first build. Resume only rows explicitly passed for the current qualified version.
-6. Invoke @tracker-reviewer with drafts/qualified.csv, outputs/source-review.md, sources/tracker-mock-2026-11-21.csv, and sources/relationship-notes.md. It writes outputs/proposed-rows.csv and, if needed, drafts/correction-questions.md. It has no web access and cannot change Action. Return conflicts to the Researcher and Funding Reviewer; corrected rows require a fresh source check.
-7. STOP for the Researcher's final review. Show proposed Add/Update rows, the existing row IDs, what changed, evidence, Action, and held questions. Ask for accept, hold, or correction with a reason. Record only the Researcher's explicit decisions in outputs/review-note.md, with attribution if transcribed from chat. Do not accept a row yourself.
-8. End with the three output paths and the status of held rows. Stop here. The Manager's approval of an inquiry, outreach, and live tracker edits remain outside this run. If the run stops early, report the actual stopping point and existing files; do not manufacture the missing output.
+## 1. Select the need and prepare a new run
+
+An explicit request for a named brief is selection. Do not ask again. If the funding need itself is missing, ask for it. Other missing facts can remain unknown while public discovery begins. Show the need, scope, effort limits, actual available tools, context mode and current stage in plain language.
+
+Use a new run under ignored `work/runs/<unique-id>/`. Do not overwrite any historical source or output. Use `init` with the public brief, dated tracker, capabilities and scoped safe context. Set a known public-safe applicant ID through the supported host input; do not ask a worker to alter the need. Use the supported `context` or `revise-need` command when the person corrects those inputs. For the original example, keep its relationship notes and tracker labeled mock; convert supplied notes to the documented context format without adding facts. Do not import historical source passes into this run. Real private connector ingestion is not implemented here. Do not claim it ran.
+
+Record useful user context in the safe context packet with provenance, even when public research did not rediscover the funder. Do not copy that context into Finder's brief. Check the actual public packet before dispatch. If an input cannot safely be passed, hold that dependent work and state the limit.
+
+## 2. Discover and review coverage
+
+Run `prepare RUN prospect-finder`. Read its dispatch request and invoke @prospect-finder with only its prepared packet path and public-safe instructions. Wait for its output. Record the actual invocation and reported work, then `ingest` it. A missing agent/tool is a blocked stage, not an invitation to impersonate the worker.
+
+Prepare and invoke @coverage-reviewer in a fresh context. It checks the complete public need, ledger and candidate set. Send specific public gaps back to Finder within the configured expansion allowance. Repeat the affected check after correction. Do not use a name quota. Preserve failed searches and coverage limits. Freeze the completed public batch before context joins.
+
+## 3. Add scoped context and qualify
+
+Prepare/invoke/ingest @context-researcher. Use supplied safe notes or mocks plus bounded public professional research. Internal connector searches remain unavailable until implemented. Add user-named funders only under existing-funder review, never as independent discovery.
+
+Then prepare/invoke/ingest @funding-reviewer. It owns the canonical case bundle, all substantive claims, Action and Why Review. It opens official sources and distinguishes verified awards from verified current offers, funder from opportunity from route, and strategy from urgency. It does not receive the tracker.
+
+## 4. Independently check sources and decisions
+
+Prepare/invoke/ingest @source-checker in a new context. Require actual independent opens of decisive sources, including exclusions, with access failures visible. Then prepare/invoke/ingest @qualification-reviewer in another new context to challenge the complete evidence-to-action reasoning and omissions.
+
+Route factual and Action errors to Funding Reviewer, then recheck affected claims and conclusions. Record returned issues with the documented `correct` contract, including the exact relevant human reply or finding, affected version, owner and prior artifact. Route coverage gaps through a separately approved public-only retry request for Finder; never forward the private qualification report. Reopened discovery blocks advancement until coverage and whole-result qualification are current. Respect the shared effort budget and correction limit. Hold unresolved material findings. Do not mark a review complete because an artifact exists or agents agree.
+
+If a runtime council trigger applies, record it and follow design/review-protocol-v2.md before advancement. The council is independent whole-task generation, followed by fresh synthesis and a separate fresh adversarial stage. Do not substitute routine specialist checks for it. Record complete reports, actual invocation IDs, missing seats, disagreement and verified repairs. Record partial or rejected panel attempts and their effort even when the panel cannot complete. Use the documented bounded repair transition for a changed artifact; retain the original reports. Validate the completion receipt; no unsupported clearing of a panel blocker.
+
+## 5. Stop for the Researcher's source decision
+
+Validate and render the current packet. Lead with useful next moves and limits, grouped by funder. Show all outcomes, including holds and scoped exclusions, with decisive links and unknowns. Keep hashes out of the main chat. Point to the readable source-review view and show its key content directly so the person does not need to find local files.
+
+Ask: **After checking these links, do the claims and their limits match? For each funder, choose Evidence matches, Needs correction, or Hold.** Explain once that this concerns the evidence record, not eligibility, tracker insertion or contacting anyone. Do not preselect or suggest an approval reply.
+
+Record only the explicit reply using the `human` event contract, exact displayed scope/revision and attribution. Keep the raw reply unchanged. An exact label can use the shortcut; for ordinary or compound replies record an explicit target/choice mapping, relevant quoted span and reason. Conditional, conflicting or ambiguous statements stay pending. Never convert a prefix into approval. Resolve names to unambiguous decision IDs; ask only if ambiguous. Omitted records stay pending/held. Never claim the person opened links unless they say so. A source correction returns to Funding Reviewer and the affected fresh checks and human gate. Do not advance stale approvals.
+
+## 6. Reconcile passed decisions and check the patches
+
+Prepare @tracker-reviewer for the explicitly passed current subset. It receives the dated snapshot, exact passed decisions and necessary context, with no web. Require exactly one current disposition for every selected decision, then ingest its Add/Update field patches, no-change results and holds. Preserve other valid dispositions across subset runs. Fresh reconciliation checks the whole disposition set even if no patch is proposed. Run deterministic validation and then fresh @reconciliation-reviewer on the actual before/after records.
+
+Return clerical patches to Tracker Reviewer. Return substantive conflicts to Funding Reviewer and renewed dependent source checks and human approval. If a scoped tracker fact is needed as new evidence, preserve its row/date and provenance in a safe attributed context record before qualification; keep the general tracker out of Funding Reviewer input. Preserve Action, Why Review, historical purpose and unrelated fields. Do not compress a prior funded activity into a new access status. Re-run only what changed and what depends on it.
+
+## 7. Stop for final tracker acceptance
+
+Render the proposed changes with funder name, Add/Update, existing row, old/new fields, reason, evidence, next action and retained history. Ask: **Accept this proposed change, hold it, or request a correction?** This is separate from the source decision. It records accepted proposed content; it does not edit the live tracker.
+
+Record only explicit replies, bound to the proposal and dated snapshot. Never invent final acceptance. If the person requests a correction, return it to the correct owner and repeat affected checks and gates.
+
+## 8. Close or resume honestly
+
+Run `status` and render the actual state. Report accepted proposals, holds, exclusions, no-change records, pending decisions, unfinished research and search limits. Do not announce closure while a passed decision has no disposition. A checked bounded search with no supported results can close with its limits; do not invent a prospect or a human acceptance of a nonexistent patch. If a commit was interrupted, use the documented `recover` path before continuing. A missing human decision means waiting at that gate. On resume, inspect existing state and validate dependencies; do not rerun unchanged valid work or inherit stale approvals.
+
+Where a supported Action needs the Manager's decision, prepare the precise question, evidence, route, timing and remaining uncertainty for the Researcher. Manager approval, outreach, applications and live tracker writes remain outside this run. Do not send the packet to anyone.

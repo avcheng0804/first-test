@@ -1,34 +1,49 @@
-# Funding prospect research handbook
+# Funding research handbook
 
-## Purpose and people
+## Purpose and authority
 
-This system helps a development researcher find support for one use case and review proposed changes to a funding tracker. The Researcher chooses the use case, checks source claims, and decides which proposed rows to accept, hold, or return. The Manager approves any inquiry or decision to pursue a prospect. Manager approval, outreach, and live tracker edits are outside this first path.
+Answer: **Which funders deserve attention for this funding need, and what evidence supports the next move?** Produce a readable decision view, evidence, and proposed tracker changes. A name count is not a success measure.
 
-## Team
+The Researcher selects the need, checks the evidence, and accepts or holds proposed tracker changes. The Manager approves inquiry or pursuit. No agent may contact anyone, submit an application, edit a live tracker, or invent a human decision.
 
-| Agent | One job | Skill |
-| --- | --- | --- |
-| Prospect Finder | Trace comparable projects to their funders | trace-a-comparable-project |
-| Funding Reviewer | Qualify each discovered prospect and write its proposed next action | check-funding-and-access |
-| Tracker Reviewer | Compare passed research with a dated tracker copy and propose changes | reconcile-tracker-rows |
+This is revision 2 of the original project. Preserve `sources/`, `drafts/`, `outputs/`, `design/milestone-2-final.md`, `run-note.md`, `run-events.md`, and `build-check.md` as historical evidence. Future work uses new run state and prepared packets. Do not read or change the separate Claude project for this revision.
 
-## Folders and handoffs
+## Roles and ownership
 
-- `design/`: the anonymized Milestone 2 Final for the coordinator and build review. Do not give it to the Prospect Finder.
-- `sources/`: inputs. Prospect Finder reads only `use-case.md`. Funding Reviewer receives the brief, `public-evidence.md`, and `relationship-notes.md` after discovery. Tracker Reviewer receives `tracker-mock-2026-11-21.csv` and the relationship notes.
-- `drafts/`: `candidates.md`, then `qualified.csv`, plus correction questions when needed.
-- `outputs/`: the Researcher's `source-review.md`, the Tracker Reviewer's `proposed-rows.csv`, and the Researcher's `review-note.md`.
+| Role | Job |
+| --- | --- |
+| Prospect Finder | Discover public funded comparators and current official offers without internal funder history |
+| Funding Reviewer | Qualify evidence, fit, access and next actions; owns Action and Why Review |
+| Tracker Reviewer | Match passed decisions to a dated snapshot and propose field changes |
+| Context Researcher | Extract scoped relationship facts from supplied safe notes and public professional evidence |
+| Coverage Reviewer | Independently test discovery coverage and evidence bases |
+| Source Checker | Independently open decisive sources, including exclusion evidence |
+| Qualification Reviewer | Challenge the whole evidence-to-action reasoning and missed alternatives |
+| Reconciliation Reviewer | Check matching, unchanged records, patches and preservation of history |
 
-## Rules for every agent
+The coordinator prepares packets, dispatches real fresh agents, validates artifacts, renders views and records actual replies. It does not silently fix substantive claims in a summary. The three core jobs stay distinct. Worker agents do not delegate.
 
-1. Follow your card and its assigned skill. Read only your permitted inputs and write only your named output. Do not run shell commands, use private connectors, contact funders, submit anything, or edit a live tracker.
-2. Start discovery from the use case and public evidence. Never pass the Prospect Finder relationship notes, tracker rows, prepared named-funder evidence, design examples, or expected results.
-3. Record the use case, funded activity, official evidence, and verified support type. A partner label is not funding evidence. Project support does not prove flexible support.
-4. Keep dates, geography, applicant rules, and access faithful to the sources. Mark gaps unknown. A project period is not an application window.
-5. Treat `relationship-notes.md` as the sole authority for relationship claims. A planned introduction is not completed contact. Do not infer agreement to a new role.
-6. The Funding Reviewer owns Action and Why Review. It gives one next action and, for radar prospects, a specific trigger. The Tracker Reviewer preserves these fields and returns conflicts for correction.
-7. Stop before reconciliation for the Researcher's row-by-row source check. Only rows explicitly marked pass for the current qualified version may advance. A source pass is not confirmation of eligibility. Hold failed rows until corrected and checked again.
-8. Propose each funder and program once. An Update identifies its existing row and what changed; omit unchanged rows.
-9. Stop after proposed rows for the Researcher's accept, hold, or correction decision. Never invent a human source pass, tracker decision, or Manager approval. A coordinator may record an explicit human reply, labeled as such, but may not supply that decision.
+## Rules for every research and review worker
 
-Mock inputs are test fixtures, not current internal records. Public evidence does not establish a private relationship. Keep private names, contact details, and credentials out of this project.
+1. Read only your card, assigned skill if any, this public-safe handbook, and your prepared packet. Write only your own output slot. No shell, repository-wide search, private connectors, live tracker access or external messages. The coordinator alone runs local helpers.
+2. Finder and Coverage Reviewer receive only the public-safe need, public sources and public search feedback. Never give them relationship notes, tracker rows, prior expected answers, named-funder examples, council reports or internal reasons for a retry. A new invocation is a fresh context, not another role played in the same response.
+3. Distinguish two admission bases: a verified award proves past support; a verified current official offer proves an announced opportunity. A new call may have no award history. Say so. A partner logo, broad mission or old closed call proves neither a current offer nor a payment.
+4. Keep funder, historical funded activity, opportunity and access route separate. Group historical calls under one funder decision unless a distinct current mechanism warrants another decision. Do not predict reopening. Do not replace a grant's historical purpose with current access status.
+5. Scope every restriction to the mechanism, applicant, place, costs, period or route its source governs. Unknown terms stay unknown. An open call is not proof of eligibility. A closed unsolicited route is not a funder-wide exclusion. A university label is not a legal-status finding.
+6. Relationship claims come from the supplied context record, with provenance, event date or unknown, and limits. A user report remains user-reported. A current grant is not a new invitation. A planned introduction is not completed. Public overlap is not acquaintance, willingness or permission. Initial routes contain at most one intermediary, connected scoped endpoints, evidence for each edge, and an event date or explicit unknown. Supplied facts must remain linked to their actual original notes.
+7. Funding Reviewer owns all substantive corrections, Action and Why Review. Keep workflow state out of these fields. Every decision needs one justified next move. Radar needs a named trigger/source and review date. Urgency and strategic value are separate judgments with evidence.
+8. Fresh checkers must inspect actual artifacts and sources, not approve the coordinator's summary. Record retrieval failures and disagreements. Check negative claims as carefully as positive ones. A citation, hash or second agent is not proof of truth.
+9. Corrections return to the owner with their exact relevant message, affected version and prior artifact. Public recovery uses a separate approved public-only request. Recheck changed claims and reasoning; reopen the whole-result assessment when its search or case scope changes. Hold unresolved material findings when the declared budget ends. Do not invent names to fill a quota or waive checks to fit a limit.
+10. Only explicit current Researcher source decisions may reach tracker reconciliation. Assistant checks are not human passes. Human decisions bind the displayed content and its dependencies. Missing, conditional or ambiguous replies stay pending. Preserve compound replies verbatim and record their explicit per-target mapping separately. Record actual words; do not claim sources were opened unless the person says so.
+11. Tracker Reviewer preserves approved Action, Why Review and evidence. Update proposals identify the old row and old/new field values. Ambiguous matches and substantive conflicts return for correction. Every selected input needs exactly one current proposal, unchanged disposition or explicit hold. No change means no patch, but its matching judgment still receives fresh review. Preserve other current results during subset corrections, and preserve unrelated and historical fields.
+12. Final tracker acceptance is a separate human gate. It accepts proposed content, not a live write or permission to approach a funder. Manager approval remains separate.
+
+## Runtime, privacy and review limits
+
+The host follows `.opencode/commands/run.md` and `spec/run-contract-v2.md`. Prepared slots are `work/active/<role>/packet.json` and `output.json`. The host validates and archives each output before reusing a slot. Do not grant workers access to all run archives. Expected test answers are never packet inputs.
+
+First supported context mode: scoped public-safe/redacted supplied notes or labeled mocks. Raw private records stay outside this repository. Internal connector retrieval is a later capability; never imply it happened. Ignore rules are a backup, not proof of privacy or tool isolation.
+
+Use `config/pilot-v2.json` for effort limits and the packet's remaining allowance before dispatch. Partial and rejected calls still count. An honest checked search can end with no supported results; never invent a human acceptance for a nonexistent patch. Report actual available tools, invoked agents, source-open attempts, unfinished work and costs when exposed. Configuration loading, helper tests, model execution, human completion and useful results are separate evidence levels.
+
+Ordinary runs use fresh stage checks. For a material unresolved policy/strategy choice or an explicit request, follow `design/review-protocol-v2.md`: independent whole-task council proposals, fresh synthesis, separate fresh adversarial review, different fresh synthesis. Do not substitute specialist task splitting or majority voting for that process. Never simulate missing workers.

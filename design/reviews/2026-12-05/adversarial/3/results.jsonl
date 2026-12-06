@@ -1,0 +1,128 @@
+{
+  "probe": "omitted_reconciliation",
+  "result": {
+    "next_required": "proposed content accepted or held as recorded; no live tracker write or Manager approval implied",
+    "unreconciled_passed_decision": "d-award",
+    "decisions": [
+      {
+        "id": "d-offer",
+        "name": "Synthetic Aurora Fund",
+        "outcome": "current_opportunity",
+        "source_checks_current": true,
+        "qualification_current": true,
+        "evidence_gate_current": true,
+        "human_evidence_decision": "evidence_matches",
+        "next": "reconciliation"
+      },
+      {
+        "id": "d-award",
+        "name": "Synthetic Estuary Trust",
+        "outcome": "radar",
+        "source_checks_current": true,
+        "qualification_current": true,
+        "evidence_gate_current": true,
+        "human_evidence_decision": "evidence_matches",
+        "next": "reconciliation"
+      }
+    ],
+    "proposals": [
+      {
+        "id": "proposal-one",
+        "kind": "Update",
+        "current": true,
+        "review_current": true,
+        "human_tracker_decision": "accept",
+        "accepted": true
+      }
+    ]
+  }
+}
+{
+  "probe": "human_correction_handoff",
+  "result": {
+    "owner_packet_input_keys": [
+      "need",
+      "discovery",
+      "context",
+      "cases",
+      "correction_findings"
+    ],
+    "correction_present": false,
+    "status": "Funding Reviewer correction"
+  }
+}
+{
+  "probe": "source_check_handoff",
+  "result": {
+    "packet_input_keys": [
+      "need",
+      "discovery",
+      "context",
+      "cases",
+      "selected_decisions"
+    ],
+    "source_check_observation_present": false
+  }
+}
+{
+  "probe": "supplied_without_context_ref",
+  "result": {
+    "unlinked_supplied_evidence_passed": true,
+    "fingerprint_unchanged_after_note_correction": true,
+    "source_pass_still_current": true
+  }
+}
+{
+  "probe": "original_supplied_note_missing",
+  "result": {
+    "original_supplied_note_present": false,
+    "context_given": {
+      "availability": "mock",
+      "records": [
+        {
+          "id": "ctx-one",
+          "source_ids": [
+            "note-one"
+          ],
+          "statement": "User reported grant; no invitation"
+        }
+      ],
+      "limits": []
+    }
+  }
+}
+{
+  "probe": "invitation_unrepresentable",
+  "result": {
+    "initialized_need_keys": [
+      "id",
+      "brief",
+      "revision",
+      "deps"
+    ],
+    "failure_without_id_then_with_id": [
+      "r-offer: invitation must match this applicant and route scope",
+      "Funding Reviewer cannot alter the public need"
+    ]
+  }
+}
+{
+  "probe": "material_findings_marked_pass",
+  "result": {
+    "unresolved_material_source_findings_accepted": true,
+    "source_pass_current": true
+  }
+}
+{
+  "probe": "post_qualification_recovery",
+  "result": {
+    "finder_receives_retry_question": false,
+    "correction_findings": []
+  }
+}
+{
+  "probe": "relationship_edges",
+  "result": {
+    "disconnected_edges_and_missing_event_dates_accepted": true
+  }
+}

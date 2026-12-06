@@ -1,0 +1,35 @@
+{
+  "F01_missing_ref": {
+    "blocked": "e-offer: supplied evidence requires context_ref to the original notes"
+  },
+  "F01_original_visible": {
+    "original_present": true,
+    "source_ids": [
+      "note-one"
+    ]
+  },
+  "F02_human_return": {
+    "owner_sees_exact_request": true,
+    "owner_sees_prior": true
+  },
+  "F03_omission": {
+    "blocked": "Each selected decision requires exactly one disposition"
+  },
+  "F06_scope_reopened": {
+    "blocked": "No decisions available for this stage"
+  },
+  "F08_disconnected": {
+    "blocked": "r-offer: disconnected relationship path"
+  },
+  "F10_rejected_panel_cost": {
+    "completion_error": "Council completion needs resolved material findings, reasoned resolution and preserved dissent",
+    "calls": 12,
+    "opens": 10
+  },
+  "F11_original_canary": {
+    "unselected_claim_present": false
+  },
+  "F12_conditional_prefix": {
+    "blocked": "Ambiguous reply cannot pass the exact-label shortcut; use explicit host mappings or pending"
+  }
+}

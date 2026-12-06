@@ -1,0 +1,286 @@
+{
+  "F02_reconciliation_return": {
+    "owner_corrections": [
+      {
+        "owner": "tracker-reviewer",
+        "target_id": "reconciliation",
+        "fingerprint": "d1307b0bf88a611e43beb2f5b1fb8884bdd0ab1821812dff24336695c7245cd5",
+        "message": "RECON_FIX_TOKEN",
+        "finding": {
+          "id": "recon-issue",
+          "requirement": "Matching must be correct",
+          "evidence_or_reproducer": "RECON_FIX_TOKEN",
+          "severity": "material",
+          "owner": "tracker-reviewer",
+          "affected_versions": {
+            "reconciliation": "d1307b0bf88a611e43beb2f5b1fb8884bdd0ab1821812dff24336695c7245cd5"
+          },
+          "disposition": "open",
+          "residual_dissent": ""
+        },
+        "origin_event": "finding:recon-issue:fixture-agent-8",
+        "id": "correction-7a60f2c6557a0a30",
+        "status": "open",
+        "created_at": "2026-12-06T03:39:47.666941+00:00",
+        "audience": "authorized_owner",
+        "prior_artifact": {
+          "proposals": [
+            {
+              "id": "proposal-one",
+              "kind": "Update",
+              "target_row_id": "SYN-001",
+              "decision_id": "d-offer",
+              "decision_fingerprint": "fa82bf0b6863acacdf1298197847a72b0ad909ec4e960e69886f23c8fa582e9f",
+              "tracker_fingerprint": "e393a1f5bdadf59caf5f0587e432b2c049c1b6dad27f7a66054724229fbb8d3d",
+              "match_basis": "Same synthetic funder; retain historical purpose and add dated access",
+              "Action": "Ask the Manager whether to approve an inquiry about this applicant's legal status through the published question route.",
+              "Why Review": "A relevant current offer and question route are documented; applicant eligibility needs clarification.",
+              "changes": {
+                "Access path": {
+                  "old": "Old access information",
+                  "new": "Published question route checked 2026-12-06",
+                  "reason": "Current source-reviewed decision",
+                  "decision_refs": [
+                    "d-offer"
+                  ]
+                },
+                "Action": {
+                  "old": "Old action",
+                  "new": "Ask the Manager whether to approve an inquiry about this applicant's legal status through the published question route.",
+                  "reason": "Current source-reviewed decision",
+                  "decision_refs": [
+                    "d-offer"
+                  ]
+                },
+                "Why Review": {
+                  "old": "Old reason",
+                  "new": "A relevant current offer and question route are documented; applicant eligibility needs clarification.",
+                  "reason": "Current source-reviewed decision",
+                  "decision_refs": [
+                    "d-offer"
+                  ]
+                }
+              }
+            }
+          ],
+          "dispositions": [
+            {
+              "decision_id": "d-offer",
+              "decision_fingerprint": "fa82bf0b6863acacdf1298197847a72b0ad909ec4e960e69886f23c8fa582e9f",
+              "tracker_fingerprint": "e393a1f5bdadf59caf5f0587e432b2c049c1b6dad27f7a66054724229fbb8d3d",
+              "reason": "Synthetic reconciliation",
+              "kind": "proposal",
+              "proposal_id": "proposal-one"
+            },
+            {
+              "decision_id": "d-award",
+              "decision_fingerprint": "685d8ece0b4c85a83ebc3da6cb8c52db7e840dcfca996725e7ae5a24238de622",
+              "tracker_fingerprint": "e393a1f5bdadf59caf5f0587e432b2c049c1b6dad27f7a66054724229fbb8d3d",
+              "reason": "Synthetic reconciliation",
+              "kind": "unchanged",
+              "row_id": "SYN-002"
+            }
+          ]
+        },
+        "affected_versions": {
+          "reconciliation": "d1307b0bf88a611e43beb2f5b1fb8884bdd0ab1821812dff24336695c7245cd5"
+        }
+      }
+    ],
+    "raw_finding_reaches_owner": true,
+    "corrections_after_fresh_pass": [
+      {
+        "id": "correction-7a60f2c6557a0a30",
+        "owner": "tracker-reviewer",
+        "status": "verified"
+      }
+    ],
+    "acceptance_error": null
+  },
+  "F11_unselected_findings": {
+    "selected": [
+      "d-offer"
+    ],
+    "unselected_token_present": false,
+    "through": []
+  },
+  "F09_fresh_source_failure_view": {
+    "failure_shown": true,
+    "historical_success_shown": true,
+    "view": "# Evidence and next moves\n\nSynthetic fixture run.\n\nAfter checking these links, do the claims and their limits match? Choose Evidence matches, Needs correction, or Hold.\n\nThis decision reviews the evidence record. It does not confirm eligibility, tracker inclusion, or contact.\n\n## Funding need: Support coastal monitoring by applicant status unknown.\n\nSupport coastal monitoring by applicant status unknown.\n\n\n## Synthetic Aurora Fund \u00b7 1 \u00b7 current_opportunity\n\nScope: 2026 Aurora monitoring offer\n\nAction: Ask the Manager whether to approve an inquiry about this applicant's legal status through the published question route.\n\nWhy review: A relevant current offer and question route are documented; applicant eligibility needs clarification.\n\nEvidence basis: verified_current_offer. Review: Pending.\n\nSources: https://example.org/aurora/current-offer\n\nUnknowns: Applicant legal form; Prior comparable awards\n\nStrategic value: relevant. Reason: Funds the requested monitoring costs.\nUrgency: routine. Basis: No verified application deadline.. Date: unknown\n\nFunded precedent: unknown\n\nClaim for Synthetic Aurora Fund (fact; 2026 Aurora monitoring offer): A current official synthetic offer funds monitoring costs; this applicant's eligibility remains unknown.\nLimits: No past awards verified; an open offer does not prove applicant eligibility.\nEvidence mapping: https://example.org/aurora/current-offer\nFresh Source Checker review for current claim version 1: hold; recorded 2026-12-06T03:39:47.976063+00:00.\n- Independent retrieval: failed; source: https://example.org/aurora/current-offer; opened/attempted: 2026-12-06. Observation: FRESH_SOURCE_FAILED_TOKEN: official server refused access. Supported scope/limits: Synthetic source scope.\n\nSource: https://example.org/aurora/current-offer\nOwner evidence record. Retrieval: success; opened/observed: 2026-12-06; source date: 2026-12-01; event date: unknown\nPassage: Synthetic 2026 offer supports monitoring costs. Questions use the published route; applicant legal form remains to check.\n\nOpportunity for Synthetic Aurora Fund: 2026 monitoring offer; status: open; checked: 2026-12-06.\nFunded purpose: Monitoring costs\nCanonical terms: Applicant legal form requires clarification; published question route is usable.\nApplication dates: unknown\n\nRoute for Synthetic Aurora Fund: published_inquiry; status: published_inquiry; scope: 2026 Aurora monitoring offer\n\n## Synthetic Estuary Trust \u00b7 1 \u00b7 radar\n\nScope: Future monitoring mechanism from Estuary Trust\n\nAction: Review the official program page when a successor monitoring call is announced, or on the fallback date.\n\nWhy review: Historical fit is documented; no current route has been verified.\n\nEvidence basis: verified_award. Review: Pending.\n\nSources: https://example.org/estuary/award\n\nUnknowns: Current access; Applicant eligibility\n\nStrategic value: relevant. Reason: Past support matches coastal monitoring.\nUrgency: routine. Basis: No current call or deadline verified.. Date: unknown\n\nRadar trigger/source/fallback date: trigger: Official successor monitoring-call notice; source: https://example.org/estuary/programs; fallback_date: 2027-03-01\n\nFunding example for Synthetic Estuary Trust: recipient Synthetic Coast University; activity Coastal monitoring; support restricted project grant; amount unknown; award date 2021; project dates unknown.\n\nClaim for Synthetic Estuary Trust (fact; 2021 university monitoring award): The funder made a restricted monitoring project grant to a university in 2021.\nLimits: Historical support does not establish current access or this applicant's eligibility.\nEvidence mapping: https://example.org/estuary/award\nFresh Source Checker review for current claim version 1: hold; recorded 2026-12-06T03:39:47.975982+00:00.\n- Independent retrieval: failed; source: https://example.org/estuary/award; opened/attempted: 2026-12-06. Observation: FRESH_SOURCE_FAILED_TOKEN: official server refused access. Supported scope/limits: Synthetic source scope.\n\nSource: https://example.org/estuary/award\nOwner evidence record. Retrieval: success; opened/observed: 2026-12-06; source date: 2021-06-01; event date: unknown\nPassage: Synthetic university received a restricted monitoring grant in 2021.\n"
+  },
+  "F03_held_end": {
+    "next_required": "reviewed held ending; unresolved questions remain with their owners: funding-reviewer: HOLD_TOKEN: Resolve identity of this record. Resume the named owner when the missing evidence or decision is available. No patch acceptance is implied for a hold.",
+    "decisions": [
+      {
+        "id": "d-offer",
+        "name": "Synthetic Aurora Fund",
+        "outcome": "current_opportunity",
+        "source_checks_current": true,
+        "qualification_current": true,
+        "evidence_gate_current": false,
+        "human_evidence_decision": "evidence_matches",
+        "next": "held conflict for funding-reviewer: HOLD_TOKEN: Resolve identity of this record"
+      },
+      {
+        "id": "d-award",
+        "name": "Synthetic Estuary Trust",
+        "outcome": "radar",
+        "source_checks_current": true,
+        "qualification_current": true,
+        "evidence_gate_current": true,
+        "human_evidence_decision": "evidence_matches",
+        "next": "reconciliation"
+      }
+    ],
+    "dispositions": [
+      {
+        "decision_id": "d-offer",
+        "decision_fingerprint": "fa82bf0b6863acacdf1298197847a72b0ad909ec4e960e69886f23c8fa582e9f",
+        "tracker_fingerprint": "e393a1f5bdadf59caf5f0587e432b2c049c1b6dad27f7a66054724229fbb8d3d",
+        "reason": "Synthetic reconciliation",
+        "kind": "hold",
+        "question": "HOLD_TOKEN: Resolve identity of this record",
+        "owner": "funding-reviewer"
+      },
+      {
+        "decision_id": "d-award",
+        "decision_fingerprint": "685d8ece0b4c85a83ebc3da6cb8c52db7e840dcfca996725e7ae5a24238de622",
+        "tracker_fingerprint": "e393a1f5bdadf59caf5f0587e432b2c049c1b6dad27f7a66054724229fbb8d3d",
+        "reason": "Synthetic reconciliation",
+        "kind": "unchanged",
+        "row_id": "SYN-002"
+      }
+    ]
+  },
+  "F10_panel_finding_packet": {
+    "first_finding_body_present": true,
+    "owner_finding_body_present": true,
+    "panel_inputs": {
+      "from_fingerprint": "7e34c0673ae04225de668d2409265fdce3308c5c1fa21c1d8cb19b500e2de9dd",
+      "current_fingerprint": "7e34c0673ae04225de668d2409265fdce3308c5c1fa21c1d8cb19b500e2de9dd",
+      "material_finding_ids": [
+        "finding-one"
+      ],
+      "affected_decision_scope": [
+        "d-award",
+        "d-offer"
+      ],
+      "original_reports": [
+        {
+          "agent_id": "panel-agent-0",
+          "role": "member",
+          "report_fingerprint": "a39cccd84112632c6d1739cee5cbd5c7bb2734997372db2de1994303946aa0d1",
+          "text": "Synthetic whole-task report. Not a model execution.\n"
+        },
+        {
+          "agent_id": "panel-agent-1",
+          "role": "member",
+          "report_fingerprint": "a39cccd84112632c6d1739cee5cbd5c7bb2734997372db2de1994303946aa0d1",
+          "text": "Synthetic whole-task report. Not a model execution.\n"
+        },
+        {
+          "agent_id": "panel-agent-2",
+          "role": "member",
+          "report_fingerprint": "a39cccd84112632c6d1739cee5cbd5c7bb2734997372db2de1994303946aa0d1",
+          "text": "Synthetic whole-task report. Not a model execution.\n"
+        },
+        {
+          "agent_id": "panel-agent-3",
+          "role": "member",
+          "report_fingerprint": "a39cccd84112632c6d1739cee5cbd5c7bb2734997372db2de1994303946aa0d1",
+          "text": "Synthetic whole-task report. Not a model execution.\n"
+        },
+        {
+          "agent_id": "panel-agent-4",
+          "role": "member",
+          "report_fingerprint": "a39cccd84112632c6d1739cee5cbd5c7bb2734997372db2de1994303946aa0d1",
+          "text": "Synthetic whole-task report. Not a model execution.\n"
+        },
+        {
+          "agent_id": "panel-agent-5",
+          "role": "member",
+          "report_fingerprint": "a39cccd84112632c6d1739cee5cbd5c7bb2734997372db2de1994303946aa0d1",
+          "text": "Synthetic whole-task report. Not a model execution.\n"
+        },
+        {
+          "agent_id": "panel-agent-6",
+          "role": "synthesis",
+          "report_fingerprint": "a39cccd84112632c6d1739cee5cbd5c7bb2734997372db2de1994303946aa0d1",
+          "text": "Synthetic whole-task report. Not a model execution.\n"
+        },
+        {
+          "agent_id": "panel-agent-7",
+          "role": "adversarial",
+          "report_fingerprint": "a39cccd84112632c6d1739cee5cbd5c7bb2734997372db2de1994303946aa0d1",
+          "text": "Synthetic whole-task report. Not a model execution.\n"
+        },
+        {
+          "agent_id": "panel-agent-8",
+          "role": "adversarial",
+          "report_fingerprint": "a39cccd84112632c6d1739cee5cbd5c7bb2734997372db2de1994303946aa0d1",
+          "text": "Synthetic whole-task report. Not a model execution.\n"
+        },
+        {
+          "agent_id": "panel-agent-9",
+          "role": "adversarial",
+          "report_fingerprint": "a39cccd84112632c6d1739cee5cbd5c7bb2734997372db2de1994303946aa0d1",
+          "text": "Synthetic whole-task report. Not a model execution.\n"
+        },
+        {
+          "agent_id": "panel-agent-10",
+          "role": "adversarial",
+          "report_fingerprint": "a39cccd84112632c6d1739cee5cbd5c7bb2734997372db2de1994303946aa0d1",
+          "text": "Synthetic whole-task report. Not a model execution.\n"
+        },
+        {
+          "agent_id": "panel-agent-11",
+          "role": "final_synthesis",
+          "report_fingerprint": "0dd6e9d03448312ee68cae6dde650eb763e8260390169fb0e0811ae4ac4e7232",
+          "text": "MATERIAL_PANEL_TOKEN: The rationale incorrectly treats the offer as paying operating costs. Correct the material rationale and verify costs."
+        }
+      ],
+      "instruction": "Use the exact original findings, evidence, scope and rationale in these immutable reports. Check the current cases against them. If a listed finding cannot be located or its scope is unclear, hold the repair instead of inventing its meaning."
+    },
+    "owner_corrections": []
+  },
+  "F05_material_downgrade": {
+    "expected_rejection": "Issued material finding cannot be downgraded",
+    "before": {
+      "d-offer": false,
+      "d-award": false
+    },
+    "after": {
+      "d-offer": false,
+      "d-award": false
+    },
+    "all_targets_in_correction": true,
+    "remaining_open_findings_d_award": [
+      {
+        "affected_versions": {
+          "d-award": "685d8ece0b4c85a83ebc3da6cb8c52db7e840dcfca996725e7ae5a24238de622",
+          "d-offer": "fa82bf0b6863acacdf1298197847a72b0ad909ec4e960e69886f23c8fa582e9f"
+        },
+        "disposition": "open",
+        "evidence_or_reproducer": "MULTI_UNRESOLVED_TOKEN",
+        "id": "recon-issue",
+        "owner": "funding-reviewer",
+        "requirement": "Matching must be correct",
+        "residual_dissent": "",
+        "severity": "material",
+        "review_role": "source-checker"
+      }
+    ]
+  },
+  "F09_canonical_terms_view": {
+    "terms_shown": true,
+    "dates_shown": true
+  },
+  "F11_compound_reply_scope": {
+    "selected": [
+      "d-offer"
+    ],
+    "unselected_reply_present": false,
+    "approval_reply": "Pass d-offer."
+  }
+}

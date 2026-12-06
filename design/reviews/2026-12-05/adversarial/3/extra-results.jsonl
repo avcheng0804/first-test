@@ -1,0 +1,23 @@
+{
+  "probe": "empty_search_terminal",
+  "result": {
+    "next_required": "funding-reviewer"
+  }
+}
+{
+  "probe": "unchanged_fresh_review",
+  "result": {
+    "next_required": "tracker-reviewer or inspect unchanged records",
+    "fresh_review_blocked": "No proposed changes to review"
+  }
+}
+{
+  "probe": "partial_panel_accounting",
+  "result": {
+    "receipt_failure": "Council needs independent members, synthesis, fresh adversarial reviews, different final synthesis in order",
+    "declared_completed_invocations": 7,
+    "reported_opens": 5,
+    "recorded_panel_invocations": 0,
+    "recorded_panel_opens": 0
+  }
+}

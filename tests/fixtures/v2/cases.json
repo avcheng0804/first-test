@@ -1,0 +1,25 @@
+{
+  "need": {"id":"need","brief":"Support coastal monitoring by applicant status unknown.","revision":1,"deps":[]},
+  "cases": [
+    {
+      "id":"case-aurora",
+      "funder":{"name":"Synthetic Aurora Fund","origin":"public_discovery","aliases":[]},
+      "evidence":[{"id":"e-offer","locator":"https://example.org/aurora/current-offer","passage":"Synthetic 2026 offer supports monitoring costs. Questions use the published route; applicant legal form remains to check.","opened_at":"2026-12-06","source_date":"2026-12-01","retrieval":"success","content_revision":"1","deps":[]}],
+      "claims":[{"id":"c-offer","statement":"A current official synthetic offer funds monitoring costs; this applicant's eligibility remains unknown.","scope":"2026 Aurora monitoring offer","classification":"fact","limits":"No past awards verified; an open offer does not prove applicant eligibility.","deps":["e-offer"]}],
+      "funding_examples":[],
+      "routes":[{"id":"r-offer","type":"published_inquiry","status":"published_inquiry","usable":true,"scope":"2026 Aurora monitoring offer","deps":["c-offer"]}],
+      "opportunities":[{"id":"o-offer","name":"2026 monitoring offer","status":"open","status_checked_at":"2026-12-06","funded_purpose":"Monitoring costs","terms":"Applicant legal form requires clarification; published question route is usable.","route_id":"r-offer","deps":["c-offer","r-offer"]}],
+      "decisions":[{"id":"d-offer","revision":1,"outcome":"current_opportunity","scope":"2026 Aurora monitoring offer","evidence_basis":"verified_current_offer","funded_precedent":"unknown","Action":"Ask the Manager whether to approve an inquiry about this applicant's legal status through the published question route.","Why Review":"A relevant current offer and question route are documented; applicant eligibility needs clarification.","strategic_value":{"level":"relevant","reason":"Funds the requested monitoring costs."},"urgency":{"level":"routine","basis":"No verified application deadline.","date":null},"unknowns":["Applicant legal form","Prior comparable awards"],"manager_step":{"question":"Does this applicant's legal form qualify?","route":"Published question route","risk":"Applicant status unverified","timing":"No verified deadline"},"display":{"Opportunity":"2026 monitoring offer","Access path":"Published question route","Verified support type":"Monitoring project costs","Timing":"Current offer checked 2026-12-06; no verified deadline","Relationship status":"No relationship evidence"},"deps":["o-offer","c-offer"]}]
+    },
+    {
+      "id":"case-estuary",
+      "funder":{"name":"Synthetic Estuary Trust","origin":"public_discovery","aliases":[]},
+      "evidence":[{"id":"e-award","locator":"https://example.org/estuary/award","passage":"Synthetic university received a restricted monitoring grant in 2021.","opened_at":"2026-12-06","source_date":"2021-06-01","retrieval":"success","content_revision":"1","deps":[]}],
+      "claims":[{"id":"c-award","statement":"The funder made a restricted monitoring project grant to a university in 2021.","scope":"2021 university monitoring award","classification":"fact","limits":"Historical support does not establish current access or this applicant's eligibility.","deps":["e-award"]}],
+      "funding_examples":[{"id":"a-award","recipient":"Synthetic Coast University","activity":"Coastal monitoring","support_type":"restricted project grant","award_date":"2021","deps":["c-award"]}],
+      "routes":[],
+      "opportunities":[],
+      "decisions":[{"id":"d-award","revision":1,"outcome":"radar","scope":"Future monitoring mechanism from Estuary Trust","evidence_basis":"verified_award","Action":"Review the official program page when a successor monitoring call is announced, or on the fallback date.","Why Review":"Historical fit is documented; no current route has been verified.","strategic_value":{"level":"relevant","reason":"Past support matches coastal monitoring."},"urgency":{"level":"routine","basis":"No current call or deadline verified.","date":null},"unknowns":["Current access","Applicant eligibility"],"revisit":{"trigger":"Official successor monitoring-call notice","source":"https://example.org/estuary/programs","fallback_date":"2027-03-01"},"display":{"Opportunity":"Historical monitoring award; successor unknown","Verified support type":"Restricted project support","Timing":"2021 award; no current application dates"},"deps":["a-award","c-award"]}]
+    }
+  ]
+}

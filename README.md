@@ -1,35 +1,39 @@
 # Funding prospect research
 
-A first path from a real Balearic marine-protection brief to proposed funding-tracker changes. The public use case is real. Relationship notes and the tracker are labeled mock fixtures.
+This project researches one funding need and asks which funders deserve attention, why, and what to do next. It retains the original Prospect Finder, Funding Reviewer and Tracker Reviewer, with separate human source review and tracker acceptance.
 
-## Run in OpenCode
+Revision 2 adds broader public discovery, current official calls, scoped relationship evidence, independent checks and tracker field changes that preserve funding history. It groups results as current opportunities, relationship development, targeted research, radar, holds or scoped exclusions.
 
-The project files were loaded and checked with OpenCode **1.19.6**. They use the V1 format required by the assignment. Select an available model in your own OpenCode setup, restart OpenCode from this project folder, then enter:
+## Start here
+
+- [What changed and why](design/revision-v2.md)
+- [Current build and test status](design/revision-v2-status.md)
+- [Original and revised board](design/board-v2.md)
+- [Independent council and adversarial review](design/review-protocol-v2.md)
+- [Data and command contracts](spec/run-contract-v2.md)
+
+## Use the original project in OpenCode
+
+OpenCode needs an available model connection and local Python 3 for the standard-library helper. The current checks use Python 3.12.16 and OpenCode 1.19.6. Start OpenCode **from this repository folder**. In its chat, enter:
 
 ```text
-/run the Balearic brief in sources/use-case.md
+/run research the brief in sources/use-case.md using the labeled mock notes and tracker
 ```
 
-The command calls Prospect Finder, Funding Reviewer, and Tracker Reviewer in order. It pauses for the Researcher's source check before reconciliation and for the Researcher's final review afterward. Read the linked official sources before approving a row. Approvals apply only to the qualified version reviewed.
+That existing brief is the Balearic coursework example. For another need, give the coordinator a different public-safe brief with the work, users, place, support sought, timing and known applicant facts. The project is not limited to the Mediterranean. Do not put real private relationship material into this repository.
 
-## What is here
+The coordinator prepares the run and invokes separate agents. You do not launch each agent or skill. The command is a host instruction, not a standalone background service. See the status page for what has actually been exercised in OpenCode.
 
-- `design/milestone-2-final.md`: anonymized design, including all five quality standards.
-- `AGENTS.md`: shared handbook with no named-funder examples.
-- `.opencode/`: three agent files, three skills, and `/run`.
-- `sources/`: the brief, public source notes, mock relationship notes, and mock tracker.
-- `drafts/`: agent work in progress.
-- `outputs/`: source-review status and finished run artifacts as they become available.
-- `run-note.md`: the observed result, quality checks, limitation, and actual model/runtime.
+The first stop asks whether the claims match the linked evidence, including the unknowns. The second asks whether to accept the proposed tracker changes. You can reply with funder names and ordinary words. Omitted or unclear decisions remain pending. Your exact words are kept separately from the host's per-funder interpretation; a conditional statement cannot pass just because it starts with an approval word. Neither stop approves contact with a funder, and no live tracker is edited.
 
-The recorded first run uses fresh Codex agents in ChatGPT Work Mode, at the Researcher's request. It is not an OpenCode model run. OpenCode loaded the configuration; the Codex run followed the same role instructions and handoffs. The OpenCode permission engine was not enforcing the Codex agents' tool access.
+Every source-passed decision receives an explicit tracker proposal, unchanged result or hold. A checked empty search can end without invented prospects. Corrections, consolidation and interrupted saves have supported resume paths.
 
-## Current run status
+The helper CLI prepares, checks and renders files. It **does not call a model**. Technical IDs and fingerprints stay in audit records; the review views show funder names, evidence, next actions and before/after changes.
 
-Four source-passed records produced three Adds and one Update in `outputs/proposed-rows.csv`. The consolidated Fundación Biodiversidad record awaits a fresh source check; Craghoppers is held and the government prospect is excluded. Final tracker acceptance remains pending. See `outputs/source-review.md` and `run-note.md`.
+## Original run preserved
 
-## Privacy and scope
+The [Milestone 2 design](design/milestone-2-final.md), historical `sources/`, `drafts/`, `outputs/`, [run note](run-note.md), [events](run-events.md) and [build check](build-check.md) are unchanged. Four source-passed records produced three Adds and one Update; final tracker acceptance remains pending. The consolidated Biodiversidad record awaits a fresh source check. These are historical statuses, not results of revision 2.
 
-Private people use role labels. Personal contacts, private document links, and employer identifiers are removed. Public funder and recipient organization names and official URLs remain so the evidence can be checked. The mock files are not an export of a live or historical tracker. No live tracker change, funder contact, or Manager approval is part of this run.
+That original run used fresh Codex agents in ChatGPT Work Mode. OpenCode 1.19.6 loaded its configuration; it did not perform that model run or enforce the Codex workers' access. New configuration and helper tests do not turn it into a completed live evaluation.
 
-`hello.md` is the pre-existing setup file and is preserved.
+The separate Claude demo is unchanged. Adaptation to Claude comes later. `hello.md` remains the original setup file.

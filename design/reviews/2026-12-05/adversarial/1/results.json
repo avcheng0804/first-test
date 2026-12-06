@@ -1,0 +1,95 @@
+[
+  {
+    "scenario": "partial_reconciliation_closes",
+    "source_passed": [
+      "d-offer",
+      "d-award"
+    ],
+    "recorded_proposal_decisions": [
+      "d-offer"
+    ],
+    "unchanged": [],
+    "next_required": "proposed content accepted or held as recorded; no live tracker write or Manager approval implied"
+  },
+  {
+    "scenario": "human_correction_lost",
+    "human_event_recorded": true,
+    "correction_in_owner_packet": false,
+    "packet_input_fields": [
+      "need",
+      "discovery",
+      "context",
+      "cases",
+      "correction_findings"
+    ]
+  },
+  {
+    "scenario": "qualification_gap_lost",
+    "recorded_public_gap": true,
+    "gap_in_finder_packet": false,
+    "correction_findings": []
+  },
+  {
+    "scenario": "source_checker_lacks_original_note",
+    "original_note_in_packet": false,
+    "derived_record": {
+      "id": "ctx-one",
+      "source_ids": [
+        "note-one"
+      ],
+      "statement": "User reported grant; no invitation"
+    },
+    "input_fields": [
+      "need",
+      "discovery",
+      "context",
+      "cases",
+      "selected_decisions"
+    ]
+  },
+  {
+    "scenario": "supplied_evidence_without_context_binding",
+    "bundle_valid": true,
+    "fingerprint_unchanged": true,
+    "source_gate_still_current": true
+  },
+  {
+    "scenario": "invitation_unreachable",
+    "init_need_fields": [
+      "id",
+      "brief",
+      "revision",
+      "deps"
+    ],
+    "invitation_result": "r-offer: invitation must match this applicant and route scope",
+    "reason": "init creates no applicant_id; revise-need changes only text and revision; Funding Reviewer cannot add it"
+  },
+  {
+    "scenario": "material_finding_with_pass",
+    "gate_passed": true,
+    "unresolved_material_finding_recorded": true,
+    "finding_in_review_view": false
+  },
+  {
+    "scenario": "retired_decision_breaks_resume",
+    "correction_ingest": "Blocked('Missing dependency: d-offer')",
+    "status_after": "Blocked('Missing dependency: d-offer')",
+    "remaining_decisions": [
+      "d-award"
+    ],
+    "proposals_still_present": [
+      "d-offer"
+    ]
+  },
+  {
+    "scenario": "honest_zero_result",
+    "next_required": "funding-reviewer"
+  },
+  {
+    "scenario": "important_review_fields_hidden",
+    "fallback_date_shown": false,
+    "radar_source_shown": false,
+    "strategic_value_shown": false,
+    "urgency_shown": false
+  }
+]

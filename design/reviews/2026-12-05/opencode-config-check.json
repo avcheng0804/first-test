@@ -1,0 +1,110 @@
+{
+  "version": "1.19.6",
+  "checked_at_utc": "2026-12-06T03:01:35.295564+00:00",
+  "roles": [
+    {
+      "role": "adversarial-reviewer",
+      "mode": "subagent",
+      "bash": false,
+      "task": false,
+      "webfetch": true,
+      "websearch": true
+    },
+    {
+      "role": "context-researcher",
+      "mode": "subagent",
+      "bash": false,
+      "task": false,
+      "webfetch": true,
+      "websearch": true
+    },
+    {
+      "role": "council-member",
+      "mode": "subagent",
+      "bash": false,
+      "task": false,
+      "webfetch": true,
+      "websearch": true
+    },
+    {
+      "role": "council-synthesizer",
+      "mode": "subagent",
+      "bash": false,
+      "task": false,
+      "webfetch": true,
+      "websearch": true
+    },
+    {
+      "role": "coverage-reviewer",
+      "mode": "subagent",
+      "bash": false,
+      "task": false,
+      "webfetch": true,
+      "websearch": true
+    },
+    {
+      "role": "funding-reviewer",
+      "mode": "subagent",
+      "bash": false,
+      "task": false,
+      "webfetch": true,
+      "websearch": true
+    },
+    {
+      "role": "prospect-finder",
+      "mode": "subagent",
+      "bash": false,
+      "task": false,
+      "webfetch": true,
+      "websearch": true
+    },
+    {
+      "role": "qualification-reviewer",
+      "mode": "subagent",
+      "bash": false,
+      "task": false,
+      "webfetch": true,
+      "websearch": true
+    },
+    {
+      "role": "reconciliation-reviewer",
+      "mode": "subagent",
+      "bash": false,
+      "task": false,
+      "webfetch": false,
+      "websearch": false
+    },
+    {
+      "role": "review-synthesizer",
+      "mode": "subagent",
+      "bash": false,
+      "task": false,
+      "webfetch": true,
+      "websearch": true
+    },
+    {
+      "role": "source-checker",
+      "mode": "subagent",
+      "bash": false,
+      "task": false,
+      "webfetch": true,
+      "websearch": true
+    },
+    {
+      "role": "tracker-reviewer",
+      "mode": "subagent",
+      "bash": false,
+      "task": false,
+      "webfetch": false,
+      "websearch": false
+    }
+  ],
+  "run_command_loaded": true,
+  "skills": [
+    "customize-opencode",
+    "check-funding-and-access",
+    "reconcile-tracker-rows",
+    "trace-a-comparable-project"
+  ],
+  "limit": "Configuration resolution only. No live model dispatch or runtime tool-denial claim."
+}

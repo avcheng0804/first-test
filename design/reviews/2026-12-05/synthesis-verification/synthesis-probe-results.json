@@ -1,0 +1,28 @@
+{
+  "H1_packet_scope": {
+    "unselected_decision_removed": true,
+    "unselected_claim_still_present": true
+  },
+  "H2_ordinary_reply": {
+    "accepted": false,
+    "error": "Ambiguous reply cannot pass a gate; record pending or obtain an explicit choice"
+  },
+  "H2_conditional_reply": {
+    "conditional_reply": "Evidence matches for Synthetic Aurora Fund only if the offer is extended; otherwise hold.",
+    "gate_current": true
+  },
+  "R4_6_discovery_scope": {
+    "coverage_current": false,
+    "old_gate_current": true,
+    "tracker_prepare": "prepared_only"
+  },
+  "R2_7_panel_accounting": {
+    "error": "Council completion needs resolved material findings, reasoned resolution and preserved dissent",
+    "submitted_calls": 12,
+    "recorded_calls": 0,
+    "recorded_opens": 0
+  },
+  "R2_9_relationship_path": {
+    "disconnected_path_without_event_dates_accepted": true
+  }
+}

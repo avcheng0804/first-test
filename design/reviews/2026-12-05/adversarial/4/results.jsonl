@@ -1,0 +1,123 @@
+{
+  "probe": "missing_tracker_disposition",
+  "result": {
+    "passed": [
+      "d-offer",
+      "d-award"
+    ],
+    "covered": [
+      "d-offer"
+    ],
+    "next_required": "proposed content accepted or held as recorded; no live tracker write or Manager approval implied"
+  }
+}
+{
+  "probe": "unchanged_cannot_be_reviewed",
+  "result": {
+    "reconciliation_prepare": "No proposed changes to review",
+    "next_required": "tracker-reviewer or inspect unchanged records"
+  }
+}
+{
+  "probe": "missing_human_correction",
+  "result": {
+    "human_feedback_in_packet": false,
+    "correction_findings": []
+  }
+}
+{
+  "probe": "missing_public_recovery",
+  "result": {
+    "public_recovery_request_in_packet": false,
+    "correction_findings": []
+  }
+}
+{
+  "probe": "missing_original_context",
+  "result": {
+    "original_note_in_source_packet": false,
+    "source_packet_context": {
+      "availability": "mock",
+      "records": [
+        {
+          "id": "ctx-one",
+          "source_ids": [
+            "note-one"
+          ],
+          "statement": "User reported grant; no invitation"
+        }
+      ],
+      "limits": []
+    },
+    "tracker_input_keys": [
+      "cases",
+      "tracker",
+      "decisions",
+      "source_approvals",
+      "decision_fingerprints",
+      "tracker_fingerprint",
+      "correction_findings"
+    ],
+    "context_result_in_tracker_packet": false
+  }
+}
+{
+  "probe": "unbound_supplied_fact",
+  "result": {
+    "bundle_accepted_without_context_ref": true,
+    "original_note_change_invalidates": false,
+    "supplied_source_passed": true
+  }
+}
+{
+  "probe": "unreachable_invitation",
+  "result": {
+    "without_applicant": "r-offer: invitation must match this applicant and route scope",
+    "adding_applicant": "Funding Reviewer cannot alter the public need"
+  }
+}
+{
+  "probe": "stale_coverage_advancement",
+  "result": {
+    "coverage_current": false,
+    "old_source_gate_current": true,
+    "tracker_prepared": true
+  }
+}
+{
+  "probe": "unresolved_finding_pass",
+  "result": {
+    "source_gate_current_with_unresolved_material_finding": true
+  }
+}
+{
+  "probe": "retired_decision_resume",
+  "result": {
+    "ingest_result": "Blocked: Missing dependency: d-offer",
+    "resume_status_result": "Blocked: Missing dependency: d-offer",
+    "last_receipt_disposition": "ingested",
+    "owner_output_cleared": true
+  }
+}
+{
+  "probe": "spent_budget_prepare",
+  "result": {
+    "spent_source_checker_opens": 30,
+    "next_prepare_status": "prepared_only",
+    "packet_has_remaining_budget": false,
+    "packet_verification_policy": {
+      "queries": 6,
+      "opens": 30
+    }
+  }
+}
+{
+  "probe": "hidden_decisive_view_fields",
+  "result": {
+    "radar_trigger_in_view": false,
+    "radar_fallback_date_in_view": false,
+    "radar_trigger_source_in_view": false,
+    "strategic_reason_in_view": false,
+    "urgency_basis_in_view": false
+  }
+}

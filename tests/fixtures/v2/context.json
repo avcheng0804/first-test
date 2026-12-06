@@ -1,0 +1,15 @@
+{
+  "public_safe": true,
+  "availability": "mock",
+  "records": [
+    {
+      "id": "note-one",
+      "statement": "SYNTHETIC_CONTEXT_CANARY: a user reports an existing grant; no new invitation is documented.",
+      "observed_at": "2026-12-06",
+      "source": "Synthetic supplied note",
+      "status": "user_reported_grant",
+      "event_date": "unknown",
+      "limits": "Synthetic user report, not an invitation"
+    }
+  ]
+}

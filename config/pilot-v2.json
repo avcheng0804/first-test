@@ -1,0 +1,46 @@
+{
+  "policy_version": "funding-v2-pilot-2",
+  "discovery": {
+    "initial_queries": 12,
+    "initial_opens": 24,
+    "expansion_rounds": 2,
+    "expansion_queries": 4,
+    "expansion_opens": 8,
+    "total_queries": 20,
+    "total_opens": 40
+  },
+  "coverage": {
+    "opens": 6
+  },
+  "qualification": {
+    "queries": 6,
+    "opens": 30
+  },
+  "verification": {
+    "queries": 6,
+    "opens": 30
+  },
+  "context": {
+    "opens": 8,
+    "overlap_leads_per_funder": 2,
+    "maximum_edges": 2
+  },
+  "total_source_open_attempts": 114,
+  "correction_cycles": 2,
+  "routine_invocations": 24,
+  "council": {
+    "members": 6,
+    "synthesizers": 2,
+    "adversarial_reviewers": 4,
+    "invocations": 12,
+    "repair_invocations": 3,
+    "maximum_total_invocations": 39,
+    "triggers": [
+      "user_request",
+      "material_policy_change",
+      "consequential_unresolved_conflict",
+      "unfamiliar_material_decision_rules"
+    ]
+  },
+  "notes": "Adjustable pilot ceilings, not quality thresholds. Failed/partial observed work counts. Research budgets are shared. Packets disclose remaining allowances. Runtime panel dispatch is host-managed; limited material repair requires three actual recorded fresh checks/correction steps and keeps the original twelve reports. No model API client."
+}

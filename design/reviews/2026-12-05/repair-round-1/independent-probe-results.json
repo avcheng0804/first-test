@@ -1,0 +1,492 @@
+{
+  "F02_reconciliation_return": {
+    "default_prepare_error": "No decisions available for this stage",
+    "explicit_selection_prepare_error": "Current evidence decisions are required for: d-offer, d-award",
+    "correction_record": [
+      {
+        "owner": "tracker-reviewer",
+        "target_id": "reconciliation",
+        "fingerprint": "d1307b0bf88a611e43beb2f5b1fb8884bdd0ab1821812dff24336695c7245cd5",
+        "message": "RECON_FIX_TOKEN",
+        "finding": {
+          "id": "recon-issue",
+          "requirement": "Matching must be correct",
+          "evidence_or_reproducer": "RECON_FIX_TOKEN",
+          "severity": "material",
+          "owner": "tracker-reviewer",
+          "affected_versions": {
+            "reconciliation": "d1307b0bf88a611e43beb2f5b1fb8884bdd0ab1821812dff24336695c7245cd5"
+          },
+          "disposition": "open",
+          "residual_dissent": ""
+        },
+        "origin_event": "finding:recon-issue:fixture-agent-8",
+        "id": "correction-7a60f2c6557a0a30",
+        "status": "open",
+        "created_at": "2026-12-06T03:22:59.185497+00:00",
+        "audience": "authorized_owner",
+        "prior_artifact": {
+          "need": {
+            "id": "need",
+            "title": "Support coastal monitoring by applicant status unknown.",
+            "brief": "Support coastal monitoring by applicant status unknown.\n",
+            "revision": 1,
+            "deps": []
+          },
+          "cases": [
+            {
+              "id": "case-aurora",
+              "funder": {
+                "name": "Synthetic Aurora Fund",
+                "origin": "public_discovery",
+                "aliases": []
+              },
+              "evidence": [
+                {
+                  "id": "e-offer",
+                  "locator": "https://example.org/aurora/current-offer",
+                  "passage": "Synthetic 2026 offer supports monitoring costs. Questions use the published route; applicant legal form remains to check.",
+                  "opened_at": "2026-12-06",
+                  "source_date": "2026-12-01",
+                  "retrieval": "success",
+                  "content_revision": "1",
+                  "deps": []
+                }
+              ],
+              "claims": [
+                {
+                  "id": "c-offer",
+                  "statement": "A current official synthetic offer funds monitoring costs; this applicant's eligibility remains unknown.",
+                  "scope": "2026 Aurora monitoring offer",
+                  "classification": "fact",
+                  "limits": "No past awards verified; an open offer does not prove applicant eligibility.",
+                  "deps": [
+                    "e-offer"
+                  ]
+                }
+              ],
+              "funding_examples": [],
+              "routes": [
+                {
+                  "id": "r-offer",
+                  "type": "published_inquiry",
+                  "status": "published_inquiry",
+                  "usable": true,
+                  "scope": "2026 Aurora monitoring offer",
+                  "deps": [
+                    "c-offer"
+                  ]
+                }
+              ],
+              "opportunities": [
+                {
+                  "id": "o-offer",
+                  "name": "2026 monitoring offer",
+                  "status": "open",
+                  "status_checked_at": "2026-12-06",
+                  "funded_purpose": "Monitoring costs",
+                  "terms": "Applicant legal form requires clarification; published question route is usable.",
+                  "route_id": "r-offer",
+                  "deps": [
+                    "c-offer",
+                    "r-offer"
+                  ]
+                }
+              ],
+              "decisions": [
+                {
+                  "id": "d-offer",
+                  "revision": 1,
+                  "outcome": "current_opportunity",
+                  "scope": "2026 Aurora monitoring offer",
+                  "evidence_basis": "verified_current_offer",
+                  "funded_precedent": "unknown",
+                  "Action": "Ask the Manager whether to approve an inquiry about this applicant's legal status through the published question route.",
+                  "Why Review": "A relevant current offer and question route are documented; applicant eligibility needs clarification.",
+                  "strategic_value": {
+                    "level": "relevant",
+                    "reason": "Funds the requested monitoring costs."
+                  },
+                  "urgency": {
+                    "level": "routine",
+                    "basis": "No verified application deadline.",
+                    "date": null
+                  },
+                  "unknowns": [
+                    "Applicant legal form",
+                    "Prior comparable awards"
+                  ],
+                  "manager_step": {
+                    "question": "Does this applicant's legal form qualify?",
+                    "route": "Published question route",
+                    "risk": "Applicant status unverified",
+                    "timing": "No verified deadline"
+                  },
+                  "display": {
+                    "Opportunity": "2026 monitoring offer",
+                    "Access path": "Published question route",
+                    "Verified support type": "Monitoring project costs",
+                    "Timing": "Current offer checked 2026-12-06; no verified deadline",
+                    "Relationship status": "No relationship evidence"
+                  },
+                  "deps": [
+                    "o-offer",
+                    "c-offer"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "case-estuary",
+              "funder": {
+                "name": "Synthetic Estuary Trust",
+                "origin": "public_discovery",
+                "aliases": []
+              },
+              "evidence": [
+                {
+                  "id": "e-award",
+                  "locator": "https://example.org/estuary/award",
+                  "passage": "Synthetic university received a restricted monitoring grant in 2021.",
+                  "opened_at": "2026-12-06",
+                  "source_date": "2021-06-01",
+                  "retrieval": "success",
+                  "content_revision": "1",
+                  "deps": []
+                }
+              ],
+              "claims": [
+                {
+                  "id": "c-award",
+                  "statement": "The funder made a restricted monitoring project grant to a university in 2021.",
+                  "scope": "2021 university monitoring award",
+                  "classification": "fact",
+                  "limits": "Historical support does not establish current access or this applicant's eligibility.",
+                  "deps": [
+                    "e-award"
+                  ]
+                }
+              ],
+              "funding_examples": [
+                {
+                  "id": "a-award",
+                  "recipient": "Synthetic Coast University",
+                  "activity": "Coastal monitoring",
+                  "support_type": "restricted project grant",
+                  "award_date": "2021",
+                  "deps": [
+                    "c-award"
+                  ]
+                }
+              ],
+              "routes": [],
+              "opportunities": [],
+              "decisions": [
+                {
+                  "id": "d-award",
+                  "revision": 1,
+                  "outcome": "radar",
+                  "scope": "Future monitoring mechanism from Estuary Trust",
+                  "evidence_basis": "verified_award",
+                  "Action": "Review the official program page when a successor monitoring call is announced, or on the fallback date.",
+                  "Why Review": "Historical fit is documented; no current route has been verified.",
+                  "strategic_value": {
+                    "level": "relevant",
+                    "reason": "Past support matches coastal monitoring."
+                  },
+                  "urgency": {
+                    "level": "routine",
+                    "basis": "No current call or deadline verified.",
+                    "date": null
+                  },
+                  "unknowns": [
+                    "Current access",
+                    "Applicant eligibility"
+                  ],
+                  "revisit": {
+                    "trigger": "Official successor monitoring-call notice",
+                    "source": "https://example.org/estuary/programs",
+                    "fallback_date": "2027-03-01"
+                  },
+                  "display": {
+                    "Opportunity": "Historical monitoring award; successor unknown",
+                    "Verified support type": "Restricted project support",
+                    "Timing": "2021 award; no current application dates"
+                  },
+                  "deps": [
+                    "a-award",
+                    "c-award"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      }
+    ],
+    "status": {
+      "mode": "fixture",
+      "dispatch": "host-managed; preparation is not execution",
+      "invocations_recorded": 8,
+      "council_invocations_recorded": 0,
+      "decisions": [
+        {
+          "id": "d-offer",
+          "name": "Synthetic Aurora Fund",
+          "outcome": "current_opportunity",
+          "source_checks_current": true,
+          "qualification_current": true,
+          "evidence_gate_current": false,
+          "human_evidence_decision": "evidence_matches",
+          "next": "human evidence decision"
+        },
+        {
+          "id": "d-award",
+          "name": "Synthetic Estuary Trust",
+          "outcome": "radar",
+          "source_checks_current": true,
+          "qualification_current": true,
+          "evidence_gate_current": false,
+          "human_evidence_decision": "evidence_matches",
+          "next": "human evidence decision"
+        }
+      ],
+      "proposals": [
+        {
+          "id": "proposal-one",
+          "kind": "Update",
+          "current": false,
+          "review_current": false,
+          "human_tracker_decision": "stale",
+          "accepted": false
+        }
+      ],
+      "remaining_budget": {
+        "routine_calls": 16,
+        "total_calls": 31,
+        "panel_repair_calls": 3,
+        "shared_open_attempts": 112,
+        "shared_queries": 31
+      },
+      "usage_blocker": null,
+      "dispositions": [
+        {
+          "decision_id": "d-offer",
+          "decision_fingerprint": "fa82bf0b6863acacdf1298197847a72b0ad909ec4e960e69886f23c8fa582e9f",
+          "tracker_fingerprint": "e393a1f5bdadf59caf5f0587e432b2c049c1b6dad27f7a66054724229fbb8d3d",
+          "reason": "Synthetic reconciliation",
+          "kind": "proposal",
+          "proposal_id": "proposal-one"
+        },
+        {
+          "decision_id": "d-award",
+          "decision_fingerprint": "685d8ece0b4c85a83ebc3da6cb8c52db7e840dcfca996725e7ae5a24238de622",
+          "tracker_fingerprint": "e393a1f5bdadf59caf5f0587e432b2c049c1b6dad27f7a66054724229fbb8d3d",
+          "reason": "Synthetic reconciliation",
+          "kind": "unchanged",
+          "row_id": "SYN-002"
+        }
+      ],
+      "retired_decisions": [],
+      "obsolete_proposals": [],
+      "corrections": [
+        {
+          "id": "correction-7a60f2c6557a0a30",
+          "owner": "tracker-reviewer",
+          "status": "open"
+        }
+      ],
+      "missing_dispositions": [],
+      "next_required": "complete source checks, qualification review, and explicit human evidence decisions for pending decisions",
+      "limits": {
+        "source_truth": "not mechanically proven",
+        "human_events": "host-observed attribution required",
+        "fixture_completion": "never real human completion",
+        "context": "mock"
+      }
+    }
+  },
+  "F11_unselected_findings": {
+    "selected": [
+      "d-offer"
+    ],
+    "unselected_token_present": true,
+    "through": [
+      {
+        "agent_id": "fixture-agent-8",
+        "checked_sources": [],
+        "findings": [
+          {
+            "affected_versions": {
+              "d-award": "685d8ece0b4c85a83ebc3da6cb8c52db7e840dcfca996725e7ae5a24238de622"
+            },
+            "disposition": "open",
+            "evidence_or_reproducer": "UNSELECTED_PRIVATE_CONTEXT_TOKEN planned introduction to unrelated funder",
+            "id": "recon-issue",
+            "owner": "tracker-reviewer",
+            "requirement": "Matching must be correct",
+            "residual_dissent": "",
+            "severity": "material"
+          }
+        ],
+        "fingerprint": "d1307b0bf88a611e43beb2f5b1fb8884bdd0ab1821812dff24336695c7245cd5",
+        "input_fingerprint": "a07823334eecbae4c252e40c0fac29767fe0396fa2bd32774060ccb20070c869",
+        "mode": "fixture",
+        "policy": "cb3808238454862808872e620636aaff36b937773c362565dc390b977bad1759",
+        "recorded_at": "2026-12-06T03:22:59.309907+00:00",
+        "role": "reconciliation-reviewer",
+        "target_id": "reconciliation",
+        "verdict": "needs_correction"
+      }
+    ]
+  },
+  "F09_fresh_source_failure_view": {
+    "failure_shown": false,
+    "historical_success_shown": true,
+    "view": "# Evidence and next moves\n\nSynthetic fixture run.\n\nAfter checking these links, do the claims and their limits match? Choose Evidence matches, Needs correction, or Hold.\n\nThis decision reviews the evidence record. It does not confirm eligibility, tracker inclusion, or contact.\n\n## Funding need: Support coastal monitoring by applicant status unknown.\n\nSupport coastal monitoring by applicant status unknown.\n\n\n## Synthetic Aurora Fund \u00b7 1 \u00b7 current_opportunity\n\nScope: 2026 Aurora monitoring offer\n\nAction: Ask the Manager whether to approve an inquiry about this applicant's legal status through the published question route.\n\nWhy review: A relevant current offer and question route are documented; applicant eligibility needs clarification.\n\nEvidence basis: verified_current_offer. Review: Pending.\n\nSources: https://example.org/aurora/current-offer\n\nUnknowns: Applicant legal form; Prior comparable awards\n\nStrategic value: relevant. Reason: Funds the requested monitoring costs.\nUrgency: routine. Basis: No verified application deadline.. Date: unknown\n\nFunded precedent: unknown\n\nClaim for Synthetic Aurora Fund (fact; 2026 Aurora monitoring offer): A current official synthetic offer funds monitoring costs; this applicant's eligibility remains unknown.\nLimits: No past awards verified; an open offer does not prove applicant eligibility.\nEvidence mapping: https://example.org/aurora/current-offer\n\nSource: https://example.org/aurora/current-offer\nRetrieval: success; opened/observed: 2026-12-06; source date: 2026-12-01; event date: unknown\nPassage: Synthetic 2026 offer supports monitoring costs. Questions use the published route; applicant legal form remains to check.\n\nRoute for Synthetic Aurora Fund: published_inquiry; status: published_inquiry; scope: 2026 Aurora monitoring offer\n\n## Synthetic Estuary Trust \u00b7 1 \u00b7 radar\n\nScope: Future monitoring mechanism from Estuary Trust\n\nAction: Review the official program page when a successor monitoring call is announced, or on the fallback date.\n\nWhy review: Historical fit is documented; no current route has been verified.\n\nEvidence basis: verified_award. Review: Pending.\n\nSources: https://example.org/estuary/award\n\nUnknowns: Current access; Applicant eligibility\n\nStrategic value: relevant. Reason: Past support matches coastal monitoring.\nUrgency: routine. Basis: No current call or deadline verified.. Date: unknown\n\nRadar trigger/source/fallback date: trigger: Official successor monitoring-call notice; source: https://example.org/estuary/programs; fallback_date: 2027-03-01\n\nClaim for Synthetic Estuary Trust (fact; 2021 university monitoring award): The funder made a restricted monitoring project grant to a university in 2021.\nLimits: Historical support does not establish current access or this applicant's eligibility.\nEvidence mapping: https://example.org/estuary/award\n\nSource: https://example.org/estuary/award\nRetrieval: success; opened/observed: 2026-12-06; source date: 2021-06-01; event date: unknown\nPassage: Synthetic university received a restricted monitoring grant in 2021.\n"
+  },
+  "F03_held_end": {
+    "next_required": "complete source checks, qualification review, and explicit human evidence decisions for pending decisions",
+    "decisions": [
+      {
+        "id": "d-offer",
+        "name": "Synthetic Aurora Fund",
+        "outcome": "current_opportunity",
+        "source_checks_current": true,
+        "qualification_current": true,
+        "evidence_gate_current": false,
+        "human_evidence_decision": "evidence_matches",
+        "next": "owner correction or fresh correction verification: funding-reviewer"
+      },
+      {
+        "id": "d-award",
+        "name": "Synthetic Estuary Trust",
+        "outcome": "radar",
+        "source_checks_current": true,
+        "qualification_current": true,
+        "evidence_gate_current": true,
+        "human_evidence_decision": "evidence_matches",
+        "next": "reconciliation"
+      }
+    ],
+    "dispositions": [
+      {
+        "decision_id": "d-offer",
+        "decision_fingerprint": "fa82bf0b6863acacdf1298197847a72b0ad909ec4e960e69886f23c8fa582e9f",
+        "tracker_fingerprint": "e393a1f5bdadf59caf5f0587e432b2c049c1b6dad27f7a66054724229fbb8d3d",
+        "reason": "Synthetic reconciliation",
+        "kind": "hold",
+        "question": "HOLD_TOKEN: Resolve identity of this record",
+        "owner": "funding-reviewer"
+      },
+      {
+        "decision_id": "d-award",
+        "decision_fingerprint": "685d8ece0b4c85a83ebc3da6cb8c52db7e840dcfca996725e7ae5a24238de622",
+        "tracker_fingerprint": "e393a1f5bdadf59caf5f0587e432b2c049c1b6dad27f7a66054724229fbb8d3d",
+        "reason": "Synthetic reconciliation",
+        "kind": "unchanged",
+        "row_id": "SYN-002"
+      }
+    ]
+  },
+  "F10_panel_finding_packet": {
+    "first_finding_body_present": false,
+    "owner_finding_body_present": false,
+    "panel_inputs": {
+      "from_fingerprint": "7e34c0673ae04225de668d2409265fdce3308c5c1fa21c1d8cb19b500e2de9dd",
+      "current_fingerprint": "7e34c0673ae04225de668d2409265fdce3308c5c1fa21c1d8cb19b500e2de9dd",
+      "material_finding_ids": [
+        "finding-one"
+      ]
+    },
+    "owner_corrections": []
+  },
+  "F05_material_downgrade": {
+    "before": {
+      "d-offer": false,
+      "d-award": false
+    },
+    "after": {
+      "d-offer": false,
+      "d-award": true
+    },
+    "remaining_open_findings_d_award": [],
+    "corrections": [
+      {
+        "owner": "funding-reviewer",
+        "target_id": "d-offer",
+        "fingerprint": "fa82bf0b6863acacdf1298197847a72b0ad909ec4e960e69886f23c8fa582e9f",
+        "message": "MULTI_UNRESOLVED_TOKEN",
+        "finding": {
+          "id": "recon-issue",
+          "requirement": "Matching must be correct",
+          "evidence_or_reproducer": "MULTI_UNRESOLVED_TOKEN",
+          "severity": "material",
+          "owner": "funding-reviewer",
+          "affected_versions": {
+            "d-offer": "fa82bf0b6863acacdf1298197847a72b0ad909ec4e960e69886f23c8fa582e9f",
+            "d-award": "685d8ece0b4c85a83ebc3da6cb8c52db7e840dcfca996725e7ae5a24238de622"
+          },
+          "disposition": "open",
+          "residual_dissent": ""
+        },
+        "origin_event": "finding:recon-issue:fixture-agent-7",
+        "id": "correction-1a3a22f34ac63ce2",
+        "status": "open",
+        "created_at": "2026-12-06T03:22:59.646128+00:00",
+        "audience": "authorized_owner",
+        "prior_artifact": {
+          "id": "d-offer",
+          "revision": 1,
+          "outcome": "current_opportunity",
+          "scope": "2026 Aurora monitoring offer",
+          "evidence_basis": "verified_current_offer",
+          "funded_precedent": "unknown",
+          "Action": "Ask the Manager whether to approve an inquiry about this applicant's legal status through the published question route.",
+          "Why Review": "A relevant current offer and question route are documented; applicant eligibility needs clarification.",
+          "strategic_value": {
+            "level": "relevant",
+            "reason": "Funds the requested monitoring costs."
+          },
+          "urgency": {
+            "level": "routine",
+            "basis": "No verified application deadline.",
+            "date": null
+          },
+          "unknowns": [
+            "Applicant legal form",
+            "Prior comparable awards"
+          ],
+          "manager_step": {
+            "question": "Does this applicant's legal form qualify?",
+            "route": "Published question route",
+            "risk": "Applicant status unverified",
+            "timing": "No verified deadline"
+          },
+          "display": {
+            "Opportunity": "2026 monitoring offer",
+            "Access path": "Published question route",
+            "Verified support type": "Monitoring project costs",
+            "Timing": "Current offer checked 2026-12-06; no verified deadline",
+            "Relationship status": "No relationship evidence"
+          },
+          "deps": [
+            "o-offer",
+            "c-offer"
+          ]
+        }
+      }
+    ]
+  },
+  "F09_canonical_terms_view": {
+    "terms_shown": false,
+    "dates_shown": false
+  },
+  "F11_compound_reply_scope": {
+    "selected": [
+      "d-offer"
+    ],
+    "unselected_reply_present": true,
+    "approval_reply": "Pass d-offer. Hold d-award because UNSELECTED_REPLY_CONTEXT_TOKEN describes a private route."
+  }
+}

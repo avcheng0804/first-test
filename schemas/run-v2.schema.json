@@ -1,0 +1,1468 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:funding:run-v2",
+  "title": "Funding run v2 canonical case bundle and handoff definitions",
+  "description": "Python standard-library validators enforce dependencies/stage/patch rules beyond this structural schema. Neither proves source truth, actual host execution, or human action.",
+  "$ref": "#/$defs/bundle",
+  "$defs": {
+    "need": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "description": "Globally unique stable ID within the bundle."
+        },
+        "deps": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "description": "IDs of all material records relied on, including indirect source/route/claim relationships."
+          }
+        },
+        "revision": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "brief": {
+          "type": "string"
+        },
+        "applicant_id": {
+          "type": "string",
+          "description": "Required when claiming an invitation to this applicant. Unknown means omitted, never guessed."
+        },
+        "title": {
+          "type": "string",
+          "description": "Host-owned readable title, separate from stable node ID. Derived from first brief heading/line when not supplied."
+        }
+      },
+      "required": [
+        "id",
+        "deps",
+        "brief"
+      ],
+      "additionalProperties": true,
+      "description": "Copy the exact public need provided by the host. Only host revise-need changes it."
+    },
+    "evidence": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "description": "Globally unique stable ID within the bundle."
+        },
+        "deps": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "description": "IDs of all material records relied on, including indirect source/route/claim relationships."
+          }
+        },
+        "revision": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "locator": {
+          "type": "string",
+          "description": "Public URL plus passage locator, or safe supplied-note reference."
+        },
+        "passage": {
+          "type": "string"
+        },
+        "source_date": {
+          "type": "string"
+        },
+        "event_date": {
+          "type": "string"
+        },
+        "opened_at": {
+          "type": "string"
+        },
+        "retrieval": {
+          "enum": [
+            "success",
+            "failed",
+            "cached",
+            "supplied"
+          ]
+        },
+        "content_revision": {
+          "type": "string"
+        },
+        "context_ref": {
+          "type": "string",
+          "description": "For supplied relationship facts, ID of actual context output record. That record must name source_ids from supplied context."
+        }
+      },
+      "required": [
+        "id",
+        "deps",
+        "locator",
+        "passage",
+        "opened_at",
+        "retrieval"
+      ],
+      "additionalProperties": true,
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "retrieval": {
+                "const": "supplied"
+              }
+            },
+            "required": [
+              "retrieval"
+            ]
+          },
+          "then": {
+            "required": [
+              "context_ref"
+            ]
+          }
+        }
+      ]
+    },
+    "claim": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "description": "Globally unique stable ID within the bundle."
+        },
+        "deps": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "description": "IDs of all material records relied on, including indirect source/route/claim relationships."
+          }
+        },
+        "revision": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "statement": {
+          "type": "string"
+        },
+        "scope": {
+          "type": "string"
+        },
+        "classification": {
+          "enum": [
+            "fact",
+            "inference",
+            "unknown"
+          ]
+        },
+        "limits": {
+          "type": "string"
+        },
+        "claim_type": {
+          "type": "string"
+        },
+        "applicant": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "id",
+        "deps",
+        "statement",
+        "scope",
+        "classification",
+        "limits"
+      ],
+      "additionalProperties": true,
+      "description": "Fact/inference needs evidence in its dependency closure. Unknown legal form cannot support rejection. Exclusions stay at the scope actually established."
+    },
+    "funding_example": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "description": "Globally unique stable ID within the bundle."
+        },
+        "deps": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "description": "IDs of all material records relied on, including indirect source/route/claim relationships."
+          }
+        },
+        "revision": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "recipient": {
+          "type": "string"
+        },
+        "activity": {
+          "type": "string"
+        },
+        "support_type": {
+          "type": "string"
+        },
+        "award_date": {
+          "type": "string"
+        },
+        "project_dates": {
+          "type": "string"
+        },
+        "amount": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "id",
+        "deps",
+        "recipient",
+        "activity",
+        "support_type"
+      ],
+      "additionalProperties": true,
+      "description": "deps must include evidence-linked claims. Award/project dates never become application dates."
+    },
+    "opportunity": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "description": "Globally unique stable ID within the bundle."
+        },
+        "deps": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "description": "IDs of all material records relied on, including indirect source/route/claim relationships."
+          }
+        },
+        "revision": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "name": {
+          "type": "string"
+        },
+        "status": {
+          "enum": [
+            "open",
+            "rolling",
+            "invited",
+            "invitation_only",
+            "closed",
+            "historical",
+            "unknown"
+          ]
+        },
+        "status_checked_at": {
+          "type": "string"
+        },
+        "funded_purpose": {
+          "type": "string"
+        },
+        "terms": {
+          "type": "string"
+        },
+        "route_id": {
+          "type": "string"
+        },
+        "application_dates": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "id",
+        "deps",
+        "name",
+        "status"
+      ],
+      "additionalProperties": true,
+      "description": "Current-offer admission needs open/rolling/invited status, current check date, funded purpose, terms and route dependency. Old calls need an actual successor notice before claiming reopening."
+    },
+    "edge": {
+      "type": "object",
+      "properties": {
+        "from": {
+          "type": "string"
+        },
+        "to": {
+          "type": "string"
+        },
+        "status": {
+          "enum": [
+            "user_reported_grant",
+            "past_grant",
+            "current_grant",
+            "contact",
+            "planned_introduction",
+            "completed_introduction",
+            "overlap",
+            "willingness",
+            "explicit_invitation"
+          ]
+        },
+        "event_date": {
+          "type": "string",
+          "description": "Actual event date or literal unknown."
+        },
+        "observed_at": {
+          "type": "string"
+        },
+        "claim_id": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "from",
+        "to",
+        "status",
+        "observed_at",
+        "claim_id",
+        "event_date"
+      ],
+      "additionalProperties": true
+    },
+    "route": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "description": "Globally unique stable ID within the bundle."
+        },
+        "deps": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "description": "IDs of all material records relied on, including indirect source/route/claim relationships."
+          }
+        },
+        "revision": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "type": {
+          "type": "string"
+        },
+        "status": {
+          "type": "string"
+        },
+        "scope": {
+          "type": "string"
+        },
+        "usable": {
+          "type": "boolean"
+        },
+        "invitation_claim": {
+          "type": "string"
+        },
+        "edges": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/edge"
+          },
+          "maxItems": 2
+        },
+        "subject_id": {
+          "type": "string"
+        },
+        "destination_id": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "id",
+        "deps",
+        "type",
+        "status"
+      ],
+      "additionalProperties": true,
+      "description": "Invited requires a dependent applicant_invitation claim matching need.applicant_id and route/decision scope. Policy invitation-only is distinct. Each relationship edge needs evidence; overlap is not willingness. A claimed route with edges requires subject_id and destination_id: one direct edge or two contiguous edges through one intermediary. Disconnected overlaps are leads, not a route. Overlap/planned introduction cannot be usable access."
+    },
+    "value": {
+      "type": "object",
+      "properties": {
+        "level": {
+          "type": "string"
+        },
+        "reason": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "level",
+        "reason"
+      ],
+      "additionalProperties": true
+    },
+    "urgency": {
+      "type": "object",
+      "properties": {
+        "level": {
+          "type": "string"
+        },
+        "basis": {
+          "type": "string"
+        },
+        "date": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      },
+      "required": [
+        "level",
+        "basis"
+      ],
+      "additionalProperties": true,
+      "description": "Urgent needs a verified date. Strategic value is separate; no invented funding probability."
+    },
+    "revisit": {
+      "type": "object",
+      "properties": {
+        "trigger": {
+          "type": "string"
+        },
+        "source": {
+          "type": "string"
+        },
+        "fallback_date": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "trigger",
+        "source",
+        "fallback_date"
+      ],
+      "additionalProperties": true,
+      "description": "Observable trigger plus fallback date; not a monitoring service."
+    },
+    "historical_correction": {
+      "type": "object",
+      "properties": {
+        "old": {},
+        "new": {},
+        "supersession_reason": {
+          "type": "string"
+        },
+        "claim_id": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "old",
+        "new",
+        "supersession_reason",
+        "claim_id"
+      ],
+      "additionalProperties": true,
+      "description": "Only Funding Reviewer drafts an evidence-linked correction of historical error; source gate renews before tracker patch."
+    },
+    "decision": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "description": "Globally unique stable ID within the bundle."
+        },
+        "deps": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "description": "IDs of all material records relied on, including indirect source/route/claim relationships."
+          }
+        },
+        "revision": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "outcome": {
+          "enum": [
+            "current_opportunity",
+            "relationship_development",
+            "targeted_research",
+            "radar",
+            "hold",
+            "exclude_scope"
+          ]
+        },
+        "scope": {
+          "type": "string"
+        },
+        "evidence_basis": {
+          "enum": [
+            "verified_award",
+            "verified_current_offer",
+            "unverified_lead"
+          ]
+        },
+        "funded_precedent": {
+          "enum": [
+            "verified",
+            "unknown",
+            "none_reported_by_source"
+          ]
+        },
+        "Action": {
+          "type": "string"
+        },
+        "Why Review": {
+          "type": "string"
+        },
+        "strategic_value": {
+          "$ref": "#/$defs/value"
+        },
+        "urgency": {
+          "$ref": "#/$defs/urgency"
+        },
+        "unknowns": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "revisit": {
+          "$ref": "#/$defs/revisit"
+        },
+        "research_question": {
+          "type": "string"
+        },
+        "next_source": {
+          "type": "string"
+        },
+        "blocker": {
+          "type": "string"
+        },
+        "exclusion_scope": {
+          "type": "string"
+        },
+        "exclusion_claim": {
+          "type": "string"
+        },
+        "fit_reason": {
+          "type": "string"
+        },
+        "internal_check": {
+          "type": "string"
+        },
+        "display": {
+          "type": "object",
+          "properties": {
+            "Opportunity": {
+              "type": "string"
+            },
+            "Description & Fit": {
+              "type": "string"
+            },
+            "Verified support type": {
+              "type": "string"
+            },
+            "Source": {
+              "type": "string"
+            },
+            "Access path": {
+              "type": "string"
+            },
+            "Timing": {
+              "type": "string"
+            },
+            "Unresolved requirements": {
+              "type": "string"
+            },
+            "Relationship status": {
+              "type": "string"
+            }
+          },
+          "required": [],
+          "additionalProperties": true
+        },
+        "historical_corrections": {
+          "type": "object",
+          "additionalProperties": {
+            "$ref": "#/$defs/historical_correction"
+          }
+        },
+        "manager_step": {
+          "type": "object",
+          "properties": {
+            "question": {
+              "type": "string"
+            },
+            "route": {
+              "type": "string"
+            },
+            "risk": {
+              "type": "string"
+            },
+            "timing": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "question",
+            "route",
+            "risk",
+            "timing"
+          ],
+          "additionalProperties": true
+        }
+      },
+      "required": [
+        "id",
+        "deps",
+        "outcome",
+        "scope",
+        "evidence_basis",
+        "Action",
+        "Why Review",
+        "strategic_value",
+        "urgency",
+        "unknowns"
+      ],
+      "additionalProperties": true,
+      "description": "Funding Reviewer owns exact Action and Why Review. Keep review workflow state out of both. Current opportunity needs a usable current opportunity+route even with award evidence. Radar needs revisit; targeted research needs question/source; hold needs blocker; exclude_scope needs exclusion scope and dependent claim; relationship_development needs fit_reason and internal_check."
+    },
+    "case": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "funder": {
+          "type": "object",
+          "properties": {
+            "name": {
+              "type": "string"
+            },
+            "aliases": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "origin": {
+              "enum": [
+                "public_discovery",
+                "existing_funder_review"
+              ]
+            }
+          },
+          "required": [
+            "name",
+            "origin"
+          ],
+          "additionalProperties": true
+        },
+        "funding_examples": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/funding_example"
+          }
+        },
+        "opportunities": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/opportunity"
+          }
+        },
+        "routes": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/route"
+          }
+        },
+        "claims": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/claim"
+          }
+        },
+        "evidence": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/evidence"
+          }
+        },
+        "decisions": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/decision"
+          }
+        }
+      },
+      "required": [
+        "id",
+        "funder",
+        "funding_examples",
+        "opportunities",
+        "routes",
+        "claims",
+        "evidence",
+        "decisions"
+      ],
+      "additionalProperties": true
+    },
+    "bundle": {
+      "type": "object",
+      "properties": {
+        "need": {
+          "$ref": "#/$defs/need"
+        },
+        "cases": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/case"
+          }
+        },
+        "shared_evidence": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/evidence"
+          }
+        },
+        "retirements": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "decision_id": {
+                "type": "string"
+              },
+              "reason": {
+                "type": "string"
+              },
+              "superseded_by": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              }
+            },
+            "required": [
+              "decision_id",
+              "reason",
+              "superseded_by"
+            ],
+            "additionalProperties": true
+          },
+          "description": "Required owner handoff when removing any existing decision; exactly one explicit retirement per removed ID. Host archives dependent proposals and old decisions."
+        },
+        "closeout": {
+          "type": "object",
+          "properties": {
+            "outcome": {
+              "const": "bounded_no_result"
+            },
+            "reason": {
+              "type": "string"
+            },
+            "limits": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "discovery_fingerprint": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "outcome",
+            "reason",
+            "limits",
+            "discovery_fingerprint"
+          ],
+          "additionalProperties": true,
+          "description": "Required when there are no decisions; copy the current discovery fingerprint from packet. Fresh qualification reviews result_scope without fabricating a human gate."
+        }
+      },
+      "required": [
+        "need",
+        "cases"
+      ],
+      "additionalProperties": true
+    },
+    "candidate": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "funder": {
+          "type": "string"
+        },
+        "evidence_basis": {
+          "enum": [
+            "verified_award",
+            "verified_current_offer",
+            "unverified_lead"
+          ]
+        },
+        "source_refs": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "recipient": {
+          "type": "string"
+        },
+        "activity": {
+          "type": "string"
+        },
+        "support_type": {
+          "type": "string"
+        },
+        "scope": {
+          "type": "string"
+        },
+        "limits": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "id",
+        "funder",
+        "evidence_basis",
+        "source_refs"
+      ],
+      "additionalProperties": true,
+      "description": "Offer is not award history. Record the funding link and status; logos or vague announcements remain unverified leads."
+    },
+    "discovery": {
+      "type": "object",
+      "properties": {
+        "queries": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "source_clusters": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "candidates": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/candidate"
+          }
+        },
+        "unverified_leads": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "lead": {
+                "type": "string"
+              },
+              "missing_fact": {
+                "type": "string"
+              },
+              "next_source": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "lead",
+              "missing_fact"
+            ],
+            "additionalProperties": true
+          }
+        },
+        "gaps": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "limits": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "queries",
+        "source_clusters",
+        "candidates",
+        "unverified_leads",
+        "gaps",
+        "limits"
+      ],
+      "additionalProperties": true,
+      "description": "Public only. Each result appends one immutable batch. Repeated pages from one paper remain one cluster. No forced number of names."
+    },
+    "context_record": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "statement": {
+          "type": "string"
+        },
+        "source_ids": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "minItems": 1
+        },
+        "observed_at": {
+          "type": "string"
+        },
+        "event_date": {
+          "type": "string",
+          "description": "Actual event date or literal unknown; do not substitute observed date."
+        },
+        "status": {
+          "type": "string"
+        },
+        "limits": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "id",
+        "statement",
+        "source_ids",
+        "observed_at",
+        "event_date",
+        "status",
+        "limits"
+      ],
+      "additionalProperties": true,
+      "description": "source_ids refer to actual supplied scoped safe input records. Use case evidence with context_ref to bind this record and its original notes. Public overlaps may instead be ordinary public evidence."
+    },
+    "context": {
+      "type": "object",
+      "properties": {
+        "availability": {
+          "enum": [
+            "supplied",
+            "mock",
+            "unavailable",
+            "not_supplied"
+          ]
+        },
+        "records": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/context_record"
+          }
+        },
+        "limits": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "availability",
+        "records",
+        "limits"
+      ],
+      "additionalProperties": true,
+      "description": "Availability must match input. Unavailable connectors never become successful retrieval. No private personal data in repo."
+    },
+    "check": {
+      "type": "object",
+      "properties": {
+        "evidence_id": {
+          "type": "string"
+        },
+        "retrieval": {
+          "enum": [
+            "success",
+            "failed",
+            "cached",
+            "supplied"
+          ]
+        },
+        "opened_at": {
+          "type": "string"
+        },
+        "locator": {
+          "type": "string"
+        },
+        "supported_scope": {
+          "type": "string"
+        },
+        "observation": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "evidence_id",
+        "retrieval",
+        "opened_at",
+        "locator",
+        "supported_scope",
+        "observation"
+      ],
+      "additionalProperties": true,
+      "description": "Source Checker actually opens decisive source; supplied notes are inspected as supplied, not presented as live web verification. Failure/cache cannot pass independent current verification."
+    },
+    "finding": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "requirement": {
+          "type": "string"
+        },
+        "affected_versions": {
+          "type": "object",
+          "minProperties": 1,
+          "additionalProperties": {
+            "type": "string"
+          }
+        },
+        "evidence_or_reproducer": {
+          "type": "string"
+        },
+        "severity": {
+          "enum": [
+            "material",
+            "minor"
+          ]
+        },
+        "owner": {
+          "enum": [
+            "prospect-finder",
+            "funding-reviewer",
+            "context-researcher",
+            "tracker-reviewer"
+          ]
+        },
+        "disposition": {
+          "enum": [
+            "open",
+            "resolved",
+            "accepted_minor"
+          ]
+        },
+        "verification": {
+          "type": "object",
+          "properties": {
+            "versions": {
+              "type": "object",
+              "additionalProperties": {
+                "type": "string"
+              }
+            },
+            "method": {
+              "type": "string"
+            },
+            "evidence": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "versions",
+            "method",
+            "evidence"
+          ],
+          "additionalProperties": true
+        },
+        "residual_dissent": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "id",
+        "requirement",
+        "affected_versions",
+        "evidence_or_reproducer",
+        "severity",
+        "owner",
+        "disposition",
+        "residual_dissent"
+      ],
+      "additionalProperties": true,
+      "description": "A material open finding blocks all affected current targets and cannot coexist with pass. Resolved requires verification versions exactly equal affected_versions, plus method and evidence. Minor observations may be accepted_minor. Preserve reasoned dissent. Issued finding IDs retain their requirement, owner, material severity and all affected targets across lifecycle updates. A material finding cannot become minor/accepted_minor or lose a target. Explicit fresh correction verification can resolve the associated material finding against all affected current versions. Clerical reconciliation findings owned by Tracker Reviewer block reconciliation/acceptance, not the source-approved inputs needed for author repair."
+    },
+    "review": {
+      "type": "object",
+      "properties": {
+        "target_id": {
+          "type": "string"
+        },
+        "fingerprint": {
+          "type": "string"
+        },
+        "verdict": {
+          "enum": [
+            "pass",
+            "needs_correction",
+            "hold"
+          ]
+        },
+        "findings": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/finding"
+          }
+        },
+        "checked_sources": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/check"
+          }
+        }
+      },
+      "required": [
+        "target_id",
+        "fingerprint",
+        "verdict",
+        "findings"
+      ],
+      "additionalProperties": true,
+      "description": "Address each prepared target exactly once; copy exact target fingerprint. Source Checker checks every evidence dependency. Other fresh reviewers inspect full authorized input, not only coordinator summary. Qualification must also review result_scope (actual discovery batches/case/decision set). Reconciliation target is reconciliation (complete dispositions), including no-change and holds. Current source checks remain separate from whole-result scope."
+    },
+    "change": {
+      "type": "object",
+      "properties": {
+        "old": {},
+        "new": {},
+        "reason": {
+          "type": "string"
+        },
+        "decision_refs": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "old",
+        "new",
+        "reason",
+        "decision_refs"
+      ],
+      "additionalProperties": true,
+      "description": "Old equals exact dated snapshot value; absent fields use null. New must differ. Historical fields need owner evidence-backed supersession."
+    },
+    "proposal": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "kind": {
+          "enum": [
+            "Add",
+            "Update"
+          ]
+        },
+        "target_row_id": {
+          "type": "string"
+        },
+        "decision_id": {
+          "type": "string"
+        },
+        "decision_fingerprint": {
+          "type": "string"
+        },
+        "tracker_fingerprint": {
+          "type": "string"
+        },
+        "match_basis": {
+          "type": "string"
+        },
+        "Action": {
+          "type": "string"
+        },
+        "Why Review": {
+          "type": "string"
+        },
+        "changes": {
+          "type": "object",
+          "minProperties": 1,
+          "additionalProperties": {
+            "$ref": "#/$defs/change"
+          }
+        }
+      },
+      "required": [
+        "id",
+        "kind",
+        "decision_id",
+        "decision_fingerprint",
+        "tracker_fingerprint",
+        "match_basis",
+        "Action",
+        "Why Review",
+        "changes"
+      ],
+      "additionalProperties": true,
+      "description": "Use packet decision_fingerprints and tracker_fingerprint. One proposal per material decision/target. Update requires existing target. Add old values are null. Preserve exact owner Action/Why Review in proposal and resulting row. Preserve historical Opportunity, Description & Fit, Verified support type, Recipient, Amount, Award date, Project dates; access changes belong in access field or dated note."
+    },
+    "proposals": {
+      "type": "object",
+      "properties": {
+        "input_scope": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "proposals": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/proposal"
+          }
+        },
+        "dispositions": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/disposition"
+          }
+        }
+      },
+      "required": [
+        "input_scope",
+        "proposals",
+        "dispositions"
+      ],
+      "additionalProperties": true,
+      "description": "input_scope exactly equals packet.inputs.decisions. Account for every input once. Subset replacement preserves other current dispositions. Fresh reconciliation reviews the entire disposition set, including unchanged and hold."
+    },
+    "usage": {
+      "type": "object",
+      "properties": {
+        "queries": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "open_attempts": {
+          "type": "integer",
+          "minimum": 0
+        }
+      },
+      "required": [
+        "queries",
+        "open_attempts"
+      ],
+      "additionalProperties": true,
+      "description": "Actual invocation report; failures count. No fabricated billing/token usage."
+    },
+    "result_output": {
+      "type": "object",
+      "properties": {
+        "result": {
+          "oneOf": [
+            {
+              "$ref": "#/$defs/discovery"
+            },
+            {
+              "$ref": "#/$defs/context"
+            },
+            {
+              "$ref": "#/$defs/bundle"
+            },
+            {
+              "$ref": "#/$defs/proposals"
+            }
+          ]
+        },
+        "usage": {
+          "$ref": "#/$defs/usage"
+        },
+        "limits": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "correction_resolutions": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/correction_resolution"
+          }
+        }
+      },
+      "required": [
+        "result",
+        "usage",
+        "limits"
+      ],
+      "additionalProperties": true
+    },
+    "review_output": {
+      "type": "object",
+      "properties": {
+        "reviews": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/review"
+          }
+        },
+        "usage": {
+          "$ref": "#/$defs/usage"
+        },
+        "limits": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "correction_verifications": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/correction_verification"
+          }
+        },
+        "panel_repair_verification": {
+          "$ref": "#/$defs/panel_repair_verification"
+        }
+      },
+      "required": [
+        "reviews",
+        "usage",
+        "limits"
+      ],
+      "additionalProperties": true
+    },
+    "disposition": {
+      "type": "object",
+      "properties": {
+        "decision_id": {
+          "type": "string"
+        },
+        "decision_fingerprint": {
+          "type": "string"
+        },
+        "tracker_fingerprint": {
+          "type": "string"
+        },
+        "kind": {
+          "enum": [
+            "proposal",
+            "unchanged",
+            "hold"
+          ]
+        },
+        "reason": {
+          "type": "string"
+        },
+        "proposal_id": {
+          "type": "string"
+        },
+        "row_id": {
+          "type": "string"
+        },
+        "question": {
+          "type": "string"
+        },
+        "owner": {
+          "enum": [
+            "funding-reviewer",
+            "tracker-reviewer"
+          ]
+        }
+      },
+      "required": [
+        "decision_id",
+        "decision_fingerprint",
+        "tracker_fingerprint",
+        "kind",
+        "reason"
+      ],
+      "additionalProperties": true,
+      "description": "Exactly one per selected decision. Proposal references its patch; unchanged identifies matched existing row and exact current Action/Why Review; hold identifies exact conflict/question and responsible owner. All bind current research and tracker versions."
+    },
+    "correction_resolution": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "disposition": {
+          "enum": [
+            "addressed",
+            "hold",
+            "superseded"
+          ]
+        },
+        "reason": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "id",
+        "disposition",
+        "reason"
+      ],
+      "additionalProperties": true,
+      "description": "Author addresses each delivered inputs.corrections item exactly once. Addressed/superseded is awaiting fresh verification, not closed."
+    },
+    "correction_verification": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "target_id": {
+          "type": "string"
+        },
+        "fingerprint": {
+          "type": "string"
+        },
+        "evidence": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "id",
+        "target_id",
+        "fingerprint",
+        "evidence"
+      ],
+      "additionalProperties": true,
+      "description": "Fresh responsible checker inspects the changed artifact. Use matching passed target: coverage discovery, qualification result_scope, reconciliation reconciliation, or affected source claim for context corrections. Aggregate reconciliation corrections include the prior complete disposition/patch result. A material finding closure covers every affected decision, including successors after explicit retirement."
+    },
+    "panel_repair_verification": {
+      "type": "object",
+      "properties": {
+        "from_fingerprint": {
+          "type": "string"
+        },
+        "to_fingerprint": {
+          "type": "string"
+        },
+        "verified_findings": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "remaining_material_findings": {
+          "const": 0
+        },
+        "reason": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "from_fingerprint",
+        "to_fingerprint",
+        "verified_findings",
+        "remaining_material_findings",
+        "reason"
+      ],
+      "additionalProperties": true,
+      "description": "Only the final actual Source Checker in a three-call limited panel repair may report this after inspecting revised evidence and specified material fixes. Original report set is preserved. Host checks actual ordered ingests and exact old/new whole-task scope."
+    }
+  }
+}
