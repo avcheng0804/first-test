@@ -84,6 +84,10 @@ python3 scripts/run_tools.py prepare work/runs/pilot coverage-reviewer
 
 Fixture receipts use `mode: "fixture"`. Agent identities must be fresh across ordinary and council work. Outputs include `usage: {"queries":0,"open_attempts":0}` and `limits`. Failed opens count. The host records actual reported attempts, not fabricated token or billing data. Packets/status show remaining role/shared query/open and call allowances. A Source Checker cannot prepare required public opens when its remaining allowance is too small. A justified writing-only correction can use `prepare ... --no-retrieval-reason 'reason'`; its output must report zero retrieval. This flag cannot waive a required fresh source check.
 
+Source-check observations retain the exact canonical evidence locator; put extra passage details in a separate field. The minimum open-count guard counts distinct fetched URLs, ignoring fragments and whitespace-separated passage labels. It does not replace the reported actual attempt count, which includes repeated and failed opens.
+
+After a validator defect is fixed, the host may revalidate an unchanged rejected output with `ingest RUN ROLE --invocation ORIGINAL_RECEIPT --retry-rejected 'reason'`. This does not dispatch an agent. The packet, output, original receipt and usage must match the recorded rejected invocation exactly. All current prerequisites, targets, source checks and budgets run again. A successful revalidation retains the original rejection and consumes the already-recorded effort once. Changed artifacts require a new fresh invocation; accepted invocations cannot be replayed. Do not use this path to change evidence, skip a failed check, or invent extra retrieval.
+
 ## Canonical cases, context and scopes
 
 `cases.json` contains `need`, optional `shared_evidence`, and `cases`. Each case holds a stable ID, funder identity/origin, funding examples, opportunities, routes, claims, evidence and decisions. The full fields are specified in `schemas/run-v2.schema.json`. Python adds dependency/stage/budget/patch guards; it does not run a general JSON Schema engine or establish source truth.

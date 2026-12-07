@@ -11,6 +11,7 @@ import re
 from pathlib import Path
 import sys
 from datetime import datetime, timezone
+from urllib.parse import urldefrag
 
 ROOT = Path(__file__).resolve().parents[1]
 ROLES = ("prospect-finder", "coverage-reviewer", "context-researcher", "funding-reviewer",
@@ -43,6 +44,12 @@ def canonical(value):
 
 def digest(value):
     return hashlib.sha256(canonical(value).encode()).hexdigest()
+
+
+def source_resource(locator):
+    """Count fetched resources, not anchors or passage labels on the same page."""
+    match = re.match(r"https?://\S+", locator)
+    return urldefrag(match.group(0).rstrip(";"))[0] if match else locator
 
 
 def read(path):
@@ -935,7 +942,7 @@ def merge_reconciliation(run, state, result, ids):
             add_correction(state, {"owner": item["owner"], "target_id": item["decision_id"], "fingerprint": item["decision_fingerprint"], "message": item["question"], "origin_event": "reconciliation-disposition:" + digest(item)})
 
 
-def _ingest(run, role, invocation_path):
+def _ingest(run, role, invocation_path, retry_rejected=None):
     run = run_path(run)
     state = load(run)
     m = state["manifest"]
@@ -946,13 +953,29 @@ def _ingest(run, role, invocation_path):
     require(packet["run"] == str(run.relative_to(ROOT)) and packet["role"] == role, "Packet belongs to another run/role")
     require(invocation.get("agent_id") and invocation.get("fresh") is True and invocation.get("dispatch_ref") and invocation.get("completed_at"), "Host invocation receipt needs fresh agent_id, dispatch_ref, completed_at")
     require(invocation.get("mode") == ("fixture" if m["fixture"] else "actual"), "Invocation mode does not match run; fixture execution cannot complete a real run")
-    require(invocation["agent_id"] not in prior_ids(m), "Agent identity was reused; a fresh invocation is required")
+    previous = next((x for x in m["invocations"] if x["agent_id"] == invocation["agent_id"]), None)
+    budget_state = state
+    if retry_rejected is not None:
+        require(isinstance(retry_rejected, str) and retry_rejected.strip(), "Rejected revalidation requires a reason")
+        require(previous and previous.get("disposition") == "rejected" and previous.get("role") == role,
+                "Only a recorded rejected invocation can be revalidated")
+        require(previous.get("packet_fingerprint") == digest(packet) and previous.get("output_fingerprint") == digest(output),
+                "Revalidation requires the unchanged rejected packet and output")
+        receipt_fields = ("agent_id", "fresh", "mode", "dispatch_ref", "completed_at", "packet_fingerprint")
+        require(all(previous.get(k) == invocation.get(k) for k in receipt_fields) and
+                previous.get("budget_class", "routine") == invocation.get("budget_class", "routine") and
+                previous.get("usage") == output.get("usage"), "Revalidation requires the original receipt and usage")
+        # The already charged invocation is checked once, then retained in place.
+        budget_state = copy.deepcopy(state)
+        budget_state["manifest"]["invocations"] = [x for x in budget_state["manifest"]["invocations"] if x["agent_id"] != invocation["agent_id"]]
+    else:
+        require(invocation["agent_id"] not in prior_ids(m), "Agent identity was reused; a fresh invocation is required")
     require(invocation.get("packet_fingerprint") == digest(packet), "Invocation does not bind the exact prepared packet")
     require(packet["policy"] == m["policy"], "Prepared policy is stale")
     ids = packet["inputs"].get("selected_decisions", packet["inputs"].get("decisions", selection(state)))
     budget_class = packet.get("budget_class", "routine")
     require(invocation.get("budget_class", "routine") == budget_class, "Invocation budget class does not match prepared packet")
-    prerequisites(run, state, role, ids, budget_class)
+    prerequisites(run, budget_state, role, ids, budget_class)
     for target, fp in packet["targets"].items():
         require(target_fp(state, role, target) == fp, f"Prepared target is stale: {target}")
     # Owners also bind actual inputs, including context/need/snapshot, before replacement.
@@ -965,7 +988,7 @@ def _ingest(run, role, invocation_path):
     if role == "funding-reviewer":
         require(packet["inputs"]["cases"] == state["cases"] and packet["inputs"]["context"] == m["context_result"], "Prepared qualification input is stale")
     usage = output.get("usage", {})
-    check_usage(m, role, usage, budget_class)
+    check_usage(budget_state["manifest"], role, usage, budget_class)
     require(not packet.get("no_retrieval_reason") or usage == {"queries": 0, "open_attempts": 0}, "No-retrieval correction reported retrieval work")
     reviews = []
     if role == "prospect-finder":
@@ -1012,7 +1035,7 @@ def _ingest(run, role, invocation_path):
                     require(check.get("retrieval") == ("supplied" if protected else "success") and check.get("opened_at") and check.get("supported_scope") and check.get("observation") and check.get("locator") == records[eid]["locator"], f"{key}: failed/cache/unopened source cannot pass current independent verification")
             review.update({"role": role, "policy": policy(state), "input_fingerprint": packet["input_fingerprint"], "agent_id": invocation["agent_id"], "recorded_at": now(), "mode": invocation["mode"], "limits": review.get("limits", []) + output.get("limits", [])})
         if role == "source-checker":
-            attempts = {check.get("locator") for review in reviews for check in review.get("checked_sources", []) if check.get("retrieval") in {"success", "failed"}}
+            attempts = {source_resource(check.get("locator", "")) for review in reviews for check in review.get("checked_sources", []) if check.get("retrieval") in {"success", "failed"}}
             require(usage["open_attempts"] >= len(attempts), "Source checks exceed reported independent open attempts")
         for review in reviews:
             for finding in review["findings"]:
@@ -1027,7 +1050,11 @@ def _ingest(run, role, invocation_path):
     if output.get("panel_repair_verification"):
         require(budget_class == "panel_repair" and role == "source-checker", "Only fresh panel repair checker can report repair verification")
         receipt["panel_repair_verification"] = output["panel_repair_verification"]
-    m["invocations"].append(receipt)
+    if retry_rejected is not None:
+        receipt["revalidation"] = {"reason": retry_rejected, "recorded_at": now(), "previous_receipt": previous}
+        m["invocations"][m["invocations"].index(previous)] = receipt
+    else:
+        m["invocations"].append(receipt)
     archive = inside(run / "revisions" / f"invocation-{len(m['invocations']):03d}-{digest(packet)[:12]}.json", run)
     archive.parent.mkdir(exist_ok=True)
     archive.write_text(json.dumps({"packet": packet, "output": output, "receipt": receipt}, indent=2, ensure_ascii=False) + "\n")
@@ -1035,10 +1062,10 @@ def _ingest(run, role, invocation_path):
     return status(run)
 
 
-def ingest(run, role, invocation_path):
+def ingest(run, role, invocation_path, retry_rejected=None):
     """Rejected observed attempts still consume invocation/retrieval budgets."""
     try:
-        return _ingest(run, role, invocation_path)
+        return _ingest(run, role, invocation_path, retry_rejected)
     except (Blocked, KeyError, TypeError, OSError, json.JSONDecodeError) as failure:
         if (run_path(run) / "pending-commit.json").exists():
             raise Blocked("Commit interrupted after recording intended state; use recover to finish, without re-dispatch") from failure
@@ -1513,6 +1540,7 @@ def main():
             p.add_argument("--no-retrieval-reason")
         if command == "ingest":
             p.add_argument("--invocation", required=True)
+            p.add_argument("--retry-rejected", metavar="REASON", help="Revalidate an unchanged rejected artifact and original receipt without redispatch or double charging")
     p = sub.add_parser("human")
     p.add_argument("run")
     p.add_argument("--event", required=True)
@@ -1551,7 +1579,7 @@ def main():
         elif args.command == "prepare":
             result = prepare(args.run, args.role, args.decisions.split(",") if args.decisions else None, args.budget_class, args.no_retrieval_reason)
         elif args.command == "ingest":
-            result = ingest(args.run, args.role, args.invocation)
+            result = ingest(args.run, args.role, args.invocation, args.retry_rejected)
         elif args.command == "human":
             result = human(args.run, args.event)
         elif args.command == "correct":
