@@ -11,10 +11,11 @@ Revision 2 adds broader public discovery, current official calls, scoped relatio
 - [Original and revised board](design/board-v2.md)
 - [Independent council and adversarial review](design/review-protocol-v2.md)
 - [Data and command contracts](spec/run-contract-v2.md)
+- [Gather project and relationship context](spec/context-intake-v2.md)
 
 ## Use the original project in OpenCode
 
-OpenCode needs an available model connection and local Python 3 for the standard-library helper. The current checks use Python 3.12.16 and OpenCode 1.19.6. Start OpenCode **from this repository folder**. In its chat, enter:
+OpenCode needs an available model connection, local Python 3 and Git. The intake helper uses Git to check that its private output paths are ignored. The current checks use Python 3.12.16 and OpenCode 1.19.6. Start OpenCode **from this repository folder**. In its chat, enter:
 
 ```text
 /run research the brief in sources/use-case.md using the labeled mock notes and tracker
@@ -22,7 +23,7 @@ OpenCode needs an available model connection and local Python 3 for the standard
 
 That existing brief is the Balearic coursework example. For another need, give the coordinator a different public-safe brief with the work, users, place, support sought, timing and known applicant facts. The project is not limited to the Mediterranean. Do not put real private relationship material into this repository.
 
-The coordinator prepares the run and invokes separate agents. You do not launch each agent or skill. The command is a host instruction, not a standalone background service. See the status page for what has actually been exercised in OpenCode.
+The coordinator first gathers the selected need's project and partnership context from authorized connected sources or supplied records, then prepares the run and invokes separate agents. It does not ask you to remember facts that are available in those records. Public discovery receives a separately reviewed brief; relationship history joins at qualification. You do not launch each agent or skill. The command is a host instruction, not a standalone background service or connector client. See the status page for what has actually been exercised in OpenCode.
 
 The first stop asks whether the claims match the linked evidence, including the unknowns. The second asks whether to accept the proposed tracker changes. You can reply with funder names and ordinary words. Omitted or unclear decisions remain pending. Your exact words are kept separately from the host's per-funder interpretation; a conditional statement cannot pass just because it starts with an approval word. Neither stop approves contact with a funder, and no live tracker is edited.
 

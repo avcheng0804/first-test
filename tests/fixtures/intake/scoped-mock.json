@@ -1,0 +1,79 @@
+{
+  "version": 1,
+  "title": "Fictional coastal learning pilot",
+  "public_brief": {
+    "text": "# Coastal learning pilot\n\nFind public funding for a fictional six-month coastal learning pilot with two community workshops.\n",
+    "reviewed_for_discovery": true,
+    "reviewed_by": "Fixture coordinator (fictional assertion only)",
+    "limits": ["Fictional test input; no human review occurred."]
+  },
+  "context": {
+    "public_safe": true,
+    "availability": "mock",
+    "records": [
+      {
+        "id": "design-note",
+        "statement": "The fictional pilot plans two workshops and one learning report.",
+        "source": "Fictional design note",
+        "observed_at": "2026-12-08",
+        "event_date": "unknown",
+        "status": "proposed",
+        "limits": "PRIVATE_INTAKE_LIMIT_CANARY: workshop dates remain unsettled.",
+        "source_excerpt": "The team proposes two workshops.",
+        "evidence_kind": "project_design"
+      },
+      {
+        "id": "partner-note",
+        "statement": "PRIVATE_INTAKE_PERSON_CANARY: Mira Example proposed an introduction to a fictional partner; it has not happened.",
+        "source": "Fictional scoped partner discussion",
+        "observed_at": "2026-12-08T12:00:00Z",
+        "event_date": "2026-12-01",
+        "status": "proposed introduction, not completed",
+        "limits": "No permission to contact the partner is recorded.",
+        "source_excerpt": "PRIVATE_INTAKE_EXCERPT_CANARY: an introduction might be possible.",
+        "category": "relationships"
+      }
+    ]
+  },
+  "retrieval": {
+    "mode": "mock",
+    "performed_at": "2026-12-08T12:00:00Z",
+    "scope": "Fictional scoped design and partner notes only.",
+    "limitations": ["Fictional receipts do not assert live connector use."],
+    "reads": [
+      {
+        "id": "read-design",
+        "service": "fixture",
+        "locator": "fixture:PRIVATE_INTAKE_LOCATOR_CANARY/design",
+        "observed_at": "2026-12-08",
+        "status": "success",
+        "record_ids": ["design-note"]
+      },
+      {
+        "id": "read-partner",
+        "service": "fixture",
+        "locator": "fixture:scoped-partner-note",
+        "observed_at": "2026-12-08",
+        "status": "success",
+        "record_ids": ["partner-note"]
+      },
+      {
+        "id": "read-budget",
+        "service": "fixture",
+        "locator": "fixture:missing-delivery-budget",
+        "observed_at": "2026-12-08",
+        "status": "failed",
+        "record_ids": [],
+        "error": "No delivery budget was included in this fictional scope."
+      }
+    ]
+  },
+  "coverage": {
+    "project_design": {"status": "reviewed", "record_ids": ["design-note"], "reason": "Proposed workshop scope is recorded."},
+    "partner_demand": {"status": "unavailable", "record_ids": [], "reason": "The supplied notes do not record a partner request or commitment."},
+    "relationships": {"status": "reviewed", "record_ids": ["partner-note"], "reason": "The note records a proposed introduction only."},
+    "delivery_constraints": {"status": "unavailable", "record_ids": [], "reason": "No delivery budget or confirmed dates were supplied."}
+  },
+  "blockers": [],
+  "open_questions": ["What delivery dates and budget are confirmed?"]
+}

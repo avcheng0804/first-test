@@ -18,17 +18,14 @@ Page: `0:1`. File key: `HMRnk59AaP564zFWP57rn2`. Session used for the revision: 
 
 ## Status recorded on the board
 
-- The six independent whole-task development designs and fresh synthesis are complete, followed by four fresh whole-task adversarial reviews and a different fresh synthesis.
-- Prompts and helpers are built and mechanically checked. All 41 synthetic repository tests, eight preserved failure probes and three additional independent positive scenarios pass. Independent repair verification found no remaining material defect in the reviewed contracts and tested paths.
-- OpenCode 1.19.6 configuration loading has been confirmed by the coordinating host. Loading commands, cards and skills is not live agent dispatch.
-- No revision 2 live model run, end-to-end funding research run, or proven utility is claimed.
-- Runtime council mechanics have been tested with fixtures. Live model execution and research quality remain untested.
+Updated 7 December 2026. The six independent whole-task development designs and fresh synthesis, followed by four fresh adversarial reviews and a different synthesis, remain the design evidence. The configured runtime council retains that structure; routine checks do not replace it.
 
-Evidence: [independent repair verification](reviews/2026-12-05/repair-round-2/verification.md). This supports a bounded supervised live pilot with the stated execution and evidence limits. It is not a production-readiness or research-quality claim.
+- One supervised Codex research pilot used eight fresh worker invocations and reached machine-checked decisions. Its human source review and tracker acceptance remain pending. This is not a completed OpenCode run or proof of useful funding results.
+- The coordinator now prepares source-backed context intake before discovery. The helper exports separate inputs and retains coverage and retrieval limits. It is not an automatic private connector client or a new run_tools enforcement gate.
+- 71 synthetic tests pass after the intake repairs. Independent repair results are recorded in the build-status page.
+- The new intake is prepared for the next bounded funding review. No new full research run, runtime council model execution, same-budget comparison or production reliability is claimed.
 
-The approved council structure is **six independent whole-task proposals, fresh synthesis, four fresh whole-task adversarial reviews, then a different fresh synthesis**. This applies to the configured runtime council as well as the user-authorised development process. It supersedes the initial synthesis's smaller runtime default. Routine specialist checks remain separate.
-
-The two status text nodes are `2094:1070` (main header) and `2099:1303` (council panel status). Both now reflect the independent repair verification. The canonical source text below records the current board state.
+The current status text nodes are `2094:1070` and `2099:1303`. The three core agents, human gates, Manager authority, lane structure and original Section 7 remain unchanged. See [build evidence](revision-v2-status.md) and [context intake](../spec/context-intake-v2.md).
 
 ## How to read the flow
 
@@ -42,7 +39,7 @@ The main footer and relevant subprocess text link to detail panels. Every detail
 
 - Finder sees the public need and public evidence only. Freeze each completed public batch before context joins. Later recovery receives only public findings and a named public gap.
 - Accept a verified comparable award or a verified current official offer as distinct evidence bases. Unverified leads remain labelled. An official offer does not prove prior awards or applicant eligibility.
-- Context Researcher uses approved scoped material and records provenance. It can add an explicitly labelled existing-funder review. Documented direct and one-intermediary routes need evidence for every edge.
+- The host gathers primary project and relationship records before discovery, separates the public brief and checks the intake. Context Researcher uses scoped material after the public batch is frozen and records provenance. It can add an explicitly labelled existing-funder review. Documented direct and one-intermediary routes need evidence for every edge.
 - Funding Reviewer owns Action and Why Review. Fresh source checking and a separate fresh whole-result qualification review precede the human source gate.
 - The source gate asks whether the displayed claims and limits match the evidence. Pending, ambiguous and missing replies do not pass.
 - Tracker Reviewer uses current passed decisions and a dated tracker snapshot. It proposes field changes, preserves history and cannot rewrite substantive research. A fresh review checks the actual input rows and patches.
@@ -56,10 +53,10 @@ The main footer and relevant subprocess text link to detail panels. Every detail
 
 | Node | Visible text |
 | --- | --- |
-| [`2097:1069`](https://www.figma.com/board/HMRnk59AaP564zFWP57rn2/?node-id=2097-1069) | Start a named-need run<br>Host prepares public brief, limits,<br>capabilities and visible stage status |
+| [`2097:1069`](https://www.figma.com/board/HMRnk59AaP564zFWP57rn2/?node-id=2097-1069) | HOST: gather primary context<br>Project, partner and meeting records<br>Check intake; separate public brief<br>Keep relationship notes for review |
 | [`2097:1073`](https://www.figma.com/board/HMRnk59AaP564zFWP57rn2/?node-id=2097-1073) | Focused brief? |
 | [`2097:1077`](https://www.figma.com/board/HMRnk59AaP564zFWP57rn2/?node-id=2097-1077) | Clarify a blocker or revise need<br>Keep non-blocking facts unknown |
-| [`2097:1111`](https://www.figma.com/board/HMRnk59AaP564zFWP57rn2/?node-id=2097-1111) | HELPER: Context Researcher<br>Approved scoped notes + dated edges<br>Existing-funder reviews are labelled<br>See relationship detail |
+| [`2097:1111`](https://www.figma.com/board/HMRnk59AaP564zFWP57rn2/?node-id=2097-1111) | HELPER: Context Researcher<br>Scoped primary notes + dated edges<br>Existing-funder reviews are labelled<br>See relationship detail |
 | [`2097:1147`](https://www.figma.com/board/HMRnk59AaP564zFWP57rn2/?node-id=2097-1147) | Human source review<br>Read every decision and linked limits<br>Including holds and scoped exclusions |
 | [`2097:1151`](https://www.figma.com/board/HMRnk59AaP564zFWP57rn2/?node-id=2097-1151) | Evidence<br>matches? |
 | [`2097:1155`](https://www.figma.com/board/HMRnk59AaP564zFWP57rn2/?node-id=2097-1155) | Hold or pending<br>Record actual reply and shown scope<br>No inferred source approval |
@@ -165,7 +162,7 @@ The main footer and relevant subprocess text link to detail panels. Every detail
 
 - `2094:1068` Revision title: 7B. Funding research system | revision 2
 - `2094:1069` Revision purpose: Which funders deserve attention for this need, and what evidence supports the next move?
-- `2094:1070` Revision status: BUILT + MECHANICALLY CHECKED · 41 synthetic tests; independent repair verification passed. No live revision-2 funding run.
+- `2094:1070` Revision status: 7 DEC 2026 · 71 tests pass. One supervised research pilot; human review pending. Context intake prepared; new funding review next.
 - `2097:1067` Read this map: Read down, then follow labelled handoffs. Blue = owner work. Purple = separately dispatched helper. Pink = human decision. Detail panels are linked at right.
 - `2100:1431` Revision detail links: Open detail: Relationship context  |  Whole-task council  |  Attention outcomes  |  Version gates
 
@@ -179,7 +176,7 @@ The main footer and relevant subprocess text link to detail panels. Every detail
 
 **relationship-intro** (`2099:1286`)
 
-Context Researcher works after a public batch is frozen. Start with public-safe or redacted supplied notes and synthetic tests. A local note never claims connector retrieval.
+Before discovery, the host reviews project design, partner demand, relationships and delivery limits in primary records. Save scoped sources and an intake receipt. The Finder receives a separate public brief. Context Researcher joins after the public batch is frozen.
 
 **relationship-depth** (`2099:1287`)
 
@@ -211,13 +208,13 @@ What makes a next move useful
 
 **relationship-next** (`2099:1293`)
 
-Relevant funding fit plus a concrete internal question or supported route.
+Read the existing discussion before asking who knows the funder.
 
-A closed unsolicited policy may coexist with an internal grant-owner check. Keep public access and relationship evidence separate.
+A useful next move names a supported route or a specific missing fact. Old contact needs revalidation. Regional support needs defined costs and outputs.
 
 **relationship-boundary** (`2099:1294`)
 
-Boundary: private names and relationship reasons never go back to Prospect Finder. Context may add a clearly labelled existing-funder review. No outreach occurs here.
+Boundary: private names and relationship reasons never reach Prospect Finder. Intake checks do not approve sources or contact. Context may add a labelled existing-funder review; merge duplicate cases with provenance.
 
 | Native shape | Visible text |
 | --- | --- |
@@ -354,3 +351,7 @@ The first composition screenshots exposed clipped shape text. The cause was nati
 The final status update changed only the two status text nodes. Both retained their existing positions, widths, fonts and heights. Screenshots showed the full labels without clipping. The original Section 7 inspection XML matched immediately before and after the update; no topology was changed.
 
 The board now reports built and mechanically checked status with independent repair verification. Screenshot success validates only the diagram's layout. Mechanical fixture results do not prove live model execution or research quality.
+
+## 7 December intake update
+
+The intake shape, context-helper label, relationship instructions and two status labels were updated in place. The map topology and original Section 7 were not edited. Screenshots of the revised intake shape and relationship panel show complete readable text with no clipping. Historical visual checks above describe the earlier composition.

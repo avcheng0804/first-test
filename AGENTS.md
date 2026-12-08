@@ -21,7 +21,7 @@ This is revision 2 of the original project. Preserve `sources/`, `drafts/`, `out
 | Qualification Reviewer | Challenge the whole evidence-to-action reasoning and missed alternatives |
 | Reconciliation Reviewer | Check matching, unchanged records, patches and preservation of history |
 
-The coordinator prepares packets, dispatches real fresh agents, validates artifacts, renders views and records actual replies. It does not silently fix substantive claims in a summary. The three core jobs stay distinct. Worker agents do not delegate.
+The coordinator first reconstructs the selected need from authorized primary project records using `spec/context-intake-v2.md`, then prepares packets, dispatches real fresh agents, validates artifacts, renders views and records actual replies. It does not silently fix substantive claims in a summary. The three core jobs stay distinct. Worker agents do not delegate.
 
 ## Rules for every research and review worker
 
@@ -42,7 +42,7 @@ The coordinator prepares packets, dispatches real fresh agents, validates artifa
 
 The host follows `.opencode/commands/run.md` and `spec/run-contract-v2.md`. Prepared slots are `work/active/<role>/packet.json` and `output.json`. The host validates and archives each output before reusing a slot. Do not grant workers access to all run archives. Expected test answers are never packet inputs.
 
-First supported context mode: scoped public-safe/redacted supplied notes or labeled mocks. Raw private records stay outside this repository. Internal connector retrieval is a later capability; never imply it happened. Ignore rules are a backup, not proof of privacy or tool isolation.
+Context intake is host-managed. When the user authorizes connected-source research and the host has the tools, the coordinator reads actual project, partner and meeting records, records successful and failed reads, and supplies scoped/redacted excerpts. Use `scripts/prepare_intake.py` to check that intake before initializing a new run. The helper neither retrieves records nor proves their truth or safe redaction. Without connectors, declare supplied or unavailable context; never imply retrieval happened. Opportunity/prospect trackers cannot ground this intake. Raw private records stay outside this repository; scoped inputs and receipts stay in ignored `work/`. The `public_safe` flag means the scoped material has been reviewed for the authorized worker audience, not that it is approved for publication. Finder receives only the separately reviewed public brief. Ignore rules are a backup, not proof of privacy or tool isolation.
 
 Use `config/pilot-v2.json` for effort limits and the packet's remaining allowance before dispatch. Partial and rejected calls still count. An honest checked search can end with no supported results; never invent a human acceptance for a nonexistent patch. Report actual available tools, invoked agents, source-open attempts, unfinished work and costs when exposed. Configuration loading, helper tests, model execution, human completion and useful results are separate evidence levels.
 

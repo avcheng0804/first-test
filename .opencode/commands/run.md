@@ -8,11 +8,13 @@ Act as coordinator. Read AGENTS.md, spec/run-contract-v2.md, config/pilot-v2.jso
 
 ## 1. Select the need and prepare a new run
 
-An explicit request for a named brief is selection. Do not ask again. If the funding need itself is missing, ask for it. Other missing facts can remain unknown while public discovery begins. Show the need, scope, effort limits, actual available tools, context mode and current stage in plain language.
+An explicit request for a named brief is selection. Do not ask again. Follow `spec/context-intake-v2.md` before asking the person to reconstruct available organizational context. If authorized connectors are available, search actual project designs, partner meeting notes, grant/proposal documents and relevant discussions. Trace promising search hits to source records. Do not use opportunity or prospect trackers as the evidence base. Record four areas: project design, partner demand, relationships and delivery constraints. Keep actual statements separate from proposals, old contacts and unknown outcomes. If the funding need itself remains missing, ask for it. Other missing facts can remain unknown while public discovery begins. Show the need, scope, effort limits, actual available tools, context mode and current stage in plain language.
 
-Use a new run under ignored `work/runs/<unique-id>/`. Do not overwrite any historical source or output. Use `init` with the public brief, dated tracker, capabilities and scoped safe context. Set a known public-safe applicant ID through the supported host input; do not ask a worker to alter the need. Use the supported `context` or `revise-need` command when the person corrects those inputs. For the original example, keep its relationship notes and tracker labeled mock; convert supplied notes to the documented context format without adding facts. Do not import historical source passes into this run. Real private connector ingestion is not implemented here. Do not claim it ran.
+Write a scoped intake and run `python3 scripts/prepare_intake.py INPUT --out work/pilot-inputs/<unique-id>`. Inspect its review and exported public brief. Blockers stop the export; open questions do not become invented facts. The required host step is not an automatic connector client or an enforcement hook in `run_tools.py`.
 
-Record useful user context in the safe context packet with provenance, even when public research did not rediscover the funder. Do not copy that context into Finder's brief. Check the actual public packet before dispatch. If an input cannot safely be passed, hold that dependent work and state the limit.
+Use a new run under ignored `work/runs/<unique-id>/`. Do not overwrite any historical source or output. Use `init` with the exported public brief, dated tracker, capabilities and exported safe context. Keep the intake receipt beside the run inputs. Set a known public-safe applicant ID through the supported host input; do not ask a worker to alter the need. Use the supported `context` or `revise-need` command when the person corrects those inputs. For the original example, keep its relationship notes and tracker labeled mock. Do not import historical source passes into this run. The host alone performs authorized connector reads; research workers and helpers cannot retrieve private records.
+
+Record useful user and retrieved context with provenance even when public research did not rediscover the funder. Finder's brief needs the work, users, constraints, existing obligations and delivery dependencies, expressed without internal prospect names, contact history, source links or confidential details. Do not copy relationship context into it. Check the actual public packet before dispatch. If an input cannot safely be passed, hold that dependent work and state the limit.
 
 ## 2. Discover and review coverage
 
@@ -22,7 +24,7 @@ Prepare and invoke @coverage-reviewer in a fresh context. It checks the complete
 
 ## 3. Add scoped context and qualify
 
-Prepare/invoke/ingest @context-researcher. Use supplied safe notes or mocks plus bounded public professional research. Internal connector searches remain unavailable until implemented. Add user-named funders only under existing-funder review, never as independent discovery.
+Prepare/invoke/ingest @context-researcher. It reads the host's scoped source excerpts or labeled mocks plus bounded public professional evidence, not private connectors. Preserve the exact provenance and date of each source and the difference between planned and completed actions. Add relationship-led and user-named funders under `existing_funder_review`, never as independent public discovery. If a public candidate matches a relationship-led route, merge at the funder level while preserving both provenance chains. Do not count the name twice or call a recovered relationship new.
 
 Then prepare/invoke/ingest @funding-reviewer. It owns the canonical case bundle, all substantive claims, Action and Why Review. It opens official sources and distinguishes verified awards from verified current offers, funder from opportunity from route, and strategy from urgency. It does not receive the tracker.
 

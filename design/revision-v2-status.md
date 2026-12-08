@@ -1,6 +1,16 @@
 # Revision 2: build and evidence
 
-Date: 5 December 2026. This concerns the original project. The separate Claude demo is unchanged.
+## Current checkpoint: 7 December 2026
+
+The original system now requires coordinator intake from primary project, partner and relationship records. It separates a public discovery brief from scoped review context, retains source dates and coverage gaps, and exports files into ignored work paths. The helper validates supplied data; it does not retrieve records, establish source truth or approve a human gate.
+
+A supervised Codex pilot used eight fresh workers and reached machine-checked decisions. Human source review and tracker acceptance remain pending. Its dated mock tracker is not a real empty tracker. The new context inputs are prepared for a separate bounded qualification run; that rerun has not occurred. No full OpenCode model run, measured utility, time saving or same-budget comparison is claimed.
+
+All 71 synthetic tests pass, including 22 intake tests and 49 existing workflow tests. Fresh independent review found two save/ignore edge cases, which were repaired with effective Git-ignore checks and staged publication. [Fresh intake review and repairs](reviews/2026-12-07/intake-review.md) independently verified both fixes. The board now represents the intake procedure and this execution status. Original research history and the Claude demo remain unchanged.
+
+## Historical build checkpoint
+
+Historical build checkpoint: 5 December 2026. This concerns the original project. The separate Claude demo is unchanged.
 
 **Ready for a bounded supervised live pilot, with the limits below.** The final independent verifier found no remaining material defect in the reviewed contracts and tested repair paths. This is not a production-readiness or funding-quality claim.
 
@@ -24,4 +34,4 @@ Evidence: [final independent verification](reviews/2026-12-05/repair-round-2/ver
 
 The helper checks declared records and state. It cannot prove that a person authored a reply, that a model opened a source, or that a recommendation is useful. A fixture event cannot count as real human completion. The tested save recovery does not prove protection against every filesystem failure.
 
-The original research evidence remains unchanged, including its pending final tracker acceptance. The next step is one real funding need with fresh workers, actual source attempts, safe context, a dated mock tracker and genuine human stopping points. The simpler baseline and second need follow as separate evaluations.
+The original research evidence remains unchanged, including its pending final tracker acceptance. At this historical checkpoint, the next step was one real funding need with fresh workers, actual source attempts, safe context, a dated mock tracker and genuine human stopping points. The simpler baseline and second need follow as separate evaluations.
