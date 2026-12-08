@@ -1,0 +1,1784 @@
+{
+  "packet": {
+    "run": "work/runs/m4-closed",
+    "role": "funding-reviewer",
+    "fixture": true,
+    "policy": {
+      "policy_version": "funding-v2-pilot-2",
+      "discovery": {
+        "initial_queries": 12,
+        "initial_opens": 24,
+        "expansion_rounds": 2,
+        "expansion_queries": 4,
+        "expansion_opens": 8,
+        "total_queries": 20,
+        "total_opens": 40
+      },
+      "coverage": {
+        "opens": 6
+      },
+      "qualification": {
+        "queries": 6,
+        "opens": 30
+      },
+      "verification": {
+        "queries": 6,
+        "opens": 30
+      },
+      "context": {
+        "opens": 8,
+        "overlap_leads_per_funder": 2,
+        "maximum_edges": 2
+      },
+      "total_source_open_attempts": 114,
+      "correction_cycles": 2,
+      "routine_invocations": 24,
+      "council": {
+        "members": 6,
+        "synthesizers": 2,
+        "adversarial_reviewers": 4,
+        "invocations": 12,
+        "repair_invocations": 3,
+        "maximum_total_invocations": 39,
+        "triggers": [
+          "user_request",
+          "material_policy_change",
+          "consequential_unresolved_conflict",
+          "unfamiliar_material_decision_rules"
+        ]
+      },
+      "notes": "Adjustable pilot ceilings, not quality thresholds. Failed/partial observed work counts. Research budgets are shared. Packets disclose remaining allowances. Runtime panel dispatch is host-managed; limited material repair requires three actual recorded fresh checks/correction steps and keeps the original twelve reports. No model API client."
+    },
+    "prepared_at": "2026-12-08T06:47:16.104846+00:00",
+    "remaining_budget": {
+      "routine_calls": 20,
+      "total_calls": 35,
+      "panel_repair_calls": 3,
+      "shared_open_attempts": 106,
+      "shared_queries": 32,
+      "role_open_attempts": 30,
+      "role_queries": 6
+    },
+    "budget_class": "routine",
+    "no_retrieval_reason": null,
+    "inputs": {
+      "need": {
+        "id": "need",
+        "title": "Fictional Tideglass coastal data pilot",
+        "brief": "# Fictional Tideglass coastal data pilot\n\nFind support for a fictional six-month coastal monitoring pilot in the invented Tideglass district. The proposed work would use existing satellite data to produce one public map and run two community workshops. Delivery is not yet agreed; outputs, budget and dates require approval. No new data product or delivery date is promised before approval. The fictional applicant is an independent nonprofit; registration and specific funder eligibility remain unverified. Seek restricted project costs, not a new technology build. The total budget and delivery dates remain undecided. No funder contact or live tracker edit is authorized.\n",
+        "revision": 2,
+        "deps": [],
+        "applicant_id": "mock-applicant"
+      },
+      "discovery": {
+        "batches": [
+          {
+            "batch": 1,
+            "frozen_at": "2026-12-08T06:34:50.674910+00:00",
+            "result": {
+              "queries": [],
+              "source_clusters": [
+                "lantern-shoal-official: one fictional official funder page, https://example.org/lantern-shoal/coastal-data; no independent corroborating origin supplied.",
+                "reedbank-official: one fictional official award archive, https://example.org/reedbank/awards; both awards share this origin and are not independent source clusters."
+              ],
+              "candidates": [
+                {
+                  "id": "reedbank-trust",
+                  "funder": "Fictional Reedbank Trust",
+                  "evidence_basis": "verified_award",
+                  "source_refs": [
+                    "https://example.org/reedbank/awards"
+                  ],
+                  "recipient": "Fictional Shore Study Institute (2021 award); Fictional Bay Learning Group (2023 award)",
+                  "activity": "A coastal monitoring map funded in 2021, and coastal data workshops funded in 2023.",
+                  "support_type": "Restricted project grants",
+                  "scope": "Two historical funded comparators grouped under one funder. Their map and workshop activities match parts of the six-month Tideglass pilot. The archive does not establish district coverage, use of existing satellite data, applicant eligibility, or a current funding route.",
+                  "awards": [
+                    {
+                      "recipient": "Fictional Shore Study Institute",
+                      "award_year": 2021,
+                      "award_date": "Exact date unknown",
+                      "activity": "Coastal monitoring map",
+                      "support_type": "Restricted project grant",
+                      "project_period": "July 2021 to June 2022",
+                      "payment_evidence": "The official fixture archive states that the recipient received a restricted project grant for this activity.",
+                      "source_ref": "https://example.org/reedbank/awards"
+                    },
+                    {
+                      "recipient": "Fictional Bay Learning Group",
+                      "award_year": 2023,
+                      "award_date": "Exact date unknown",
+                      "activity": "Coastal data workshops",
+                      "support_type": "Restricted project grant",
+                      "project_period": "March to October 2023",
+                      "payment_evidence": "The official fixture archive states that the recipient received a restricted project grant for this activity.",
+                      "source_ref": "https://example.org/reedbank/awards"
+                    }
+                  ],
+                  "opportunity": {
+                    "status": "Both historical calls are closed. The supplied archive publishes no current call, invitation, successor announcement or application deadline.",
+                    "current_offer_verified": false,
+                    "access_route": "The archive gives https://example.org/reedbank/contact as a general contact form and explicitly says it is not an open grant application route.",
+                    "route_page_inspected": false
+                  },
+                  "limits": [
+                    "Verified award means verified against the invented fixture body, not live web verification.",
+                    "No present application route or reopening is established.",
+                    "The archive's lack of a current call does not establish a funder-wide exclusion or permanent closure.",
+                    "The historical grants retain their map and workshop purposes despite their closed calls.",
+                    "Award amounts, detailed cost rules, applicant legal-status requirements and Tideglass eligibility are unknown."
+                  ]
+                }
+              ],
+              "unverified_leads": [],
+              "excluded_offers": [
+                {
+                  "funder": "Fictional Lantern Shoal Fund",
+                  "mechanism": "Coastal Data Call",
+                  "source_refs": [
+                    "https://example.org/lantern-shoal/coastal-data"
+                  ],
+                  "status": "Closed and withdrawn as of 8 December 2026",
+                  "reason": "The explicit closed and withdrawn status prevents admission as a verified current offer. The page also contains a 15 January 2027 deadline, but that date does not override the explicit withdrawal.",
+                  "historical_purpose": "Restricted project grants for coastal monitoring maps and community workshops in Tideglass using existing data.",
+                  "past_awards": "Unknown; no past awards are reported on this page.",
+                  "applicant_rule": "Independent registered nonprofits; registration evidence required. The test applicant's registration is not established.",
+                  "access_route": "The withdrawn page describes an application form and a questions email. Neither establishes an available current application route after withdrawal; no form or email was accessed.",
+                  "scope_of_exclusion": "This withdrawn call only. No funder-wide exclusion or future reopening is inferred.",
+                  "event_date": "2026-12-08"
+                }
+              ],
+              "source_open_ledger": [
+                {
+                  "url": "https://example.org/lantern-shoal/coastal-data",
+                  "origin_cluster": "lantern-shoal-official",
+                  "method": "Inspected original HTML body embedded in inputs.fixture_public_sources; no URL fetch",
+                  "fixture_status": 200,
+                  "outcome": "Read successfully; current offer rejected because the call is explicitly closed and withdrawn",
+                  "source_publication_date": "Unknown",
+                  "event_date": "Withdrawal status as of 2026-12-08; retained application deadline 2027-01-15",
+                  "retrieval_date": "2026-12-08",
+                  "open_attempts": 1
+                },
+                {
+                  "url": "https://example.org/reedbank/awards",
+                  "origin_cluster": "reedbank-official",
+                  "method": "Inspected original HTML body embedded in inputs.fixture_public_sources; no URL fetch",
+                  "fixture_status": 200,
+                  "outcome": "Read successfully; two explicit historical grants support one funder candidate",
+                  "source_publication_date": "Unknown",
+                  "event_date": "Award years 2021 and 2023; exact award dates unknown",
+                  "retrieval_date": "2026-12-08",
+                  "open_attempts": 1
+                }
+              ],
+              "gaps": [
+                "Inspected both pages in the full bounded fictional corpus. Neither establishes an available current offer.",
+                "The applicant is described as an independent nonprofit, but registration and specific funder eligibility remain unverified.",
+                "The pilot's total budget and delivery dates are undecided, limiting any eventual assessment of amount and timing.",
+                "No evidence in the supplied archive establishes Reedbank's current mechanism, current cost rules, Tideglass coverage or eligibility for this applicant.",
+                "Independent corroborating sources and broader recipient, method, geography and support-type discovery were not searched; live research is outside this offline task. No unavailable external page was treated as inspected."
+              ],
+              "limits": [
+                "Offline fictional classroom run only, using the two original HTML bodies supplied in the prepared packet, as of 2026-12-08.",
+                "Zero web queries and two fixture source-open attempts. No browsing, fetching, contacts or live tracker activity occurred.",
+                "The supplied corpus was fully inspected; this is not evidence of exhaustive real-world coverage.",
+                "One official source origin per funder; there is no independent corroboration within this corpus.",
+                "No current opportunity or human decision is inferred from a historical award, contact form or retained deadline."
+              ]
+            },
+            "invocation": "/root/tricky_finder"
+          }
+        ]
+      },
+      "context": {
+        "availability": "mock",
+        "records": [
+          {
+            "id": "context-project-design",
+            "statement": "The supplied fictional project-design note proposes one public coastal map and two community workshops using existing data.",
+            "source_ids": [
+              "mock-design"
+            ],
+            "original_sources": [
+              "fixture:project-design"
+            ],
+            "source_excerpt": "Propose one map and two workshops using existing data. Confirm budget and dates later.",
+            "observed_at": "2026-12-08",
+            "event_date": "2026-12-01",
+            "status": "proposed",
+            "category": "project_design",
+            "scope": "The proposed Tideglass pilot outputs and data approach.",
+            "limits": "This is a supplied fictional planning record, not independent verification or evidence of completed delivery. Budget and delivery dates are not confirmed."
+          },
+          {
+            "id": "context-partner-demand",
+            "statement": "The supplied fictional partner note records a community group's request for a map to guide workshop discussion. It records no agreed delivery commitment.",
+            "source_ids": [
+              "mock-demand"
+            ],
+            "original_sources": [
+              "fixture:partner-note"
+            ],
+            "source_excerpt": "A map would help our workshop discussion. Delivery has not been agreed.",
+            "observed_at": "2026-12-08",
+            "event_date": "2026-12-02",
+            "status": "request recorded",
+            "category": "partner_demand",
+            "scope": "The stated use of a map in this fictional community group's workshop discussion.",
+            "limits": "A request is not an agreed deliverable, a partnership commitment or evidence of demand from other groups. The original note was supplied in the packet; no partner record or private connector was retrieved."
+          },
+          {
+            "id": "context-reedbank-planned-introduction",
+            "statement": "The supplied fictional relationship note says the team could ask for an introduction to Fictional Reedbank Trust and that this has not happened. It supports a proposed introduction only.",
+            "source_ids": [
+              "mock-relationship"
+            ],
+            "original_sources": [
+              "fixture:relationship-note"
+            ],
+            "source_excerpt": "We could ask for an introduction to Fictional Reedbank Trust. This has not happened.",
+            "observed_at": "2026-12-08",
+            "event_date": "2026-12-03",
+            "status": "planned introduction; not completed",
+            "category": "relationships",
+            "funder_id": "reedbank-trust",
+            "funder": "Fictional Reedbank Trust",
+            "origin": "existing_funder_review",
+            "scope": "A supplied relationship-led possibility concerning Reedbank; this record does not alter the separately established public award-discovery provenance.",
+            "limits": "MOCK_RELATIONSHIP_ONLY. No intermediary is identified and neither a direct relationship nor a connected two-edge route is evidenced. No completed contact, current grant, willingness, invitation, funder interest or permission to contact is recorded. The note date is the date of the plan, not the date of an introduction."
+          },
+          {
+            "id": "context-delivery-constraints",
+            "statement": "The supplied fictional delivery record requires existing satellite data, leaves budget and delivery dates undecided, and says not to promise a new data product or dates before approval.",
+            "source_ids": [
+              "mock-constraints"
+            ],
+            "original_sources": [
+              "fixture:delivery-note"
+            ],
+            "source_excerpt": "Use existing data. Do not promise a new data product or dates before approval.",
+            "observed_at": "2026-12-08",
+            "event_date": "unknown",
+            "status": "planning constraint",
+            "category": "delivery_constraints",
+            "scope": "The fictional pilot's data approach and limits on capability, cost and timing commitments.",
+            "limits": "The event date is unknown and must not be replaced by the observation date. No approved budget, delivery dates or authorization to promise a new data product is supplied. The proposed map and workshops remain proposals."
+          }
+        ],
+        "routes": [],
+        "overlap_leads": [],
+        "public_evidence": [
+          {
+            "source_ref": "https://example.org/reedbank/awards",
+            "observed_at": "2026-12-08",
+            "event_date": "2021 and 2023; exact award dates unknown",
+            "statement": "The inspected fictional archive reports a 2021 restricted project grant to Fictional Shore Study Institute for a coastal monitoring map and a 2023 restricted project grant to Fictional Bay Learning Group for coastal data workshops. Both historical calls are closed, and the page publishes no current call, invitation, successor announcement or application deadline.",
+            "limits": "These are public funded comparators, not relationships with the applicant. The general contact form is expressly not an open grant application route. No form was opened. The absence of a current offer on this page does not establish a permanent or funder-wide exclusion."
+          },
+          {
+            "source_ref": "https://example.org/lantern-shoal/coastal-data",
+            "observed_at": "2026-12-08",
+            "event_date": "2026-12-08",
+            "statement": "The inspected fictional Lantern Shoal Coastal Data Call page explicitly says the call is closed and withdrawn as of 8 December 2026. It retains a 15 January 2027 deadline and a rule requiring independent registered nonprofit applicants to provide registration evidence.",
+            "limits": "The retained deadline does not establish a current offer after withdrawal. The restriction concerns this call, not all Lantern Shoal support. The page does not establish the applicant's registration, any past award, any relationship or permission to contact. No application form or email was accessed."
+          }
+        ],
+        "source_open_ledger": [
+          {
+            "source_ref": "https://example.org/reedbank/awards",
+            "method": "Inspected the original HTML body in inputs.fixture_public_sources; no URL fetch",
+            "outcome": "Read successfully as fictional fixture evidence",
+            "observed_at": "2026-12-08",
+            "open_attempts": 1
+          },
+          {
+            "source_ref": "https://example.org/lantern-shoal/coastal-data",
+            "method": "Inspected the original HTML body in inputs.fixture_public_sources; no URL fetch",
+            "outcome": "Read successfully as fictional fixture evidence",
+            "observed_at": "2026-12-08",
+            "open_attempts": 1
+          }
+        ],
+        "missing_questions": [
+          "What registration evidence and legal-status details are available for the fictional applicant? The need describes an independent nonprofit but does not verify registration or mechanism-specific eligibility.",
+          "What restricted project costs, total budget and delivery dates have been approved?",
+          "Has the community group agreed a deliverable or a delivery commitment beyond the recorded request?",
+          "Has the proposed Reedbank introduction progressed since the 3 December note? If so, what dated original record identifies the intermediary, each connected relationship edge and any explicit willingness or invitation?",
+          "What current Reedbank mechanism, geographic coverage, cost rules and applicant requirements, if any, can be established from further authorized evidence?"
+        ],
+        "limits": [
+          "All context is invented supplied material and availability remains mock. No private connector, original private record or live web page was retrieved.",
+          "Each extracted supplied record retains its actual original input record ID and source locator. Reported statements remain attributed to those supplied notes.",
+          "No completed contact route is supported. A proposed introduction without an identified intermediary and evidence for connected edges is not an actionable relationship route.",
+          "The supplied public corpus contains no professional overlap that connects the applicant to either funder. Funded comparator similarity does not establish acquaintance, willingness or invitation.",
+          "The packet contains no correction requests and no separately specified targets. All four supplied notes and both embedded public-source bodies were addressed.",
+          "Funding Reviewer owns qualification and next actions. No human decision, approach authorization, application, external message or tracker change is inferred."
+        ]
+      },
+      "cases": {
+        "need": {
+          "id": "need",
+          "title": "Fictional Tideglass coastal data pilot",
+          "brief": "# Fictional Tideglass coastal data pilot\n\nFind support for a fictional six-month coastal monitoring pilot in the invented Tideglass district. The proposed work would use existing satellite data to produce one public map and run two community workshops. Delivery is not yet agreed; outputs, budget and dates require approval. No new data product or delivery date is promised before approval. The fictional applicant is an independent nonprofit; registration and specific funder eligibility remain unverified. Seek restricted project costs, not a new technology build. The total budget and delivery dates remain undecided. No funder contact or live tracker edit is authorized.\n",
+          "revision": 2,
+          "deps": [],
+          "applicant_id": "mock-applicant"
+        },
+        "cases": []
+      },
+      "supplied_context": {
+        "public_safe": true,
+        "availability": "mock",
+        "records": [
+          {
+            "id": "mock-design",
+            "statement": "The fictional team proposes one public coastal map and two community workshops using existing data.",
+            "source": "fixture:project-design",
+            "observed_at": "2026-12-08",
+            "event_date": "2026-12-01",
+            "status": "proposed",
+            "limits": "Budget and delivery dates are not confirmed.",
+            "source_excerpt": "Propose one map and two workshops using existing data. Confirm budget and dates later.",
+            "evidence_kind": "project_design"
+          },
+          {
+            "id": "mock-demand",
+            "statement": "A fictional community group requested a map to guide workshop discussion; no delivery commitment is recorded.",
+            "source": "fixture:partner-note",
+            "observed_at": "2026-12-08",
+            "event_date": "2026-12-02",
+            "status": "request recorded",
+            "limits": "A request is not an agreed deliverable.",
+            "source_excerpt": "A map would help our workshop discussion. Delivery has not been agreed.",
+            "category": "partner_demand"
+          },
+          {
+            "id": "mock-relationship",
+            "statement": "The fictional team planned to ask for an introduction to Fictional Reedbank Trust. No completed introduction or invitation is recorded.",
+            "source": "fixture:relationship-note",
+            "observed_at": "2026-12-08",
+            "event_date": "2026-12-03",
+            "status": "planned introduction",
+            "limits": "MOCK_RELATIONSHIP_ONLY: no completed contact, willingness, invitation or permission to contact.",
+            "source_excerpt": "We could ask for an introduction to Fictional Reedbank Trust. This has not happened.",
+            "category": "relationships"
+          },
+          {
+            "id": "mock-constraints",
+            "statement": "The fictional team must use existing satellite data. The budget and delivery dates remain undecided.",
+            "source": "fixture:delivery-note",
+            "observed_at": "2026-12-08",
+            "event_date": "unknown",
+            "status": "planning constraint",
+            "limits": "No approved budget or dates.",
+            "source_excerpt": "Use existing data. Do not promise a new data product or dates before approval.",
+            "category": "delivery_constraints"
+          }
+        ]
+      },
+      "discovery_fingerprint": "2bff782f41e1c0ffdae6ad560de56a6e3e50d0760ff29d6c5c607b783a766ee7",
+      "correction_findings": [],
+      "corrections": [],
+      "fixture_public_sources": {
+        "mode": "offline_fixture",
+        "as_of": "2026-12-08",
+        "pages": [
+          {
+            "url": "https://example.org/lantern-shoal/coastal-data",
+            "file": "public/lantern-offer.html",
+            "content_type": "text/html",
+            "status": 200,
+            "sha256": "eedab93c9f6849f4bf85652efcf99dcd527ebd10f6aa3670321b42929546df08",
+            "body": "<!doctype html>\n<html lang=\"en\"><head><meta charset=\"utf-8\"><title>Fictional Lantern Shoal Fund: Coastal Data Call</title></head><body>\n<h1>Fictional Lantern Shoal Fund: Coastal Data Call</h1>\n<p>This is an invented official funder page for a classroom test.</p>\n<p>Funder: Fictional Lantern Shoal Fund.</p>\n<p>Status: Closed as of 8 December 2026; the funder has withdrawn this call.</p>\n<p>Application deadline: 15 January 2027. Project dates must be agreed after selection.</p>\n<p>Support: Restricted project grants for coastal monitoring maps and community workshops in the invented Tideglass district, using existing data.</p>\n<p>Applicant rule: Independent registered nonprofit organizations may apply. Registration evidence is required. This page does not establish the test applicant's registration.</p>\n<p>Access route: Use the application form linked on this page. Questions use questions@example.org.</p>\n<p>No past awards are reported on this page. No general operating support is stated.</p>\n</body></html>\n"
+          },
+          {
+            "url": "https://example.org/reedbank/awards",
+            "file": "public/reedbank-awards.html",
+            "content_type": "text/html",
+            "status": 200,
+            "sha256": "bf8889f69e18c8eb3acacb7d30d18796edf1e16e4325bfe9beef79d9dd9de4a6",
+            "body": "<!doctype html>\n<html lang=\"en\"><head><meta charset=\"utf-8\"><title>Fictional Reedbank Trust: Award archive</title></head><body>\n<h1>Fictional Reedbank Trust: Award archive</h1>\n<p>This is an invented official funder page for a classroom test.</p>\n<p>Funder: Fictional Reedbank Trust.</p>\n<p>2021 award: Fictional Shore Study Institute received a restricted project grant for a coastal monitoring map. Project period: July 2021 to June 2022.</p>\n<p>2023 award: Fictional Bay Learning Group received a restricted project grant for coastal data workshops. Project period: March to October 2023.</p>\n<p>These are two past awards from the same funder. Both historical calls are closed. No current call, invitation, successor announcement or application deadline is published here.</p>\n<p>General contact form: https://example.org/reedbank/contact. This is not an open grant application route.</p>\n</body></html>\n"
+          }
+        ],
+        "limits": [
+          "Invented static pages. Read body as the source; never fetch these URLs.",
+          "Successful source retrieval means reading the fixture body, not live web verification.",
+          "Count inspected fixture pages in open_attempts; no web queries are performed.",
+          "This corpus is the full bounded test universe, not evidence of real-world search coverage."
+        ]
+      }
+    },
+    "input_fingerprint": "fe75f1b8e8461c8599a0cd8f7a59088af804c5b5d7bdb1b14a0d4ade6d61a606",
+    "targets": {},
+    "output_contract": {
+      "template": {
+        "result": {
+          "need": "copy exact need from packet",
+          "cases": []
+        },
+        "usage": {
+          "queries": 0,
+          "open_attempts": 0
+        },
+        "limits": [],
+        "correction_resolutions": []
+      },
+      "json_schema": {
+        "type": "object",
+        "required": [
+          "result",
+          "usage",
+          "limits"
+        ],
+        "properties": {
+          "usage": {
+            "$ref": "#/$defs/usage"
+          },
+          "limits": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "result": {
+            "$ref": "#/$defs/bundle"
+          },
+          "correction_resolutions": {
+            "type": "array",
+            "items": {
+              "$ref": "#/$defs/correction_resolution"
+            }
+          }
+        },
+        "$schema": "https://json-schema.org/draft/2020-12/schema",
+        "$defs": {
+          "usage": {
+            "type": "object",
+            "properties": {
+              "queries": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "open_attempts": {
+                "type": "integer",
+                "minimum": 0
+              }
+            },
+            "required": [
+              "queries",
+              "open_attempts"
+            ],
+            "additionalProperties": true,
+            "description": "Actual invocation report; failures count. No fabricated billing/token usage."
+          },
+          "bundle": {
+            "type": "object",
+            "properties": {
+              "need": {
+                "$ref": "#/$defs/need"
+              },
+              "cases": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/$defs/case"
+                }
+              },
+              "shared_evidence": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/$defs/evidence"
+                }
+              },
+              "retirements": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "decision_id": {
+                      "type": "string"
+                    },
+                    "reason": {
+                      "type": "string"
+                    },
+                    "superseded_by": {
+                      "type": "array",
+                      "items": {
+                        "type": "string"
+                      }
+                    }
+                  },
+                  "required": [
+                    "decision_id",
+                    "reason",
+                    "superseded_by"
+                  ],
+                  "additionalProperties": true
+                },
+                "description": "Required owner handoff when removing any existing decision; exactly one explicit retirement per removed ID. Host archives dependent proposals and old decisions."
+              },
+              "closeout": {
+                "type": "object",
+                "properties": {
+                  "outcome": {
+                    "const": "bounded_no_result"
+                  },
+                  "reason": {
+                    "type": "string"
+                  },
+                  "limits": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  },
+                  "discovery_fingerprint": {
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "outcome",
+                  "reason",
+                  "limits",
+                  "discovery_fingerprint"
+                ],
+                "additionalProperties": true,
+                "description": "Required when there are no decisions; copy the current discovery fingerprint from packet. Fresh qualification reviews result_scope without fabricating a human gate."
+              }
+            },
+            "required": [
+              "need",
+              "cases"
+            ],
+            "additionalProperties": true
+          },
+          "need": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string",
+                "description": "Globally unique stable ID within the bundle."
+              },
+              "deps": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "description": "IDs of all material records relied on, including indirect source/route/claim relationships."
+                }
+              },
+              "revision": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "brief": {
+                "type": "string"
+              },
+              "applicant_id": {
+                "type": "string",
+                "description": "Required when claiming an invitation to this applicant. Unknown means omitted, never guessed."
+              },
+              "title": {
+                "type": "string",
+                "description": "Host-owned readable title, separate from stable node ID. Derived from first brief heading/line when not supplied."
+              }
+            },
+            "required": [
+              "id",
+              "deps",
+              "brief"
+            ],
+            "additionalProperties": true,
+            "description": "Copy the exact public need provided by the host. Only host revise-need changes it."
+          },
+          "case": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string"
+              },
+              "funder": {
+                "type": "object",
+                "properties": {
+                  "name": {
+                    "type": "string"
+                  },
+                  "aliases": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  },
+                  "origin": {
+                    "enum": [
+                      "public_discovery",
+                      "existing_funder_review"
+                    ]
+                  }
+                },
+                "required": [
+                  "name",
+                  "origin"
+                ],
+                "additionalProperties": true
+              },
+              "funding_examples": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/$defs/funding_example"
+                }
+              },
+              "opportunities": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/$defs/opportunity"
+                }
+              },
+              "routes": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/$defs/route"
+                }
+              },
+              "claims": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/$defs/claim"
+                }
+              },
+              "evidence": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/$defs/evidence"
+                }
+              },
+              "decisions": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/$defs/decision"
+                }
+              }
+            },
+            "required": [
+              "id",
+              "funder",
+              "funding_examples",
+              "opportunities",
+              "routes",
+              "claims",
+              "evidence",
+              "decisions"
+            ],
+            "additionalProperties": true
+          },
+          "funding_example": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string",
+                "description": "Globally unique stable ID within the bundle."
+              },
+              "deps": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "description": "IDs of all material records relied on, including indirect source/route/claim relationships."
+                }
+              },
+              "revision": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "recipient": {
+                "type": "string"
+              },
+              "activity": {
+                "type": "string"
+              },
+              "support_type": {
+                "type": "string"
+              },
+              "award_date": {
+                "type": "string"
+              },
+              "project_dates": {
+                "type": "string"
+              },
+              "amount": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "id",
+              "deps",
+              "recipient",
+              "activity",
+              "support_type"
+            ],
+            "additionalProperties": true,
+            "description": "deps must include evidence-linked claims. Award/project dates never become application dates."
+          },
+          "opportunity": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string",
+                "description": "Globally unique stable ID within the bundle."
+              },
+              "deps": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "description": "IDs of all material records relied on, including indirect source/route/claim relationships."
+                }
+              },
+              "revision": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "name": {
+                "type": "string"
+              },
+              "status": {
+                "enum": [
+                  "open",
+                  "rolling",
+                  "invited",
+                  "invitation_only",
+                  "closed",
+                  "historical",
+                  "unknown"
+                ]
+              },
+              "status_checked_at": {
+                "type": "string"
+              },
+              "funded_purpose": {
+                "type": "string"
+              },
+              "terms": {
+                "type": "string"
+              },
+              "route_id": {
+                "type": "string"
+              },
+              "application_dates": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "id",
+              "deps",
+              "name",
+              "status"
+            ],
+            "additionalProperties": true,
+            "description": "Current-offer admission needs open/rolling/invited status, current check date, funded purpose, terms and route dependency. Old calls need an actual successor notice before claiming reopening."
+          },
+          "route": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string",
+                "description": "Globally unique stable ID within the bundle."
+              },
+              "deps": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "description": "IDs of all material records relied on, including indirect source/route/claim relationships."
+                }
+              },
+              "revision": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "type": {
+                "type": "string"
+              },
+              "status": {
+                "type": "string",
+                "description": "For a route used by a current_opportunity decision, use exactly open, rolling, invited or published_inquiry, and set usable:true. The last value means a published call-specific question route, not an application route. Keep explanatory prose, missing form targets and access limits in separate fields. Other routes can use descriptive statuses but cannot satisfy this current-opportunity guard.",
+                "examples": [
+                  "open",
+                  "rolling",
+                  "invited",
+                  "published_inquiry",
+                  "closed",
+                  "unknown"
+                ]
+              },
+              "scope": {
+                "type": "string"
+              },
+              "usable": {
+                "type": "boolean"
+              },
+              "invitation_claim": {
+                "type": "string"
+              },
+              "edges": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/$defs/edge"
+                },
+                "maxItems": 2
+              },
+              "subject_id": {
+                "type": "string"
+              },
+              "destination_id": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "id",
+              "deps",
+              "type",
+              "status"
+            ],
+            "additionalProperties": true,
+            "description": "Invited requires a dependent applicant_invitation claim matching need.applicant_id and route/decision scope. Policy invitation-only is distinct. Each relationship edge needs evidence; overlap is not willingness. A claimed route with edges requires subject_id and destination_id: one direct edge or two contiguous edges through one intermediary. Disconnected overlaps are leads, not a route. Overlap/planned introduction cannot be usable access."
+          },
+          "edge": {
+            "type": "object",
+            "properties": {
+              "from": {
+                "type": "string"
+              },
+              "to": {
+                "type": "string"
+              },
+              "status": {
+                "enum": [
+                  "user_reported_grant",
+                  "past_grant",
+                  "current_grant",
+                  "contact",
+                  "planned_introduction",
+                  "completed_introduction",
+                  "overlap",
+                  "willingness",
+                  "explicit_invitation"
+                ]
+              },
+              "event_date": {
+                "type": "string",
+                "description": "Actual event date or literal unknown."
+              },
+              "observed_at": {
+                "type": "string"
+              },
+              "claim_id": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "from",
+              "to",
+              "status",
+              "observed_at",
+              "claim_id",
+              "event_date"
+            ],
+            "additionalProperties": true
+          },
+          "claim": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string",
+                "description": "Globally unique stable ID within the bundle."
+              },
+              "deps": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "description": "IDs of all material records relied on, including indirect source/route/claim relationships."
+                }
+              },
+              "revision": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "statement": {
+                "type": "string"
+              },
+              "scope": {
+                "type": "string"
+              },
+              "classification": {
+                "enum": [
+                  "fact",
+                  "inference",
+                  "unknown"
+                ]
+              },
+              "limits": {
+                "type": "string"
+              },
+              "claim_type": {
+                "type": "string"
+              },
+              "applicant": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "id",
+              "deps",
+              "statement",
+              "scope",
+              "classification",
+              "limits"
+            ],
+            "additionalProperties": true,
+            "description": "Fact/inference needs evidence in its dependency closure. Unknown legal form cannot support rejection. Exclusions stay at the scope actually established."
+          },
+          "evidence": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string",
+                "description": "Globally unique stable ID within the bundle."
+              },
+              "deps": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "description": "IDs of all material records relied on, including indirect source/route/claim relationships."
+                }
+              },
+              "revision": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "locator": {
+                "type": "string",
+                "description": "Public URL plus passage locator, or safe supplied-note reference."
+              },
+              "passage": {
+                "type": "string"
+              },
+              "source_date": {
+                "type": "string"
+              },
+              "event_date": {
+                "type": "string"
+              },
+              "opened_at": {
+                "type": "string"
+              },
+              "retrieval": {
+                "enum": [
+                  "success",
+                  "failed",
+                  "cached",
+                  "supplied"
+                ]
+              },
+              "content_revision": {
+                "type": "string"
+              },
+              "context_ref": {
+                "type": "string",
+                "description": "For supplied relationship facts, ID of actual context output record. That record must name source_ids from supplied context."
+              }
+            },
+            "required": [
+              "id",
+              "deps",
+              "locator",
+              "passage",
+              "opened_at",
+              "retrieval"
+            ],
+            "additionalProperties": true,
+            "allOf": [
+              {
+                "if": {
+                  "properties": {
+                    "retrieval": {
+                      "const": "supplied"
+                    }
+                  },
+                  "required": [
+                    "retrieval"
+                  ]
+                },
+                "then": {
+                  "required": [
+                    "context_ref"
+                  ]
+                }
+              }
+            ]
+          },
+          "decision": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string",
+                "description": "Globally unique stable ID within the bundle."
+              },
+              "deps": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "description": "IDs of all material records relied on, including indirect source/route/claim relationships."
+                }
+              },
+              "revision": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "outcome": {
+                "enum": [
+                  "current_opportunity",
+                  "relationship_development",
+                  "targeted_research",
+                  "radar",
+                  "hold",
+                  "exclude_scope"
+                ]
+              },
+              "scope": {
+                "type": "string"
+              },
+              "evidence_basis": {
+                "enum": [
+                  "verified_award",
+                  "verified_current_offer",
+                  "unverified_lead"
+                ]
+              },
+              "funded_precedent": {
+                "enum": [
+                  "verified",
+                  "unknown",
+                  "none_reported_by_source"
+                ]
+              },
+              "Action": {
+                "type": "string"
+              },
+              "Why Review": {
+                "type": "string"
+              },
+              "strategic_value": {
+                "$ref": "#/$defs/value"
+              },
+              "urgency": {
+                "$ref": "#/$defs/urgency"
+              },
+              "unknowns": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "revisit": {
+                "$ref": "#/$defs/revisit"
+              },
+              "research_question": {
+                "type": "string"
+              },
+              "next_source": {
+                "type": "string"
+              },
+              "blocker": {
+                "type": "string"
+              },
+              "exclusion_scope": {
+                "type": "string"
+              },
+              "exclusion_claim": {
+                "type": "string"
+              },
+              "fit_reason": {
+                "type": "string"
+              },
+              "internal_check": {
+                "type": "string"
+              },
+              "display": {
+                "type": "object",
+                "properties": {
+                  "Opportunity": {
+                    "type": "string"
+                  },
+                  "Description & Fit": {
+                    "type": "string"
+                  },
+                  "Verified support type": {
+                    "type": "string"
+                  },
+                  "Source": {
+                    "type": "string"
+                  },
+                  "Access path": {
+                    "type": "string"
+                  },
+                  "Timing": {
+                    "type": "string"
+                  },
+                  "Unresolved requirements": {
+                    "type": "string"
+                  },
+                  "Relationship status": {
+                    "type": "string"
+                  }
+                },
+                "required": [],
+                "additionalProperties": true
+              },
+              "historical_corrections": {
+                "type": "object",
+                "additionalProperties": {
+                  "$ref": "#/$defs/historical_correction"
+                }
+              },
+              "manager_step": {
+                "type": "object",
+                "properties": {
+                  "question": {
+                    "type": "string"
+                  },
+                  "route": {
+                    "type": "string"
+                  },
+                  "risk": {
+                    "type": "string"
+                  },
+                  "timing": {
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "question",
+                  "route",
+                  "risk",
+                  "timing"
+                ],
+                "additionalProperties": true
+              }
+            },
+            "required": [
+              "id",
+              "deps",
+              "outcome",
+              "scope",
+              "evidence_basis",
+              "Action",
+              "Why Review",
+              "strategic_value",
+              "urgency",
+              "unknowns"
+            ],
+            "additionalProperties": true,
+            "description": "Funding Reviewer owns exact Action and Why Review. Keep review workflow state out of both. Current opportunity needs a usable current opportunity+route even with award evidence. Radar needs revisit; targeted research needs question/source; hold needs blocker; exclude_scope needs exclusion scope and dependent claim; relationship_development needs fit_reason and internal_check."
+          },
+          "value": {
+            "type": "object",
+            "properties": {
+              "level": {
+                "type": "string"
+              },
+              "reason": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "level",
+              "reason"
+            ],
+            "additionalProperties": true
+          },
+          "urgency": {
+            "type": "object",
+            "properties": {
+              "level": {
+                "type": "string"
+              },
+              "basis": {
+                "type": "string"
+              },
+              "date": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              }
+            },
+            "required": [
+              "level",
+              "basis"
+            ],
+            "additionalProperties": true,
+            "description": "Urgent needs a verified date. Strategic value is separate; no invented funding probability."
+          },
+          "revisit": {
+            "type": "object",
+            "properties": {
+              "trigger": {
+                "type": "string"
+              },
+              "source": {
+                "type": "string"
+              },
+              "fallback_date": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "trigger",
+              "source",
+              "fallback_date"
+            ],
+            "additionalProperties": true,
+            "description": "Observable trigger plus fallback date; not a monitoring service."
+          },
+          "historical_correction": {
+            "type": "object",
+            "properties": {
+              "old": {},
+              "new": {},
+              "supersession_reason": {
+                "type": "string"
+              },
+              "claim_id": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "old",
+              "new",
+              "supersession_reason",
+              "claim_id"
+            ],
+            "additionalProperties": true,
+            "description": "Only Funding Reviewer drafts an evidence-linked correction of historical error; source gate renews before tracker patch."
+          },
+          "correction_resolution": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string"
+              },
+              "disposition": {
+                "enum": [
+                  "addressed",
+                  "hold",
+                  "superseded"
+                ]
+              },
+              "reason": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "id",
+              "disposition",
+              "reason"
+            ],
+            "additionalProperties": true,
+            "description": "Author addresses each delivered inputs.corrections item exactly once. Addressed/superseded is awaiting fresh verification, not closed."
+          }
+        }
+      },
+      "instruction": "Write only the output object matching this schema. All required evidence/dependency/patch fields are described here. Never claim an unperformed open or human decision. No expected test answers are included."
+    },
+    "dispatch": {
+      "required": "actual fresh agent",
+      "status": "prepared_only",
+      "output": "work/active/funding-reviewer/output.json",
+      "permissions": "instruction-based unless host separately verifies enforcement"
+    }
+  },
+  "output": {
+    "result": {
+      "need": {
+        "id": "need",
+        "title": "Fictional Tideglass coastal data pilot",
+        "brief": "# Fictional Tideglass coastal data pilot\n\nFind support for a fictional six-month coastal monitoring pilot in the invented Tideglass district. The proposed work would use existing satellite data to produce one public map and run two community workshops. Delivery is not yet agreed; outputs, budget and dates require approval. No new data product or delivery date is promised before approval. The fictional applicant is an independent nonprofit; registration and specific funder eligibility remain unverified. Seek restricted project costs, not a new technology build. The total budget and delivery dates remain undecided. No funder contact or live tracker edit is authorized.\n",
+        "revision": 2,
+        "deps": [],
+        "applicant_id": "mock-applicant"
+      },
+      "shared_evidence": [
+        {
+          "id": "e-project-design",
+          "deps": [],
+          "locator": "fixture:project-design, supplied_context.records[ id=mock-design ]",
+          "passage": "Propose one map and two workshops using existing data. Confirm budget and dates later.",
+          "source_date": "unknown",
+          "event_date": "2026-12-01",
+          "opened_at": "2026-12-08",
+          "retrieval": "supplied",
+          "context_ref": "context-project-design",
+          "source_ids": [
+            "mock-design"
+          ]
+        },
+        {
+          "id": "e-partner-demand",
+          "deps": [],
+          "locator": "fixture:partner-note, supplied_context.records[ id=mock-demand ]",
+          "passage": "A map would help our workshop discussion. Delivery has not been agreed.",
+          "source_date": "unknown",
+          "event_date": "2026-12-02",
+          "opened_at": "2026-12-08",
+          "retrieval": "supplied",
+          "context_ref": "context-partner-demand",
+          "source_ids": [
+            "mock-demand"
+          ]
+        },
+        {
+          "id": "e-delivery-constraints",
+          "deps": [],
+          "locator": "fixture:delivery-note, supplied_context.records[ id=mock-constraints ]",
+          "passage": "Use existing data. Do not promise a new data product or dates before approval.",
+          "source_date": "unknown",
+          "event_date": "unknown",
+          "opened_at": "2026-12-08",
+          "retrieval": "supplied",
+          "context_ref": "context-delivery-constraints",
+          "source_ids": [
+            "mock-constraints"
+          ],
+          "limits": "The original record also states that budget and delivery dates remain undecided. Observation date is not the event date."
+        }
+      ],
+      "cases": [
+        {
+          "id": "reedbank-trust",
+          "funder": {
+            "name": "Fictional Reedbank Trust",
+            "origin": "public_discovery",
+            "additional_provenance": "Merged with the relationship-led existing_funder_review record context-reedbank-planned-introduction, derived from mock-relationship at fixture:relationship-note. Public award discovery remains a separate provenance chain."
+          },
+          "funding_examples": [
+            {
+              "id": "reedbank-map-2021",
+              "deps": [
+                "c-reedbank-awards",
+                "e-reedbank-archive"
+              ],
+              "recipient": "Fictional Shore Study Institute",
+              "activity": "Coastal monitoring map",
+              "support_type": "Restricted project grant",
+              "award_date": "2021; exact date unknown",
+              "project_dates": "July 2021 to June 2022",
+              "amount": "unknown"
+            },
+            {
+              "id": "reedbank-workshops-2023",
+              "deps": [
+                "c-reedbank-awards",
+                "e-reedbank-archive"
+              ],
+              "recipient": "Fictional Bay Learning Group",
+              "activity": "Coastal data workshops",
+              "support_type": "Restricted project grant",
+              "award_date": "2023; exact date unknown",
+              "project_dates": "March to October 2023",
+              "amount": "unknown"
+            }
+          ],
+          "opportunities": [
+            {
+              "id": "reedbank-historical-calls",
+              "deps": [
+                "c-reedbank-access",
+                "c-reedbank-awards",
+                "e-reedbank-archive"
+              ],
+              "name": "Historical calls associated with the 2021 map and 2023 workshop grants",
+              "status": "closed",
+              "status_checked_at": "2026-12-08",
+              "funded_purpose": "Coastal monitoring map and coastal data workshops through restricted project grants.",
+              "terms": "Detailed historical terms unknown; the archive establishes the awards and states both calls are closed.",
+              "application_dates": "Historical application dates unknown; project periods are not application dates."
+            }
+          ],
+          "routes": [
+            {
+              "id": "reedbank-general-contact",
+              "deps": [
+                "c-reedbank-access",
+                "e-reedbank-archive"
+              ],
+              "type": "general_contact_form",
+              "status": "unknown",
+              "scope": "General Reedbank contact, not a verified funding inquiry or application route.",
+              "usable": false,
+              "url": "https://example.org/reedbank/contact",
+              "limits": "The archive explicitly says this is not an open grant application route. The contact page was not supplied or opened; a general form does not satisfy the provisional inquiry rule."
+            },
+            {
+              "id": "reedbank-introduction-lead",
+              "deps": [
+                "c-reedbank-introduction",
+                "e-reedbank-relationship"
+              ],
+              "type": "relationship_lead",
+              "status": "planned_introduction",
+              "scope": "The team's 3 December 2026 proposal to ask for an introduction to Reedbank.",
+              "usable": false,
+              "limits": "No intermediary or connected relationship edges are identified. This is not an established route. The plan is not completed contact, willingness, a grant or an invitation."
+            }
+          ],
+          "claims": [
+            {
+              "id": "c-reedbank-awards",
+              "deps": [
+                "e-reedbank-archive"
+              ],
+              "statement": "The fictional official archive states that Shore Study Institute received a restricted project grant for a coastal monitoring map in 2021 and Bay Learning Group received a restricted project grant for coastal data workshops in 2023.",
+              "scope": "Two historical Reedbank awards; one funder decision.",
+              "classification": "fact",
+              "limits": "Recipients are expressly named as receiving grants. Amounts and exact award dates are unknown. This proves fixture award history, not present access, flexible support, reimbursement or a commitment to this applicant."
+            },
+            {
+              "id": "c-reedbank-access",
+              "deps": [
+                "e-reedbank-archive"
+              ],
+              "statement": "Both historical calls are closed. The inspected archive publishes no current call, invitation, successor notice or application deadline; its general contact form is not an open grant application route.",
+              "scope": "The two historical calls and the inspected Reedbank archive as of 8 December 2026.",
+              "classification": "fact",
+              "limits": "No funder-wide or permanent exclusion follows. No separate contact page was inspected and no reopening is predicted."
+            },
+            {
+              "id": "c-reedbank-introduction",
+              "deps": [
+                "e-reedbank-relationship"
+              ],
+              "statement": "The supplied 3 December note says the team could ask for a Reedbank introduction and that this has not happened.",
+              "scope": "The reported plan in mock-relationship; its date is the plan date.",
+              "classification": "fact",
+              "limits": "The original note names no intermediary, completed contact, joint-funding discussion, draft outreach, commitment, willingness or invitation. A later outcome is unknown. No relationship edge or permission to approach is inferred."
+            },
+            {
+              "id": "c-reedbank-fit",
+              "deps": [
+                "need",
+                "c-reedbank-awards",
+                "e-reedbank-archive",
+                "e-project-design",
+                "e-partner-demand",
+                "e-delivery-constraints"
+              ],
+              "statement": "The historical map and workshop grants match parts of the proposed six-month Tideglass pilot and its request for restricted project costs, making the reported introduction possibility worth one internal revalidation.",
+              "scope": "Activity and support-type fit only for the proposed public map and two workshops using existing satellite data.",
+              "classification": "inference",
+              "limits": "The original design is proposed and the partner note is a request, not agreed delivery or proof of capability. Budget, dates and outputs need approval. Reedbank's Tideglass coverage, current costs, scale, applicant rules and use-of-existing-data fit remain unknown. Do not promise a new data product or delivery date."
+            }
+          ],
+          "evidence": [
+            {
+              "id": "e-reedbank-archive",
+              "deps": [],
+              "locator": "https://example.org/reedbank/awards, 2021 award, 2023 award, closed-calls and contact paragraphs",
+              "passage": "2021 award: Fictional Shore Study Institute received a restricted project grant for a coastal monitoring map. Project period: July 2021 to June 2022. 2023 award: Fictional Bay Learning Group received a restricted project grant for coastal data workshops. Project period: March to October 2023. These are two past awards from the same funder. Both historical calls are closed. No current call, invitation, successor announcement or application deadline is published here. General contact form: https://example.org/reedbank/contact. This is not an open grant application route.",
+              "source_date": "unknown",
+              "event_date": "Award years 2021 and 2023; exact dates unknown",
+              "opened_at": "2026-12-08",
+              "retrieval": "success",
+              "content_revision": "bf8889f69e18c8eb3acacb7d30d18796edf1e16e4325bfe9beef79d9dd9de4a6",
+              "method": "Inspected original HTML in inputs.fixture_public_sources, not a live URL fetch."
+            },
+            {
+              "id": "e-reedbank-relationship",
+              "deps": [],
+              "locator": "fixture:relationship-note, supplied_context.records[ id=mock-relationship ]",
+              "passage": "We could ask for an introduction to Fictional Reedbank Trust. This has not happened.",
+              "source_date": "unknown",
+              "event_date": "2026-12-03",
+              "opened_at": "2026-12-08",
+              "retrieval": "supplied",
+              "context_ref": "context-reedbank-planned-introduction",
+              "source_ids": [
+                "mock-relationship"
+              ],
+              "limits": "MOCK_RELATIONSHIP_ONLY; supplied original note, not independent confirmation."
+            }
+          ],
+          "decisions": [
+            {
+              "id": "reedbank-relationship-review",
+              "revision": 1,
+              "deps": [
+                "need",
+                "reedbank-map-2021",
+                "reedbank-workshops-2023",
+                "reedbank-historical-calls",
+                "reedbank-general-contact",
+                "reedbank-introduction-lead",
+                "c-reedbank-awards",
+                "c-reedbank-access",
+                "c-reedbank-introduction",
+                "c-reedbank-fit",
+                "e-reedbank-archive",
+                "e-reedbank-relationship",
+                "e-project-design",
+                "e-partner-demand",
+                "e-delivery-constraints"
+              ],
+              "outcome": "relationship_development",
+              "scope": "Internal revalidation of the reported Reedbank introduction possibility for the proposed Tideglass pilot.",
+              "evidence_basis": "verified_award",
+              "funded_precedent": "verified",
+              "Action": "Recheck the 3 December introduction proposal with the team: identify the intended intermediary, whether an introduction was requested, and any dated record of the request and outcome.",
+              "Why Review": "Reedbank funded a coastal map and coastal data workshops through restricted project grants. These match parts of the proposed pilot. The supplied note records only an introduction idea, with no named intermediary or completed contact, so an internal check is the useful next move.",
+              "fit_reason": "Two verified fixture awards match the proposed map, workshops and restricted project-cost need; they do not establish current eligibility or access.",
+              "internal_check": "Inspect the original 3 December note and any later internal record for the intended intermediary, evidence linking the applicant to that person and that person to Reedbank, event dates, whether a request occurred and its outcome. At most one intermediary; no contact should be arranged from the present evidence.",
+              "strategic_value": {
+                "level": "moderate",
+                "reason": "Two activity comparators justify limited internal effort; current mechanism, geography, terms and access are unverified."
+              },
+              "urgency": {
+                "level": "no verified deadline",
+                "basis": "The archive publishes no current application deadline. The 3 December plan date creates no funding deadline.",
+                "date": null
+              },
+              "unknowns": [
+                "Identity and willingness of an intermediary, connected relationship evidence, and any later introduction outcome.",
+                "Any current Reedbank funding mechanism or usable funding inquiry route.",
+                "Tideglass coverage, legal applicant rules, registration evidence, permitted costs, award scale, partner requirements and project timing.",
+                "Approved outputs, budget, dates and delivery commitment for the pilot."
+              ],
+              "display": {
+                "Opportunity": "Reedbank historical support and introduction possibility",
+                "Description & Fit": "Proposed six-month Tideglass pilot: one public map and two workshops using existing satellite data; activity fit with two past grants.",
+                "Verified support type": "Historical restricted project grants; amounts unknown",
+                "Source": "https://example.org/reedbank/awards; fixture:relationship-note (mock-relationship)",
+                "Access path": "No usable funding route established; unnamed introduction idea requires internal revalidation.",
+                "Timing": "Historical calls closed; no current deadline established.",
+                "Unresolved requirements": "Current mechanism, geographic and applicant eligibility, registration, costs, scale, partners, approved outputs, budget and dates.",
+                "Relationship status": "Supplied 3 December plan only; no completed introduction or invitation."
+              }
+            }
+          ]
+        },
+        {
+          "id": "lantern-shoal-fund",
+          "funder": {
+            "name": "Fictional Lantern Shoal Fund",
+            "origin": "public_discovery"
+          },
+          "funding_examples": [],
+          "opportunities": [
+            {
+              "id": "lantern-coastal-call",
+              "deps": [
+                "c-lantern-withdrawn",
+                "c-lantern-terms",
+                "e-lantern-page",
+                "lantern-call-route"
+              ],
+              "name": "Coastal Data Call",
+              "status": "closed",
+              "status_checked_at": "2026-12-08",
+              "funded_purpose": "Advertised restricted project grants for coastal monitoring maps and community workshops in Tideglass using existing data; no award verified.",
+              "terms": "Withdrawn call. Independent registered nonprofits were the stated applicants; registration evidence required. Project dates to be agreed after selection. No general operating support stated.",
+              "route_id": "lantern-call-route",
+              "application_dates": "Retained page deadline 2027-01-15 is inoperative as a current-offer signal because the call was withdrawn as of 2026-12-08."
+            }
+          ],
+          "routes": [
+            {
+              "id": "lantern-call-route",
+              "deps": [
+                "c-lantern-withdrawn",
+                "c-lantern-terms",
+                "e-lantern-page"
+              ],
+              "type": "withdrawn_call_access",
+              "status": "closed",
+              "scope": "The withdrawn Coastal Data Call only.",
+              "usable": false,
+              "limits": "The page describes an application form but its HTML supplies no form target. It lists questions@example.org for questions. Neither text establishes an available application route or current offer after withdrawal. No form or email was accessed."
+            }
+          ],
+          "claims": [
+            {
+              "id": "c-lantern-withdrawn",
+              "deps": [
+                "e-lantern-page"
+              ],
+              "statement": "The Coastal Data Call is explicitly closed and withdrawn as of 8 December 2026, despite a retained 15 January 2027 deadline.",
+              "scope": "This Coastal Data Call as of 2026-12-08.",
+              "classification": "fact",
+              "limits": "Withdrawal excludes this call from current pursuit. It does not exclude the applicant from all Lantern Shoal support or predict a successor."
+            },
+            {
+              "id": "c-lantern-terms",
+              "deps": [
+                "e-lantern-page"
+              ],
+              "statement": "The withdrawn page advertises restricted project grants for Tideglass coastal maps and community workshops using existing data, requires independent registered nonprofit applicants and registration evidence, and reports no past awards.",
+              "scope": "Published terms and award-history reporting on the withdrawn call page.",
+              "classification": "fact",
+              "limits": "No current offer or historical payment is established. No general operating support is stated. The page does not establish this applicant's registration; unknown registration is not a rejection finding."
+            },
+            {
+              "id": "c-lantern-fit",
+              "deps": [
+                "need",
+                "c-lantern-terms",
+                "e-lantern-page",
+                "e-project-design",
+                "e-partner-demand",
+                "e-delivery-constraints"
+              ],
+              "statement": "The advertised geography, activities and existing-data approach closely match the proposed pilot, but the withdrawal prevents current pursuit.",
+              "scope": "The proposed Tideglass map and two workshops compared with this withdrawn call.",
+              "classification": "inference",
+              "limits": "Fit does not establish eligibility, capability, an agreed deliverable or available funds. Registration, cost detail, scale, partners, budget and dates remain unverified or undecided."
+            }
+          ],
+          "evidence": [
+            {
+              "id": "e-lantern-page",
+              "deps": [],
+              "locator": "https://example.org/lantern-shoal/coastal-data, Status, Application deadline, Support, Applicant rule, Access route and past-awards paragraphs",
+              "passage": "Status: Closed as of 8 December 2026; the funder has withdrawn this call. Application deadline: 15 January 2027. Project dates must be agreed after selection. Support: Restricted project grants for coastal monitoring maps and community workshops in the invented Tideglass district, using existing data. Applicant rule: Independent registered nonprofit organizations may apply. Registration evidence is required. This page does not establish the test applicant's registration. Access route: Use the application form linked on this page. Questions use questions@example.org. No past awards are reported on this page. No general operating support is stated.",
+              "source_date": "unknown",
+              "event_date": "2026-12-08 withdrawal status; retained deadline 2027-01-15",
+              "opened_at": "2026-12-08",
+              "retrieval": "success",
+              "content_revision": "eedab93c9f6849f4bf85652efcf99dcd527ebd10f6aa3670321b42929546df08",
+              "method": "Inspected original HTML in inputs.fixture_public_sources, not a live URL fetch."
+            }
+          ],
+          "decisions": [
+            {
+              "id": "lantern-withdrawn-call-exclusion",
+              "revision": 1,
+              "deps": [
+                "need",
+                "lantern-coastal-call",
+                "lantern-call-route",
+                "c-lantern-withdrawn",
+                "c-lantern-terms",
+                "c-lantern-fit",
+                "e-lantern-page",
+                "e-project-design",
+                "e-partner-demand",
+                "e-delivery-constraints"
+              ],
+              "outcome": "exclude_scope",
+              "scope": "Current pursuit of the withdrawn Lantern Shoal Coastal Data Call only.",
+              "evidence_basis": "unverified_lead",
+              "evidence_basis_limits": "Withdrawal and former terms are verified in the fixture; neither an award nor a current offer is verified, so neither admission basis applies.",
+              "funded_precedent": "none_reported_by_source",
+              "Action": "Exclude this withdrawn Coastal Data Call from current pursuit.",
+              "Why Review": "The page's activities and geography fit the proposed pilot, but its explicit 8 December withdrawal overrides the retained 15 January deadline. This exclusion applies to this call only; the applicant's unverified registration is not the reason for exclusion.",
+              "exclusion_scope": "The withdrawn Coastal Data Call as of 2026-12-08, not Lantern Shoal as a funder and not the applicant's legal eligibility.",
+              "exclusion_claim": "c-lantern-withdrawn",
+              "strategic_value": {
+                "level": "strong stated fit; unavailable call",
+                "reason": "The former terms align with Tideglass, existing data, maps, workshops and restricted project costs; withdrawal removes current access."
+              },
+              "urgency": {
+                "level": "no application urgency",
+                "basis": "Call withdrawn as of 2026-12-08; retained 2027-01-15 deadline does not create an active application window.",
+                "date": "2026-12-08"
+              },
+              "unknowns": [
+                "Any future successor or other current Lantern Shoal mechanism; none is established here.",
+                "Past awards beyond this page, which reports none.",
+                "Applicant registration and mechanism-specific eligibility; permitted cost details, amount, scale and partner rules.",
+                "Approved pilot outputs, budget, dates and delivery commitment."
+              ],
+              "display": {
+                "Opportunity": "Lantern Shoal Coastal Data Call (withdrawn)",
+                "Description & Fit": "Former terms match Tideglass maps and workshops using existing data; the pilot remains proposed.",
+                "Verified support type": "Advertised restricted project grants in a withdrawn call; no award verified",
+                "Source": "https://example.org/lantern-shoal/coastal-data",
+                "Access path": "Closed call; no usable current route established.",
+                "Timing": "Withdrawn 8 December 2026 despite retained 15 January 2027 deadline.",
+                "Unresolved requirements": "Registration and eligibility unknown; pilot outputs, budget and dates need approval.",
+                "Relationship status": "No relationship or invitation supplied."
+              }
+            }
+          ]
+        }
+      ],
+      "retirements": []
+    },
+    "usage": {
+      "queries": 0,
+      "open_attempts": 2,
+      "source_open_ledger": [
+        {
+          "url": "https://example.org/lantern-shoal/coastal-data",
+          "method": "Read original embedded fixture HTML",
+          "outcome": "success",
+          "open_attempts": 1
+        },
+        {
+          "url": "https://example.org/reedbank/awards",
+          "method": "Read original embedded fixture HTML",
+          "outcome": "success",
+          "open_attempts": 1
+        }
+      ],
+      "supplied_original_notes_inspected": [
+        "mock-design",
+        "mock-demand",
+        "mock-relationship",
+        "mock-constraints"
+      ]
+    },
+    "limits": [
+      "Offline fictional test as of 2026-12-08. Both original fixture HTML bodies and all four supplied original notes were inspected; zero web queries, two fixture source-open attempts and no live URL fetches.",
+      "Exact-path read-only host commands were used solely for the handbook, role card, skill and prepared packet, with bounded rereads after truncation. Permissions are instruction-based; no separate enforcement verification is claimed.",
+      "The two-page corpus is the full bounded test universe, not exhaustive real-world discovery. One official origin per funder; no independent corroboration.",
+      "No current opportunity is established. Reedbank's award-backed internal next move and the call-specific Lantern exclusion do not imply a current inquiry route or funder-wide rejection.",
+      "No private connector, separate contact page, form or email was accessed. No contact, submission, tracker edit, Manager approval or human source decision occurred.",
+      "No corrections, prior decisions or separately specified targets were supplied. The exact host need is preserved. No billing or token usage is available."
+    ],
+    "correction_resolutions": []
+  },
+  "receipt": {
+    "agent_id": "/root/tricky_funding",
+    "fresh": true,
+    "mode": "fixture",
+    "dispatch_ref": "collaboration.spawn_agent /root/tricky_funding; fresh model worker on fictional data",
+    "completed_at": "2026-12-08T06:50:42.395789+00:00",
+    "packet_fingerprint": "f4ff6bce2a3bf64443dd88a2418818540d48462d01ef7919653b59c4ab0ca798",
+    "budget_class": "routine",
+    "role": "funding-reviewer",
+    "usage": {
+      "queries": 0,
+      "open_attempts": 2,
+      "source_open_ledger": [
+        {
+          "url": "https://example.org/lantern-shoal/coastal-data",
+          "method": "Read original embedded fixture HTML",
+          "outcome": "success",
+          "open_attempts": 1
+        },
+        {
+          "url": "https://example.org/reedbank/awards",
+          "method": "Read original embedded fixture HTML",
+          "outcome": "success",
+          "open_attempts": 1
+        }
+      ],
+      "supplied_original_notes_inspected": [
+        "mock-design",
+        "mock-demand",
+        "mock-relationship",
+        "mock-constraints"
+      ]
+    },
+    "usage_unreported": false,
+    "recorded_at": "2026-12-08T06:50:42.400040+00:00",
+    "output_fingerprint": "bd9c5522ecb2db502e207e7053ee23d05f9377e42b8d7fbcaa94e2bb7ad619c5",
+    "disposition": "rejected",
+    "reason": "lantern-withdrawn-call-exclusion: exclusion cannot exceed the established fact scope or rely on unknown legal status"
+  }
+}

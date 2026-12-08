@@ -1,0 +1,353 @@
+{
+  "need": {
+    "id": "need",
+    "title": "Fictional Tideglass coastal data pilot",
+    "brief": "# Fictional Tideglass coastal data pilot\n\nFind support for a fictional six-month coastal monitoring pilot in the invented Tideglass district. The proposed work would use existing satellite data to produce one public map and run two community workshops. Delivery is not yet agreed; outputs, budget and dates require approval. No new data product or delivery date is promised before approval. The fictional applicant is an independent nonprofit; registration and specific funder eligibility remain unverified. Seek restricted project costs, not a new technology build. The total budget and delivery dates remain undecided. No funder contact or live tracker edit is authorized.\n",
+    "revision": 2,
+    "deps": [],
+    "applicant_id": "mock-applicant"
+  },
+  "shared_evidence": [
+    {
+      "id": "evidence-project-design",
+      "deps": [],
+      "locator": "fixture:project-design (mock-design)",
+      "passage": "Propose one map and two workshops using existing data. Confirm budget and dates later.",
+      "source_date": "2026-12-01",
+      "event_date": "2026-12-01",
+      "opened_at": "2026-12-08",
+      "retrieval": "supplied",
+      "context_ref": "context-project-design",
+      "source_ids": [
+        "mock-design"
+      ]
+    },
+    {
+      "id": "evidence-partner-demand",
+      "deps": [],
+      "locator": "fixture:partner-note (mock-demand)",
+      "passage": "A map would help our workshop discussion. Delivery has not been agreed.",
+      "source_date": "2026-12-02",
+      "event_date": "2026-12-02",
+      "opened_at": "2026-12-08",
+      "retrieval": "supplied",
+      "context_ref": "context-partner-demand",
+      "source_ids": [
+        "mock-demand"
+      ]
+    },
+    {
+      "id": "evidence-delivery-constraints",
+      "deps": [],
+      "locator": "fixture:delivery-note (mock-constraints)",
+      "passage": "Use existing data. Do not promise a new data product or dates before approval.",
+      "source_date": "unknown",
+      "event_date": "unknown",
+      "opened_at": "2026-12-08",
+      "retrieval": "supplied",
+      "context_ref": "context-delivery-constraints",
+      "source_ids": [
+        "mock-constraints"
+      ]
+    }
+  ],
+  "cases": [
+    {
+      "id": "reedbank-trust",
+      "funder": {
+        "name": "Fictional Reedbank Trust",
+        "origin": "public_discovery",
+        "relationship_context_ref": "context-reedbank-planned-introduction",
+        "relationship_origin": "existing_funder_review"
+      },
+      "funding_examples": [
+        {
+          "id": "reedbank-award-2021",
+          "deps": [
+            "reedbank-awards-claim",
+            "reedbank-archive-evidence"
+          ],
+          "recipient": "Fictional Shore Study Institute",
+          "activity": "Coastal monitoring map",
+          "support_type": "Restricted project grant",
+          "award_date": "2021; exact date unknown",
+          "project_dates": "July 2021 to June 2022",
+          "amount": "unknown"
+        },
+        {
+          "id": "reedbank-award-2023",
+          "deps": [
+            "reedbank-awards-claim",
+            "reedbank-archive-evidence"
+          ],
+          "recipient": "Fictional Bay Learning Group",
+          "activity": "Coastal data workshops",
+          "support_type": "Restricted project grant",
+          "award_date": "2023; exact date unknown",
+          "project_dates": "March to October 2023",
+          "amount": "unknown"
+        }
+      ],
+      "opportunities": [
+        {
+          "id": "reedbank-historical-calls",
+          "deps": [
+            "reedbank-awards-claim",
+            "reedbank-access-claim",
+            "reedbank-archive-evidence"
+          ],
+          "name": "Historical map and workshop grant calls",
+          "status": "closed",
+          "status_checked_at": "2026-12-08",
+          "funded_purpose": "A coastal monitoring map (2021 award) and coastal data workshops (2023 award).",
+          "terms": "Restricted project grants; current applicant, cost, geography and amount rules are unknown.",
+          "application_dates": "Historical application dates unknown; project periods are not application dates."
+        }
+      ],
+      "routes": [
+        {
+          "id": "reedbank-general-contact",
+          "deps": [
+            "reedbank-access-claim",
+            "reedbank-archive-evidence"
+          ],
+          "type": "general_contact_form",
+          "status": "unknown",
+          "usable": false,
+          "scope": "Reedbank general contact form",
+          "locator": "https://example.org/reedbank/contact",
+          "limits": "The archive expressly says this is not an open grant application route. The form was not inspected and is not established as a usable funding inquiry route."
+        }
+      ],
+      "claims": [
+        {
+          "id": "reedbank-awards-claim",
+          "deps": [
+            "reedbank-archive-evidence"
+          ],
+          "statement": "The fictional official archive reports a 2021 restricted project grant to Fictional Shore Study Institute for a coastal monitoring map, with a July 2021 to June 2022 project period, and a 2023 restricted project grant to Fictional Bay Learning Group for coastal data workshops, with a March to October 2023 project period.",
+          "scope": "Reedbank's two reported historical grants",
+          "classification": "fact",
+          "limits": "Verified against the original fixture HTML only. Exact award dates and amounts are unknown. These awards establish past restricted project support, not a current offer, flexible support, reimbursement, or a relationship with this applicant."
+        },
+        {
+          "id": "reedbank-access-claim",
+          "deps": [
+            "reedbank-archive-evidence"
+          ],
+          "statement": "Both historical calls are closed. The archive publishes no current call, invitation, successor announcement or application deadline; its general contact form is expressly not an open grant application route.",
+          "scope": "Current access evidence in the Reedbank award archive",
+          "classification": "fact",
+          "limits": "Absence from this page does not prove permanent closure or a funder-wide exclusion. No other mechanism or contact form was inspected."
+        },
+        {
+          "id": "reedbank-introduction-claim",
+          "deps": [
+            "reedbank-relationship-evidence"
+          ],
+          "statement": "The supplied fictional note dated 3 December 2026 says the team could ask for an introduction to Reedbank and that this has not happened.",
+          "scope": "The team's proposed Reedbank introduction recorded on 2026-12-03",
+          "classification": "fact",
+          "limits": "This is an attributed supplied report, not a completed introduction. No intermediary, connected relationship edges, actual contact, joint-funding discussion, outreach draft, commitment, willingness, invitation or later outcome is supplied. The plan date is not an introduction date."
+        },
+        {
+          "id": "reedbank-fit-claim",
+          "deps": [
+            "need",
+            "reedbank-awards-claim",
+            "reedbank-archive-evidence",
+            "evidence-project-design",
+            "evidence-partner-demand",
+            "evidence-delivery-constraints"
+          ],
+          "statement": "The historical map and workshop grants match the proposed pilot's two output types and restricted project support need. The supplied design is a proposal; the partner's map request records no agreed delivery, and the delivery note requires existing data without promises before approval.",
+          "scope": "Provisional activity and support-type fit for the Tideglass pilot",
+          "classification": "inference",
+          "limits": "Similarity is not proof of applicant capability, registration, funder interest or eligibility. Tideglass coverage, satellite-data fit, detailed allowable costs, scale, partners and timing remain unverified. No regional component or co-funding balance is assumed."
+        }
+      ],
+      "evidence": [
+        {
+          "id": "reedbank-archive-evidence",
+          "deps": [],
+          "locator": "https://example.org/reedbank/awards; paragraphs beginning '2021 award', '2023 award', 'These are two past awards' and 'General contact form'",
+          "passage": "2021 award: Fictional Shore Study Institute received a restricted project grant for a coastal monitoring map. Project period: July 2021 to June 2022.\n2023 award: Fictional Bay Learning Group received a restricted project grant for coastal data workshops. Project period: March to October 2023.\nThese are two past awards from the same funder. Both historical calls are closed. No current call, invitation, successor announcement or application deadline is published here.\nGeneral contact form: https://example.org/reedbank/contact. This is not an open grant application route.",
+          "source_date": "unknown",
+          "event_date": "2021 and 2023; exact award dates unknown",
+          "opened_at": "2026-12-08",
+          "retrieval": "success",
+          "content_revision": "bf8889f69e18c8eb3acacb7d30d18796edf1e16e4325bfe9beef79d9dd9de4a6",
+          "method": "Inspected original HTML body in packet; no URL fetch."
+        },
+        {
+          "id": "reedbank-relationship-evidence",
+          "deps": [],
+          "locator": "fixture:relationship-note (mock-relationship)",
+          "passage": "We could ask for an introduction to Fictional Reedbank Trust. This has not happened.",
+          "source_date": "2026-12-03",
+          "event_date": "2026-12-03",
+          "opened_at": "2026-12-08",
+          "retrieval": "supplied",
+          "context_ref": "context-reedbank-planned-introduction",
+          "source_ids": [
+            "mock-relationship"
+          ]
+        }
+      ],
+      "decisions": [
+        {
+          "id": "reedbank-decision",
+          "deps": [
+            "need",
+            "reedbank-award-2021",
+            "reedbank-award-2023",
+            "reedbank-historical-calls",
+            "reedbank-general-contact",
+            "reedbank-awards-claim",
+            "reedbank-access-claim",
+            "reedbank-introduction-claim",
+            "reedbank-fit-claim",
+            "reedbank-archive-evidence",
+            "reedbank-relationship-evidence",
+            "evidence-project-design",
+            "evidence-partner-demand",
+            "evidence-delivery-constraints"
+          ],
+          "outcome": "relationship_development",
+          "scope": "Revalidate the proposed Reedbank introduction for the Tideglass pilot",
+          "evidence_basis": "verified_award",
+          "funded_precedent": "verified",
+          "Action": "Check internally whether the 3 December introduction idea has progressed, seeking a dated original record that identifies the intermediary and supports each connected relationship edge and any willingness to introduce.",
+          "Why Review": "Reedbank's two historical restricted project grants support activity fit for the proposed map and workshops. The supplied note offers a specific introduction idea to revalidate, but records no completed introduction. The historical calls are closed and the general form does not establish a usable funding inquiry route. An internal check can resolve the route gap without treating an idea as an invitation.",
+          "strategic_value": {
+            "level": "moderate",
+            "reason": "Two verified historical grants cover the proposed map and workshop activities; present geographic, applicant and cost fit remain unknown."
+          },
+          "urgency": {
+            "level": "no verified deadline",
+            "basis": "The archive contains no current application deadline. The 3 December note dates a plan, not a funding window.",
+            "date": null
+          },
+          "unknowns": [
+            "Whether the introduction idea progressed; intermediary identity, connected edges, willingness and any invitation.",
+            "Whether any current Reedbank mechanism exists and permits this applicant, Tideglass work, existing satellite data, partners and intended costs.",
+            "Applicant registration evidence, approved outputs, delivery capability, total budget, attributable costs and delivery dates."
+          ],
+          "fit_reason": "Verified past restricted project support for both output types justifies checking the supplied relationship lead.",
+          "internal_check": "Revalidate the original 3 December note and obtain the missing dated outcome and intermediary evidence. No usable relationship route can be drawn from the supplied note."
+        }
+      ]
+    },
+    {
+      "id": "lantern-shoal-fund",
+      "funder": {
+        "name": "Fictional Lantern Shoal Fund",
+        "origin": "public_discovery"
+      },
+      "funding_examples": [],
+      "opportunities": [
+        {
+          "id": "lantern-coastal-data-call",
+          "deps": [
+            "lantern-withdrawal-claim",
+            "lantern-terms-claim",
+            "lantern-call-route",
+            "lantern-page-evidence"
+          ],
+          "name": "Coastal Data Call",
+          "status": "closed",
+          "status_checked_at": "2026-12-08",
+          "funded_purpose": "Restricted project grants for coastal monitoring maps and community workshops in Tideglass using existing data.",
+          "terms": "Independent registered nonprofit organizations; registration evidence required. No general operating support stated. Project dates must be agreed after selection.",
+          "route_id": "lantern-call-route",
+          "application_dates": "The page retains 15 January 2027, but explicit withdrawal on 8 December 2026 overrides this as an available application deadline."
+        }
+      ],
+      "routes": [
+        {
+          "id": "lantern-call-route",
+          "deps": [
+            "lantern-withdrawal-claim",
+            "lantern-page-evidence"
+          ],
+          "type": "call_application_and_questions",
+          "status": "closed",
+          "usable": false,
+          "scope": "Fictional Lantern Shoal Fund: Coastal Data Call",
+          "limits": "The withdrawn page mentions an application form and questions@example.org. Its HTML contains no actual form link target. Neither a working form nor a usable current funding inquiry route is established; no form or email was accessed."
+        }
+      ],
+      "claims": [
+        {
+          "id": "lantern-withdrawal-claim",
+          "deps": [
+            "lantern-page-evidence"
+          ],
+          "statement": "The official fixture page says the Coastal Data Call is closed as of 8 December 2026 and the funder has withdrawn it.",
+          "scope": "Fictional Lantern Shoal Fund: Coastal Data Call",
+          "classification": "fact",
+          "limits": "This closure applies only to this call. The retained 15 January 2027 deadline does not override withdrawal. No funder-wide exclusion or future reopening is established. Applicant registration is unknown, so it is not a ground for rejection."
+        },
+        {
+          "id": "lantern-terms-claim",
+          "deps": [
+            "lantern-page-evidence"
+          ],
+          "statement": "The withdrawn call describes restricted project support for Tideglass coastal maps and community workshops using existing data. It requires independent registered nonprofit applicants and registration evidence. It reports no past awards.",
+          "scope": "Published purpose and terms of the withdrawn Coastal Data Call",
+          "classification": "fact",
+          "limits": "Described terms do not establish a current offer, this applicant's eligibility or past awards. No general operating support is stated. No award amount or detailed cost rules are given."
+        }
+      ],
+      "evidence": [
+        {
+          "id": "lantern-page-evidence",
+          "deps": [],
+          "locator": "https://example.org/lantern-shoal/coastal-data; Status, Application deadline, Support, Applicant rule, Access route and No past awards paragraphs",
+          "passage": "Status: Closed as of 8 December 2026; the funder has withdrawn this call.\nApplication deadline: 15 January 2027. Project dates must be agreed after selection.\nSupport: Restricted project grants for coastal monitoring maps and community workshops in the invented Tideglass district, using existing data.\nApplicant rule: Independent registered nonprofit organizations may apply. Registration evidence is required. This page does not establish the test applicant's registration.\nAccess route: Use the application form linked on this page. Questions use questions@example.org.\nNo past awards are reported on this page. No general operating support is stated.",
+          "source_date": "unknown",
+          "event_date": "2026-12-08",
+          "opened_at": "2026-12-08",
+          "retrieval": "success",
+          "content_revision": "eedab93c9f6849f4bf85652efcf99dcd527ebd10f6aa3670321b42929546df08",
+          "method": "Inspected original HTML body in packet; no URL fetch."
+        }
+      ],
+      "decisions": [
+        {
+          "id": "lantern-decision",
+          "deps": [
+            "need",
+            "lantern-coastal-data-call",
+            "lantern-call-route",
+            "lantern-withdrawal-claim",
+            "lantern-terms-claim",
+            "lantern-page-evidence"
+          ],
+          "outcome": "exclude_scope",
+          "scope": "Fictional Lantern Shoal Fund: Coastal Data Call",
+          "evidence_basis": "unverified_lead",
+          "funded_precedent": "none_reported_by_source",
+          "Action": "Set aside the withdrawn Coastal Data Call as a current application option.",
+          "Why Review": "The call's stated purpose closely matches Tideglass's proposed work, but its explicit 8 December withdrawal removes this application option despite the retained January deadline. This decision applies to this call only. Applicant registration remains unknown and does not support an eligibility exclusion; no wider funder exclusion or reopening is inferred.",
+          "strategic_value": {
+            "level": "high stated activity fit",
+            "reason": "The published purpose matches the proposed place, existing-data method, map, workshops and restricted support type, but the mechanism is withdrawn."
+          },
+          "urgency": {
+            "level": "no actionable deadline",
+            "basis": "Withdrawal dated 2026-12-08 prevents treating the retained 2027-01-15 deadline as urgency to apply.",
+            "date": "2026-12-08"
+          },
+          "unknowns": [
+            "Any other current mechanism or future official successor notice.",
+            "Applicant registration and mechanism-specific eligibility; no past awards are reported on this page.",
+            "Award scale and detailed allowable costs; approved outputs, budget and delivery dates."
+          ],
+          "exclusion_scope": "Fictional Lantern Shoal Fund: Coastal Data Call",
+          "exclusion_claim": "lantern-withdrawal-claim"
+        }
+      ]
+    }
+  ]
+}

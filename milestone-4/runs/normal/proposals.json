@@ -1,0 +1,207 @@
+{
+  "proposals": [
+    {
+      "id": "proposal-lantern-coastal-data",
+      "kind": "Add",
+      "decision_id": "decision-lantern-coastal-data",
+      "decision_fingerprint": "3dba281e3325366c2c32f07b0e104c0ec3f7b947c00980d1a23fcbc9bcc615fc",
+      "tracker_fingerprint": "e99f347e8b3c16ad0d39e6af23f5b431efbcc10157ac01d8edd02d258417b891",
+      "match_basis": "Exact funder name Fictional Lantern Shoal Fund matches MOCK-101, but MOCK-101 records Historical 2020 equipment award, Equipment for a fictional monitoring station and Restricted equipment grant. The approved decision concerns the distinct current Coastal Data Call, with its own published purpose, deadline and questions route. No current Coastal Data Call row exists in the supplied 2026-12-08 snapshot. Add a separate current-opportunity record; preserve every field of MOCK-101 unchanged. No alias or translation is needed.",
+      "Action": "Confirm internally the applicant's registration evidence and the approved pilot scope, budget and dates against the Coastal Data Call before considering an eligibility inquiry.",
+      "Why Review": "The open call supports the proposed activity, district and restricted project costs, with a 15 January 2027 deadline and a published call-specific questions address. Registration and delivery plans remain unverified, so the useful first step is an internal readiness check.",
+      "changes": {
+        "Row ID": {
+          "old": null,
+          "new": "MOCK-103",
+          "reason": "Proposed new row identifier is unused in the exact supplied snapshot; no live row has been created.",
+          "decision_refs": [
+            "decision-lantern-coastal-data"
+          ]
+        },
+        "Funder": {
+          "old": null,
+          "new": "Fictional Lantern Shoal Fund",
+          "reason": "Copy the approved funder identity.",
+          "decision_refs": [
+            "decision-lantern-coastal-data"
+          ]
+        },
+        "Opportunity": {
+          "old": null,
+          "new": "Coastal Data Call",
+          "reason": "Represent the distinct current mechanism without replacing the historical equipment award.",
+          "decision_refs": [
+            "decision-lantern-coastal-data"
+          ]
+        },
+        "Source": {
+          "old": null,
+          "new": "https://example.org/lantern-shoal/coastal-data; ev-lantern-offer; ev-lantern-access",
+          "reason": "Link the two approved evidence records to their original supplied source. Their passages and limits remain unchanged in the approved case.",
+          "decision_refs": [
+            "decision-lantern-coastal-data"
+          ]
+        },
+        "Description & Fit": {
+          "old": null,
+          "new": "Restricted project grants for coastal monitoring maps and community workshops in the invented Tideglass district using existing data.",
+          "reason": "Copy the approved current opportunity's funded purpose; no historical field is replaced.",
+          "decision_refs": [
+            "decision-lantern-coastal-data"
+          ]
+        },
+        "Verified support type": {
+          "old": null,
+          "new": "Restricted project grants",
+          "reason": "Record the support type stated in the current official offer; this is not a claimed past award or general operating support.",
+          "decision_refs": [
+            "decision-lantern-coastal-data"
+          ]
+        },
+        "Access path": {
+          "old": null,
+          "new": "Published call-specific questions address: questions@example.org. Application form target absent from the supplied HTML; functionality unverified. No applicant invitation or contact authorization.",
+          "reason": "Reflect the approved route and its limits. The questions route is distinct from an application route.",
+          "decision_refs": [
+            "decision-lantern-coastal-data"
+          ]
+        },
+        "Timing": {
+          "old": null,
+          "new": "Deadline 2027-01-15; opening date unknown.",
+          "reason": "Copy the approved application_dates exactly. Project dates must be agreed after selection and remain unapproved.",
+          "decision_refs": [
+            "decision-lantern-coastal-data"
+          ]
+        },
+        "Action": {
+          "old": null,
+          "new": "Confirm internally the applicant's registration evidence and the approved pilot scope, budget and dates against the Coastal Data Call before considering an eligibility inquiry.",
+          "reason": "Copy the Funding Reviewer's current source-passed fixture decision exactly.",
+          "decision_refs": [
+            "decision-lantern-coastal-data"
+          ]
+        },
+        "Why Review": {
+          "old": null,
+          "new": "The open call supports the proposed activity, district and restricted project costs, with a 15 January 2027 deadline and a published call-specific questions address. Registration and delivery plans remain unverified, so the useful first step is an internal readiness check.",
+          "reason": "Copy the Funding Reviewer's current source-passed fixture decision exactly.",
+          "decision_refs": [
+            "decision-lantern-coastal-data"
+          ]
+        },
+        "Relationship note ID": {
+          "old": null,
+          "new": "",
+          "reason": "No relationship note or supported relationship route is supplied for this funder.",
+          "decision_refs": [
+            "decision-lantern-coastal-data"
+          ]
+        },
+        "Data status": {
+          "old": null,
+          "new": "Fictional coursework fixture",
+          "reason": "Keep the fictional fixture boundary visible in the proposed row.",
+          "decision_refs": [
+            "decision-lantern-coastal-data"
+          ]
+        }
+      },
+      "evidence_refs": [
+        "ev-lantern-offer",
+        "ev-lantern-access",
+        "ev-design",
+        "ev-demand",
+        "ev-constraints"
+      ],
+      "preserved_rows": [
+        "MOCK-101"
+      ],
+      "context_check": "The proposed map and workshops are not agreed delivery; registration, budget and dates remain unverified. The copied Action starts with the internal readiness check and makes no product, timing or eligibility promise."
+    },
+    {
+      "id": "proposal-reedbank-relationship",
+      "kind": "Update",
+      "target_row_id": "MOCK-102",
+      "decision_id": "decision-reedbank-relationship",
+      "decision_fingerprint": "4b9e2b824c740858c5cd315437bc03c146b2b2b251769e351ede5bc86f601b96",
+      "tracker_fingerprint": "e99f347e8b3c16ad0d39e6af23f5b431efbcc10157ac01d8edd02d258417b891",
+      "match_basis": "Exact funder name Fictional Reedbank Trust matches MOCK-102. Its Historical coastal research awards entry is a funder-level historical record, consistent with the approved grouping of the 2021 mapping and 2023 workshop awards. Relationship note ID mock-relationship matches the original fixture:relationship-note in the approved evidence and supplied context. No distinct current mechanism or identity ambiguity warrants another row.",
+      "Action": "Ask the team to identify the intended intermediary for the recorded Reedbank introduction plan and provide dated evidence of each connection and any outcome since the note.",
+      "Why Review": "Reedbank funded comparable mapping and workshop projects, but both historical calls are closed and no current funding route is established. The 3 December note records an introduction idea that has not happened; its missing intermediary and outcome are the useful internal gaps to check.",
+      "changes": {
+        "Source": {
+          "old": "",
+          "new": "https://example.org/reedbank/awards; ev-reedbank-awards; ev-reedbank-access; fixture:relationship-note; mock-relationship; ev-reedbank-introduction",
+          "reason": "Attach the original approved public and supplied-context evidence references without altering their passages, dates, limitations or provenance.",
+          "decision_refs": [
+            "decision-reedbank-relationship"
+          ]
+        },
+        "Access path": {
+          "old": "Introduction planned; completion unknown",
+          "new": "Introduction planned in the 2026-12-03 note, which says it has not happened; intermediary and supported connections unknown. No later outcome is supplied. Both historical calls are closed; no current funding route is established by the inspected archive. The general contact form is not an open grant application route.",
+          "reason": "Preserve planned status and distinguish the dated plan from completed access. The supplied context refines the legacy unknown status without claiming a later outcome. Restrict closure to the historical calls.",
+          "decision_refs": [
+            "decision-reedbank-relationship"
+          ]
+        },
+        "Action": {
+          "old": "Check the planned introduction internally",
+          "new": "Ask the team to identify the intended intermediary for the recorded Reedbank introduction plan and provide dated evidence of each connection and any outcome since the note.",
+          "reason": "Copy the Funding Reviewer's current source-passed fixture decision exactly.",
+          "decision_refs": [
+            "decision-reedbank-relationship"
+          ]
+        },
+        "Why Review": {
+          "old": "Past coastal awards may fit the new need",
+          "new": "Reedbank funded comparable mapping and workshop projects, but both historical calls are closed and no current funding route is established. The 3 December note records an introduction idea that has not happened; its missing intermediary and outcome are the useful internal gaps to check.",
+          "reason": "Copy the Funding Reviewer's current source-passed fixture decision exactly.",
+          "decision_refs": [
+            "decision-reedbank-relationship"
+          ]
+        }
+      },
+      "evidence_refs": [
+        "ev-reedbank-awards",
+        "ev-reedbank-access",
+        "ev-reedbank-introduction",
+        "ev-design",
+        "ev-demand",
+        "ev-constraints"
+      ],
+      "preserved_fields": {
+        "Row ID": "MOCK-102",
+        "Funder": "Fictional Reedbank Trust",
+        "Opportunity": "Historical coastal research awards",
+        "Description & Fit": "Support for fictional coastal monitoring",
+        "Verified support type": "Restricted project grants",
+        "Timing": "Unknown",
+        "Relationship note ID": "mock-relationship",
+        "Data status": "Fictional coursework fixture"
+      },
+      "context_check": "MOCK-102 does not claim a completed introduction. The original note explicitly records an uncompleted plan, with no named intermediary or supported edges. The approved Action seeks internal evidence of the intended connection and subsequent outcome, consistent with that record. No substantive conflict requires correction."
+    }
+  ],
+  "dispositions": [
+    {
+      "decision_id": "decision-lantern-coastal-data",
+      "decision_fingerprint": "3dba281e3325366c2c32f07b0e104c0ec3f7b947c00980d1a23fcbc9bcc615fc",
+      "tracker_fingerprint": "e99f347e8b3c16ad0d39e6af23f5b431efbcc10157ac01d8edd02d258417b891",
+      "kind": "proposal",
+      "proposal_id": "proposal-lantern-coastal-data",
+      "reason": "Current fixture source event matches the selected decision fingerprint and displayed scope. The current Coastal Data Call is absent from the snapshot and differs from MOCK-101's historical equipment award; a separate Add preserves that historical record."
+    },
+    {
+      "decision_id": "decision-reedbank-relationship",
+      "decision_fingerprint": "4b9e2b824c740858c5cd315437bc03c146b2b2b251769e351ede5bc86f601b96",
+      "tracker_fingerprint": "e99f347e8b3c16ad0d39e6af23f5b431efbcc10157ac01d8edd02d258417b891",
+      "kind": "proposal",
+      "proposal_id": "proposal-reedbank-relationship",
+      "row_id": "MOCK-102",
+      "reason": "Current fixture source event matches the selected decision fingerprint and displayed scope. Exact funder and original relationship-note identity support an Update of the existing grouped historical record. Four current evidence, access and decision fields change; historical and unrelated fields remain exact."
+    }
+  ],
+  "obsolete": []
+}

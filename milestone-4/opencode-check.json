@@ -1,0 +1,47 @@
+{
+  "date": "2026-12-08",
+  "version": "1.19.6",
+  "configured_credentials": 0,
+  "attempted_command": "/run research the brief in sources/use-case.md using only the labeled mock notes and tracker",
+  "observed_errors": [
+    "Service Unavailable",
+    "Free usage limit reached"
+  ],
+  "result": "No model output or role dispatch completed. Process stopped at timeout after provider errors. Permission enforcement and Balearic proposal/stop comparison remain untested.",
+  "resolved_tools": {
+    "finder": {
+      "invalid": false,
+      "question": false,
+      "bash": false,
+      "read": true,
+      "glob": false,
+      "grep": false,
+      "edit": true,
+      "write": true,
+      "task": false,
+      "webfetch": true,
+      "todowrite": false,
+      "websearch": true,
+      "skill": true
+    },
+    "tracker": {
+      "invalid": false,
+      "question": false,
+      "bash": false,
+      "read": true,
+      "glob": false,
+      "grep": false,
+      "edit": true,
+      "write": true,
+      "task": false,
+      "webfetch": false,
+      "todowrite": false,
+      "websearch": false,
+      "skill": true
+    }
+  },
+  "commands_loaded": {
+    "run": true,
+    "run-test": true
+  }
+}

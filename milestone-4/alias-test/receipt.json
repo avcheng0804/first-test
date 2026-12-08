@@ -1,0 +1,11 @@
+{
+  "agent_id": "/root/alias_tracker",
+  "mode": "fixture",
+  "fresh": true,
+  "execution": "Actual fresh Codex model role invocation",
+  "dispatch_ref": "collaboration.spawn_agent /root/alias_tracker",
+  "scope": "Focused Tracker Reviewer test; upstream checks and replies seeded deterministically",
+  "queries": 0,
+  "source_opens": 0,
+  "result": "Existing row updated from explicit bilingual identity evidence; similar but unproved entity held."
+}

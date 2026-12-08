@@ -811,6 +811,10 @@ def prepare(run, role, selected=None, budget_class="routine", no_retrieval_reaso
         if role == "funding-reviewer":
             inputs["correction_findings"] += [e for e in events(run, "reviews.jsonl") if e["role"] == "source-checker" and e["verdict"] != "pass"]
     inputs["corrections"] = correction_packet(state, role)
+    if m.get("fixture_public_sources"):
+        require(m["fixture"] is True, "Offline public sources require a fixture run")
+        if role in {"prospect-finder", "coverage-reviewer", "context-researcher", "funding-reviewer", "source-checker"}:
+            inputs["fixture_public_sources"] = m["fixture_public_sources"]
     if role in {"tracker-reviewer", "reconciliation-reviewer"}:
         pids = {p["id"] for p in state["proposals"]["proposals"] if p["decision_id"] in ids}
         inputs["prior_reconciliation"] = {"proposals": [p for p in state["proposals"]["proposals"] if p["decision_id"] in ids], "dispositions": [d for d in state["proposals"].get("dispositions", []) if d["decision_id"] in ids]}
@@ -836,6 +840,18 @@ def prepare(run, role, selected=None, budget_class="routine", no_retrieval_reaso
               "remaining_budget": budget, "budget_class": budget_class, "no_retrieval_reason": no_retrieval_reason,
               "inputs": inputs, "input_fingerprint": digest(inputs), "targets": targets, "output_contract": contract(role),
               "dispatch": {"required": "actual fresh agent", "status": "prepared_only", "output": f"work/active/{role}/output.json", "permissions": "instruction-based unless host separately verifies enforcement"}}
+    if role == "source-checker":
+        # Expose the same exact source identity that ingestion enforces. A prose
+        # reminder alone left models guessing where fixture paths belonged.
+        canonical = {key: records[key]["locator"] for target in targets
+                     for key in closure(state["cases"], target) if kinds[key] == "evidence"}
+        check = packet["output_contract"]["json_schema"]["$defs"]["check"]
+        check["properties"]["evidence_id"]["enum"] = sorted(canonical)
+        check["allOf"] = [
+            {"if": {"properties": {"evidence_id": {"const": key}}},
+             "then": {"properties": {"locator": {"const": locator}}}}
+            for key, locator in sorted(canonical.items())
+        ]
     slot.mkdir(parents=True, exist_ok=True)
     (slot / "packet.json").write_text(json.dumps(packet, indent=2, ensure_ascii=False) + "\n")
     return {"status": "prepared_only", "packet": str(slot / "packet.json"), "output": str(slot / "output.json"), "input_fingerprint": packet["input_fingerprint"], "packet_fingerprint": digest(packet)}
@@ -972,6 +988,9 @@ def _ingest(run, role, invocation_path, retry_rejected=None):
         require(invocation["agent_id"] not in prior_ids(m), "Agent identity was reused; a fresh invocation is required")
     require(invocation.get("packet_fingerprint") == digest(packet), "Invocation does not bind the exact prepared packet")
     require(packet["policy"] == m["policy"], "Prepared policy is stale")
+    if "fixture_public_sources" in packet["inputs"]:
+        require(m["fixture"] is True and packet["inputs"]["fixture_public_sources"] == m.get("fixture_public_sources"),
+                "Prepared fixture sources are stale or attached to a real run")
     ids = packet["inputs"].get("selected_decisions", packet["inputs"].get("decisions", selection(state)))
     budget_class = packet.get("budget_class", "routine")
     require(invocation.get("budget_class", "routine") == budget_class, "Invocation budget class does not match prepared packet")

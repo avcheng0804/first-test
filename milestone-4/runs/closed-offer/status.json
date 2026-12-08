@@ -1,0 +1,86 @@
+{
+  "mode": "fixture",
+  "dispatch": "host-managed; preparation is not execution",
+  "invocations_recorded": 10,
+  "council_invocations_recorded": 0,
+  "decisions": [
+    {
+      "id": "reedbank-decision",
+      "name": "Fictional Reedbank Trust",
+      "outcome": "relationship_development",
+      "source_checks_current": true,
+      "qualification_current": true,
+      "evidence_gate_current": true,
+      "human_evidence_decision": "evidence_matches",
+      "next": "reconciliation"
+    },
+    {
+      "id": "lantern-decision",
+      "name": "Fictional Lantern Shoal Fund",
+      "outcome": "exclude_scope",
+      "source_checks_current": true,
+      "qualification_current": true,
+      "evidence_gate_current": true,
+      "human_evidence_decision": "evidence_matches",
+      "next": "reconciliation"
+    }
+  ],
+  "proposals": [
+    {
+      "id": "proposal-reedbank-update",
+      "kind": "Update",
+      "current": true,
+      "review_current": true,
+      "human_tracker_decision": "accept",
+      "accepted": true
+    },
+    {
+      "id": "proposal-lantern-add",
+      "kind": "Add",
+      "current": true,
+      "review_current": true,
+      "human_tracker_decision": "accept",
+      "accepted": true
+    }
+  ],
+  "remaining_budget": {
+    "routine_calls": 14,
+    "total_calls": 29,
+    "panel_repair_calls": 3,
+    "shared_open_attempts": 100,
+    "shared_queries": 32
+  },
+  "usage_blocker": null,
+  "reviewed_holds": [],
+  "dispositions": [
+    {
+      "decision_id": "reedbank-decision",
+      "decision_fingerprint": "e777774c592b4464cc53adbe7d0b02bad9d436ab0ec6c3f4a8b1450d9300a465",
+      "tracker_fingerprint": "b1c227f1c17b685daa05d129566ed26c254b4ee77c0f78e634b2918c90773dbf",
+      "kind": "proposal",
+      "proposal_id": "proposal-reedbank-update",
+      "row_id": "MOCK-102",
+      "reason": "The current fixture source approval matches the supplied decision fingerprint. Exact funder identity, historical coastal-award scope and original relationship-note identifier establish this existing match. Update approved Action, Why Review and supporting source/access/timing fields; preserve historical and unrelated fields."
+    },
+    {
+      "decision_id": "lantern-decision",
+      "decision_fingerprint": "f54a473129d865e5036d4595076360d77b4974c6c077339d2a311096d7efd149",
+      "tracker_fingerprint": "b1c227f1c17b685daa05d129566ed26c254b4ee77c0f78e634b2918c90773dbf",
+      "kind": "proposal",
+      "proposal_id": "proposal-lantern-add",
+      "row_id": "MOCK-103",
+      "reason": "The current fixture source approval matches the supplied decision fingerprint. The existing same-funder row represents a different historical equipment award. Add the missing call-specific exclusion record and leave MOCK-101 wholly unchanged; do not apply withdrawal to the funder or historical award."
+    }
+  ],
+  "retired_decisions": [],
+  "obsolete_proposals": [],
+  "corrections": [],
+  "missing_dispositions": [],
+  "next_required": "all current inputs accounted for: proposed content accepted/held, unchanged records checked, conflicts held as recorded; no live tracker write or Manager approval implied",
+  "limits": {
+    "source_truth": "not mechanically proven",
+    "human_events": "host-observed attribution required",
+    "fixture_completion": "never real human completion",
+    "context": "mock"
+  }
+}

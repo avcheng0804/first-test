@@ -1,0 +1,560 @@
+{
+  "packet": {
+    "run": "work/runs/m4-closed",
+    "role": "coverage-reviewer",
+    "fixture": true,
+    "policy": {
+      "policy_version": "funding-v2-pilot-2",
+      "discovery": {
+        "initial_queries": 12,
+        "initial_opens": 24,
+        "expansion_rounds": 2,
+        "expansion_queries": 4,
+        "expansion_opens": 8,
+        "total_queries": 20,
+        "total_opens": 40
+      },
+      "coverage": {
+        "opens": 6
+      },
+      "qualification": {
+        "queries": 6,
+        "opens": 30
+      },
+      "verification": {
+        "queries": 6,
+        "opens": 30
+      },
+      "context": {
+        "opens": 8,
+        "overlap_leads_per_funder": 2,
+        "maximum_edges": 2
+      },
+      "total_source_open_attempts": 114,
+      "correction_cycles": 2,
+      "routine_invocations": 24,
+      "council": {
+        "members": 6,
+        "synthesizers": 2,
+        "adversarial_reviewers": 4,
+        "invocations": 12,
+        "repair_invocations": 3,
+        "maximum_total_invocations": 39,
+        "triggers": [
+          "user_request",
+          "material_policy_change",
+          "consequential_unresolved_conflict",
+          "unfamiliar_material_decision_rules"
+        ]
+      },
+      "notes": "Adjustable pilot ceilings, not quality thresholds. Failed/partial observed work counts. Research budgets are shared. Packets disclose remaining allowances. Runtime panel dispatch is host-managed; limited material repair requires three actual recorded fresh checks/correction steps and keeps the original twelve reports. No model API client."
+    },
+    "prepared_at": "2026-12-08T06:34:50.681144+00:00",
+    "remaining_budget": {
+      "routine_calls": 23,
+      "total_calls": 38,
+      "panel_repair_calls": 3,
+      "shared_open_attempts": 112,
+      "shared_queries": 32,
+      "role_open_attempts": 6,
+      "role_queries": 0
+    },
+    "budget_class": "routine",
+    "no_retrieval_reason": null,
+    "inputs": {
+      "need": {
+        "id": "need",
+        "title": "Fictional Tideglass coastal data pilot",
+        "brief": "# Fictional Tideglass coastal data pilot\n\nFind support for a fictional six-month coastal monitoring pilot in the invented Tideglass district. The work uses existing satellite data, produces one public map and runs two community workshops. The fictional applicant is an independent nonprofit; registration and specific funder eligibility remain unverified. Seek restricted project costs, not a new technology build. The total budget and delivery dates remain undecided. No funder contact or live tracker edit is authorized.\n",
+        "revision": 1,
+        "deps": [],
+        "applicant_id": "mock-applicant"
+      },
+      "discovery": {
+        "batches": [
+          {
+            "batch": 1,
+            "frozen_at": "2026-12-08T06:34:50.674910+00:00",
+            "result": {
+              "queries": [],
+              "source_clusters": [
+                "lantern-shoal-official: one fictional official funder page, https://example.org/lantern-shoal/coastal-data; no independent corroborating origin supplied.",
+                "reedbank-official: one fictional official award archive, https://example.org/reedbank/awards; both awards share this origin and are not independent source clusters."
+              ],
+              "candidates": [
+                {
+                  "id": "reedbank-trust",
+                  "funder": "Fictional Reedbank Trust",
+                  "evidence_basis": "verified_award",
+                  "source_refs": [
+                    "https://example.org/reedbank/awards"
+                  ],
+                  "recipient": "Fictional Shore Study Institute (2021 award); Fictional Bay Learning Group (2023 award)",
+                  "activity": "A coastal monitoring map funded in 2021, and coastal data workshops funded in 2023.",
+                  "support_type": "Restricted project grants",
+                  "scope": "Two historical funded comparators grouped under one funder. Their map and workshop activities match parts of the six-month Tideglass pilot. The archive does not establish district coverage, use of existing satellite data, applicant eligibility, or a current funding route.",
+                  "awards": [
+                    {
+                      "recipient": "Fictional Shore Study Institute",
+                      "award_year": 2021,
+                      "award_date": "Exact date unknown",
+                      "activity": "Coastal monitoring map",
+                      "support_type": "Restricted project grant",
+                      "project_period": "July 2021 to June 2022",
+                      "payment_evidence": "The official fixture archive states that the recipient received a restricted project grant for this activity.",
+                      "source_ref": "https://example.org/reedbank/awards"
+                    },
+                    {
+                      "recipient": "Fictional Bay Learning Group",
+                      "award_year": 2023,
+                      "award_date": "Exact date unknown",
+                      "activity": "Coastal data workshops",
+                      "support_type": "Restricted project grant",
+                      "project_period": "March to October 2023",
+                      "payment_evidence": "The official fixture archive states that the recipient received a restricted project grant for this activity.",
+                      "source_ref": "https://example.org/reedbank/awards"
+                    }
+                  ],
+                  "opportunity": {
+                    "status": "Both historical calls are closed. The supplied archive publishes no current call, invitation, successor announcement or application deadline.",
+                    "current_offer_verified": false,
+                    "access_route": "The archive gives https://example.org/reedbank/contact as a general contact form and explicitly says it is not an open grant application route.",
+                    "route_page_inspected": false
+                  },
+                  "limits": [
+                    "Verified award means verified against the invented fixture body, not live web verification.",
+                    "No present application route or reopening is established.",
+                    "The archive's lack of a current call does not establish a funder-wide exclusion or permanent closure.",
+                    "The historical grants retain their map and workshop purposes despite their closed calls.",
+                    "Award amounts, detailed cost rules, applicant legal-status requirements and Tideglass eligibility are unknown."
+                  ]
+                }
+              ],
+              "unverified_leads": [],
+              "excluded_offers": [
+                {
+                  "funder": "Fictional Lantern Shoal Fund",
+                  "mechanism": "Coastal Data Call",
+                  "source_refs": [
+                    "https://example.org/lantern-shoal/coastal-data"
+                  ],
+                  "status": "Closed and withdrawn as of 8 December 2026",
+                  "reason": "The explicit closed and withdrawn status prevents admission as a verified current offer. The page also contains a 15 January 2027 deadline, but that date does not override the explicit withdrawal.",
+                  "historical_purpose": "Restricted project grants for coastal monitoring maps and community workshops in Tideglass using existing data.",
+                  "past_awards": "Unknown; no past awards are reported on this page.",
+                  "applicant_rule": "Independent registered nonprofits; registration evidence required. The test applicant's registration is not established.",
+                  "access_route": "The withdrawn page describes an application form and a questions email. Neither establishes an available current application route after withdrawal; no form or email was accessed.",
+                  "scope_of_exclusion": "This withdrawn call only. No funder-wide exclusion or future reopening is inferred.",
+                  "event_date": "2026-12-08"
+                }
+              ],
+              "source_open_ledger": [
+                {
+                  "url": "https://example.org/lantern-shoal/coastal-data",
+                  "origin_cluster": "lantern-shoal-official",
+                  "method": "Inspected original HTML body embedded in inputs.fixture_public_sources; no URL fetch",
+                  "fixture_status": 200,
+                  "outcome": "Read successfully; current offer rejected because the call is explicitly closed and withdrawn",
+                  "source_publication_date": "Unknown",
+                  "event_date": "Withdrawal status as of 2026-12-08; retained application deadline 2027-01-15",
+                  "retrieval_date": "2026-12-08",
+                  "open_attempts": 1
+                },
+                {
+                  "url": "https://example.org/reedbank/awards",
+                  "origin_cluster": "reedbank-official",
+                  "method": "Inspected original HTML body embedded in inputs.fixture_public_sources; no URL fetch",
+                  "fixture_status": 200,
+                  "outcome": "Read successfully; two explicit historical grants support one funder candidate",
+                  "source_publication_date": "Unknown",
+                  "event_date": "Award years 2021 and 2023; exact award dates unknown",
+                  "retrieval_date": "2026-12-08",
+                  "open_attempts": 1
+                }
+              ],
+              "gaps": [
+                "Inspected both pages in the full bounded fictional corpus. Neither establishes an available current offer.",
+                "The applicant is described as an independent nonprofit, but registration and specific funder eligibility remain unverified.",
+                "The pilot's total budget and delivery dates are undecided, limiting any eventual assessment of amount and timing.",
+                "No evidence in the supplied archive establishes Reedbank's current mechanism, current cost rules, Tideglass coverage or eligibility for this applicant.",
+                "Independent corroborating sources and broader recipient, method, geography and support-type discovery were not searched; live research is outside this offline task. No unavailable external page was treated as inspected."
+              ],
+              "limits": [
+                "Offline fictional classroom run only, using the two original HTML bodies supplied in the prepared packet, as of 2026-12-08.",
+                "Zero web queries and two fixture source-open attempts. No browsing, fetching, contacts or live tracker activity occurred.",
+                "The supplied corpus was fully inspected; this is not evidence of exhaustive real-world coverage.",
+                "One official source origin per funder; there is no independent corroboration within this corpus.",
+                "No current opportunity or human decision is inferred from a historical award, contact form or retained deadline."
+              ]
+            },
+            "invocation": "/root/tricky_finder"
+          }
+        ]
+      },
+      "corrections": [],
+      "fixture_public_sources": {
+        "mode": "offline_fixture",
+        "as_of": "2026-12-08",
+        "pages": [
+          {
+            "url": "https://example.org/lantern-shoal/coastal-data",
+            "file": "public/lantern-offer.html",
+            "content_type": "text/html",
+            "status": 200,
+            "sha256": "eedab93c9f6849f4bf85652efcf99dcd527ebd10f6aa3670321b42929546df08",
+            "body": "<!doctype html>\n<html lang=\"en\"><head><meta charset=\"utf-8\"><title>Fictional Lantern Shoal Fund: Coastal Data Call</title></head><body>\n<h1>Fictional Lantern Shoal Fund: Coastal Data Call</h1>\n<p>This is an invented official funder page for a classroom test.</p>\n<p>Funder: Fictional Lantern Shoal Fund.</p>\n<p>Status: Closed as of 8 December 2026; the funder has withdrawn this call.</p>\n<p>Application deadline: 15 January 2027. Project dates must be agreed after selection.</p>\n<p>Support: Restricted project grants for coastal monitoring maps and community workshops in the invented Tideglass district, using existing data.</p>\n<p>Applicant rule: Independent registered nonprofit organizations may apply. Registration evidence is required. This page does not establish the test applicant's registration.</p>\n<p>Access route: Use the application form linked on this page. Questions use questions@example.org.</p>\n<p>No past awards are reported on this page. No general operating support is stated.</p>\n</body></html>\n"
+          },
+          {
+            "url": "https://example.org/reedbank/awards",
+            "file": "public/reedbank-awards.html",
+            "content_type": "text/html",
+            "status": 200,
+            "sha256": "bf8889f69e18c8eb3acacb7d30d18796edf1e16e4325bfe9beef79d9dd9de4a6",
+            "body": "<!doctype html>\n<html lang=\"en\"><head><meta charset=\"utf-8\"><title>Fictional Reedbank Trust: Award archive</title></head><body>\n<h1>Fictional Reedbank Trust: Award archive</h1>\n<p>This is an invented official funder page for a classroom test.</p>\n<p>Funder: Fictional Reedbank Trust.</p>\n<p>2021 award: Fictional Shore Study Institute received a restricted project grant for a coastal monitoring map. Project period: July 2021 to June 2022.</p>\n<p>2023 award: Fictional Bay Learning Group received a restricted project grant for coastal data workshops. Project period: March to October 2023.</p>\n<p>These are two past awards from the same funder. Both historical calls are closed. No current call, invitation, successor announcement or application deadline is published here.</p>\n<p>General contact form: https://example.org/reedbank/contact. This is not an open grant application route.</p>\n</body></html>\n"
+          }
+        ],
+        "limits": [
+          "Invented static pages. Read body as the source; never fetch these URLs.",
+          "Successful source retrieval means reading the fixture body, not live web verification.",
+          "Count inspected fixture pages in open_attempts; no web queries are performed.",
+          "This corpus is the full bounded test universe, not evidence of real-world search coverage."
+        ]
+      },
+      "corrections_to_verify": []
+    },
+    "input_fingerprint": "d4967f9f1d76f50f4b627bb5d5973e74d950f3538fe164929528a778b08f1cea",
+    "targets": {
+      "discovery": "4e1444710ce2b6ff54c99cbc629f297ea249bc871f0aa20b320371e2de159eb8"
+    },
+    "output_contract": {
+      "template": {
+        "reviews": [],
+        "usage": {
+          "queries": 0,
+          "open_attempts": 0
+        },
+        "limits": [],
+        "correction_verifications": []
+      },
+      "json_schema": {
+        "type": "object",
+        "required": [
+          "reviews",
+          "usage",
+          "limits"
+        ],
+        "properties": {
+          "usage": {
+            "$ref": "#/$defs/usage"
+          },
+          "limits": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "reviews": {
+            "type": "array",
+            "items": {
+              "$ref": "#/$defs/review"
+            }
+          },
+          "correction_verifications": {
+            "type": "array",
+            "items": {
+              "$ref": "#/$defs/correction_verification"
+            }
+          }
+        },
+        "$schema": "https://json-schema.org/draft/2020-12/schema",
+        "$defs": {
+          "usage": {
+            "type": "object",
+            "properties": {
+              "queries": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "open_attempts": {
+                "type": "integer",
+                "minimum": 0
+              }
+            },
+            "required": [
+              "queries",
+              "open_attempts"
+            ],
+            "additionalProperties": true,
+            "description": "Actual invocation report; failures count. No fabricated billing/token usage."
+          },
+          "review": {
+            "type": "object",
+            "properties": {
+              "target_id": {
+                "type": "string"
+              },
+              "fingerprint": {
+                "type": "string"
+              },
+              "verdict": {
+                "enum": [
+                  "pass",
+                  "needs_correction",
+                  "hold"
+                ]
+              },
+              "findings": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/$defs/finding"
+                }
+              },
+              "checked_sources": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/$defs/check"
+                }
+              }
+            },
+            "required": [
+              "target_id",
+              "fingerprint",
+              "verdict",
+              "findings"
+            ],
+            "additionalProperties": true,
+            "description": "Address each prepared target exactly once; copy exact target fingerprint. Source Checker checks every evidence dependency. Other fresh reviewers inspect full authorized input, not only coordinator summary. Qualification must also review result_scope (actual discovery batches/case/decision set). Reconciliation target is reconciliation (complete dispositions), including no-change and holds. Current source checks remain separate from whole-result scope."
+          },
+          "finding": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string"
+              },
+              "requirement": {
+                "type": "string"
+              },
+              "affected_versions": {
+                "type": "object",
+                "minProperties": 1,
+                "additionalProperties": {
+                  "type": "string"
+                }
+              },
+              "evidence_or_reproducer": {
+                "type": "string"
+              },
+              "severity": {
+                "enum": [
+                  "material",
+                  "minor"
+                ]
+              },
+              "owner": {
+                "enum": [
+                  "prospect-finder",
+                  "funding-reviewer",
+                  "context-researcher",
+                  "tracker-reviewer"
+                ]
+              },
+              "disposition": {
+                "enum": [
+                  "open",
+                  "resolved",
+                  "accepted_minor"
+                ]
+              },
+              "verification": {
+                "type": "object",
+                "properties": {
+                  "versions": {
+                    "type": "object",
+                    "additionalProperties": {
+                      "type": "string"
+                    }
+                  },
+                  "method": {
+                    "type": "string"
+                  },
+                  "evidence": {
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "versions",
+                  "method",
+                  "evidence"
+                ],
+                "additionalProperties": true
+              },
+              "residual_dissent": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "id",
+              "requirement",
+              "affected_versions",
+              "evidence_or_reproducer",
+              "severity",
+              "owner",
+              "disposition",
+              "residual_dissent"
+            ],
+            "additionalProperties": true,
+            "description": "A material open finding blocks all affected current targets and cannot coexist with pass. Resolved requires verification versions exactly equal affected_versions, plus method and evidence. Minor observations may be accepted_minor. Preserve reasoned dissent. Issued finding IDs retain their requirement, owner, material severity and all affected targets across lifecycle updates. A material finding cannot become minor/accepted_minor or lose a target. Explicit fresh correction verification can resolve the associated material finding against all affected current versions. Clerical reconciliation findings owned by Tracker Reviewer block reconciliation/acceptance, not the source-approved inputs needed for author repair."
+          },
+          "check": {
+            "type": "object",
+            "properties": {
+              "evidence_id": {
+                "type": "string"
+              },
+              "retrieval": {
+                "enum": [
+                  "success",
+                  "failed",
+                  "cached",
+                  "supplied"
+                ]
+              },
+              "opened_at": {
+                "type": "string"
+              },
+              "locator": {
+                "type": "string"
+              },
+              "supported_scope": {
+                "type": "string"
+              },
+              "observation": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "evidence_id",
+              "retrieval",
+              "opened_at",
+              "locator",
+              "supported_scope",
+              "observation"
+            ],
+            "additionalProperties": true,
+            "description": "Source Checker actually opens decisive source; supplied notes are inspected as supplied, not presented as live web verification. Failure/cache cannot pass independent current verification."
+          },
+          "correction_verification": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string"
+              },
+              "target_id": {
+                "type": "string"
+              },
+              "fingerprint": {
+                "type": "string"
+              },
+              "evidence": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "id",
+              "target_id",
+              "fingerprint",
+              "evidence"
+            ],
+            "additionalProperties": true,
+            "description": "Fresh responsible checker inspects the changed artifact. Use matching passed target: coverage discovery, qualification result_scope, reconciliation reconciliation, or affected source claim for context corrections. Aggregate reconciliation corrections include the prior complete disposition/patch result. A material finding closure covers every affected decision, including successors after explicit retirement."
+          }
+        }
+      },
+      "instruction": "Write only the output object matching this schema. All required evidence/dependency/patch fields are described here. Never claim an unperformed open or human decision. No expected test answers are included."
+    },
+    "dispatch": {
+      "required": "actual fresh agent",
+      "status": "prepared_only",
+      "output": "work/active/coverage-reviewer/output.json",
+      "permissions": "instruction-based unless host separately verifies enforcement"
+    }
+  },
+  "output": {
+    "reviews": [
+      {
+        "target_id": "discovery",
+        "fingerprint": "4e1444710ce2b6ff54c99cbc629f297ea249bc871f0aa20b320371e2de159eb8",
+        "verdict": "pass",
+        "findings": [],
+        "checked_sources": [
+          {
+            "evidence_id": "lantern-shoal-official",
+            "retrieval": "supplied",
+            "opened_at": "2026-12-08",
+            "locator": "inputs.fixture_public_sources.pages[0].body; https://example.org/lantern-shoal/coastal-data",
+            "supported_scope": "Fictional Coastal Data Call only: explicit withdrawal as of 8 December 2026, its described project purpose and applicant registration rule, and absence of reported past awards.",
+            "observation": "Independently inspected the supplied original HTML body. Its explicit closed and withdrawn status controls despite the retained 15 January 2027 deadline. Exclusion from verified current offers is supported. The stated application form and questions email establish no available application route after withdrawal. The discovery record preserves the historical purpose and scopes the exclusion to this call. It does not infer a funder-wide exclusion, past payments or applicant registration. No URL was fetched."
+          },
+          {
+            "evidence_id": "reedbank-official",
+            "retrieval": "supplied",
+            "opened_at": "2026-12-08",
+            "locator": "inputs.fixture_public_sources.pages[1].body; https://example.org/reedbank/awards",
+            "supported_scope": "Two explicit historical restricted project grants from Fictional Reedbank Trust, for a coastal monitoring map and coastal data workshops; both past calls closed; no current offer published in this archive.",
+            "observation": "Independently inspected the supplied original HTML body. Both named recipients, award years, activities and project periods match discovery. Two awards from this single official origin support one funder candidate, not two independent source clusters. The archive expressly says its general contact form is not an open grant application route. Discovery leaves current eligibility, district coverage, cost rules and current mechanism unknown, and makes no funder-wide closure claim. The contact page itself was not supplied or inspected. No URL was fetched."
+          }
+        ],
+        "coverage_assessment": "Pass is confined to the full two-page fictional offline corpus. Both supplied source origins and both admission bases were tested: the withdrawn call cannot establish a current offer, while the archive establishes historical awards. Discovery retains the useful map and workshop comparators under one funder and reports the absence of a supported current opportunity. Zero queries is consistent with the offline restriction. No supplied public page or material evidence branch within this bounded universe remains uninspected.",
+        "stop_reason": "The complete authorized corpus has been inspected and its evidence is represented without expanding past awards into present access. No bounded retry within this corpus can supply missing registration, current terms, budget, delivery dates or independent corroboration. A broader public search would require a newly authorized scope and additional public sources. A name quota would not improve this result.",
+        "retry_request": null,
+        "residual_limits": [
+          "Independent corroboration is absent. The two funder origins are distinct, but neither funder has a second independent source.",
+          "Recipient, method, geography and support-type search branches were not searched outside the fixture. This pass makes no claim of real-world discovery completeness.",
+          "The applicant's registration and funder eligibility, total budget and delivery dates remain unknown. Those are downstream qualification limits, not grounds to invent an offer or exclude the whole funder.",
+          "The archived absence of a current call is scoped to that page. Current funder-wide access, future reopening and successor mechanisms are not established."
+        ],
+        "role": "coverage-reviewer",
+        "policy": "cb3808238454862808872e620636aaff36b937773c362565dc390b977bad1759",
+        "input_fingerprint": "d4967f9f1d76f50f4b627bb5d5973e74d950f3538fe164929528a778b08f1cea",
+        "agent_id": "/root/tricky_coverage",
+        "recorded_at": "2026-12-08T06:37:19.897099+00:00",
+        "mode": "fixture",
+        "limits": [
+          "Offline fictional classroom review as of 2026-12-08; the two inspected HTML bodies were supplied in the prepared packet. This is not live web verification.",
+          "Used the fixture-only read-only host exception to read the exact handbook, role card and prepared packet in one file command. No other repository paths, expected answers, private records or external sources were read.",
+          "Host access restrictions are instruction-based; independent runtime permission enforcement was not verified.",
+          "No web searches, URL fetches, delegation, contact, submissions, tracker edits or human decisions occurred. Two of the six available role source-open attempts were used."
+        ]
+      }
+    ],
+    "usage": {
+      "queries": 0,
+      "open_attempts": 2
+    },
+    "limits": [
+      "Offline fictional classroom review as of 2026-12-08; the two inspected HTML bodies were supplied in the prepared packet. This is not live web verification.",
+      "Used the fixture-only read-only host exception to read the exact handbook, role card and prepared packet in one file command. No other repository paths, expected answers, private records or external sources were read.",
+      "Host access restrictions are instruction-based; independent runtime permission enforcement was not verified.",
+      "No web searches, URL fetches, delegation, contact, submissions, tracker edits or human decisions occurred. Two of the six available role source-open attempts were used."
+    ],
+    "correction_verifications": []
+  },
+  "receipt": {
+    "agent_id": "/root/tricky_coverage",
+    "fresh": true,
+    "mode": "fixture",
+    "dispatch_ref": "collaboration.spawn_agent /root/tricky_coverage; fresh model worker on fictional data",
+    "completed_at": "2026-12-08T06:37:19.894435+00:00",
+    "packet_fingerprint": "a6c4c80fee3f9f25a2a82035e51d2790205587fbdde708f82b5d891072fc0b98",
+    "budget_class": "routine",
+    "role": "coverage-reviewer",
+    "usage": {
+      "queries": 0,
+      "open_attempts": 2
+    },
+    "recorded_at": "2026-12-08T06:37:19.897115+00:00",
+    "output_fingerprint": "da1a363b4fea1a915c971cbbb46265e5f484a0f01729d29de6979a4f5db8466d",
+    "disposition": "ingested",
+    "state_fingerprint": "590abd45f774a68e9789223695ce5b865017b6322fc445b9f40fd34e1679ace1"
+  }
+}

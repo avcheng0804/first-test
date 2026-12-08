@@ -1,0 +1,563 @@
+{
+  "schema_version": 2,
+  "created_at": "2026-12-08T06:33:25.831748+00:00",
+  "fixture": true,
+  "policy": {
+    "policy_version": "funding-v2-pilot-2",
+    "discovery": {
+      "initial_queries": 12,
+      "initial_opens": 24,
+      "expansion_rounds": 2,
+      "expansion_queries": 4,
+      "expansion_opens": 8,
+      "total_queries": 20,
+      "total_opens": 40
+    },
+    "coverage": {
+      "opens": 6
+    },
+    "qualification": {
+      "queries": 6,
+      "opens": 30
+    },
+    "verification": {
+      "queries": 6,
+      "opens": 30
+    },
+    "context": {
+      "opens": 8,
+      "overlap_leads_per_funder": 2,
+      "maximum_edges": 2
+    },
+    "total_source_open_attempts": 114,
+    "correction_cycles": 2,
+    "routine_invocations": 24,
+    "council": {
+      "members": 6,
+      "synthesizers": 2,
+      "adversarial_reviewers": 4,
+      "invocations": 12,
+      "repair_invocations": 3,
+      "maximum_total_invocations": 39,
+      "triggers": [
+        "user_request",
+        "material_policy_change",
+        "consequential_unresolved_conflict",
+        "unfamiliar_material_decision_rules"
+      ]
+    },
+    "notes": "Adjustable pilot ceilings, not quality thresholds. Failed/partial observed work counts. Research budgets are shared. Packets disclose remaining allowances. Runtime panel dispatch is host-managed; limited material repair requires three actual recorded fresh checks/correction steps and keeps the original twelve reports. No model API client."
+  },
+  "public_need": {
+    "id": "need",
+    "title": "Fictional Tideglass coastal data pilot",
+    "brief": "# Fictional Tideglass coastal data pilot\n\nFind support for a fictional six-month coastal monitoring pilot in the invented Tideglass district. The proposed work would use existing satellite data to produce one public map and run two community workshops. Delivery is not yet agreed; outputs, budget and dates require approval. No new data product or delivery date is promised before approval. The fictional applicant is an independent nonprofit; registration and specific funder eligibility remain unverified. Seek restricted project costs, not a new technology build. The total budget and delivery dates remain undecided. No funder contact or live tracker edit is authorized.\n",
+    "revision": 2,
+    "deps": [],
+    "applicant_id": "mock-applicant"
+  },
+  "brief_source": "work/pilot-inputs/m4-closed/public-brief.md",
+  "capabilities": {
+    "fresh_agents": true,
+    "web": false,
+    "host": "Codex fresh agents in ChatGPT Work Mode",
+    "enforcement": "instruction-based",
+    "offline_fixture": true
+  },
+  "tracker": {
+    "date": "2026-12-08",
+    "source": "test-data/closed-offer/tracker.csv",
+    "columns": [
+      "Row ID",
+      "Funder",
+      "Opportunity",
+      "Source",
+      "Description & Fit",
+      "Verified support type",
+      "Access path",
+      "Timing",
+      "Action",
+      "Why Review",
+      "Relationship note ID",
+      "Data status"
+    ],
+    "rows": [
+      {
+        "Row ID": "MOCK-101",
+        "Funder": "Fictional Lantern Shoal Fund",
+        "Opportunity": "Historical 2020 equipment award",
+        "Source": "",
+        "Description & Fit": "Equipment for a fictional monitoring station",
+        "Verified support type": "Restricted equipment grant",
+        "Access path": "Unknown",
+        "Timing": "Unknown",
+        "Action": "Check funding evidence",
+        "Why Review": "Old tracker copy",
+        "Relationship note ID": "",
+        "Data status": "Fictional coursework fixture"
+      },
+      {
+        "Row ID": "MOCK-102",
+        "Funder": "Fictional Reedbank Trust",
+        "Opportunity": "Historical coastal research awards",
+        "Source": "",
+        "Description & Fit": "Support for fictional coastal monitoring",
+        "Verified support type": "Restricted project grants",
+        "Access path": "Introduction planned; completion unknown",
+        "Timing": "Unknown",
+        "Action": "Check the planned introduction internally",
+        "Why Review": "Past coastal awards may fit the new need",
+        "Relationship note ID": "mock-relationship",
+        "Data status": "Fictional coursework fixture"
+      }
+    ]
+  },
+  "context_input": {
+    "public_safe": true,
+    "availability": "mock",
+    "records": [
+      {
+        "id": "mock-design",
+        "statement": "The fictional team proposes one public coastal map and two community workshops using existing data.",
+        "source": "fixture:project-design",
+        "observed_at": "2026-12-08",
+        "event_date": "2026-12-01",
+        "status": "proposed",
+        "limits": "Budget and delivery dates are not confirmed.",
+        "source_excerpt": "Propose one map and two workshops using existing data. Confirm budget and dates later.",
+        "evidence_kind": "project_design"
+      },
+      {
+        "id": "mock-demand",
+        "statement": "A fictional community group requested a map to guide workshop discussion; no delivery commitment is recorded.",
+        "source": "fixture:partner-note",
+        "observed_at": "2026-12-08",
+        "event_date": "2026-12-02",
+        "status": "request recorded",
+        "limits": "A request is not an agreed deliverable.",
+        "source_excerpt": "A map would help our workshop discussion. Delivery has not been agreed.",
+        "category": "partner_demand"
+      },
+      {
+        "id": "mock-relationship",
+        "statement": "The fictional team planned to ask for an introduction to Fictional Reedbank Trust. No completed introduction or invitation is recorded.",
+        "source": "fixture:relationship-note",
+        "observed_at": "2026-12-08",
+        "event_date": "2026-12-03",
+        "status": "planned introduction",
+        "limits": "MOCK_RELATIONSHIP_ONLY: no completed contact, willingness, invitation or permission to contact.",
+        "source_excerpt": "We could ask for an introduction to Fictional Reedbank Trust. This has not happened.",
+        "category": "relationships"
+      },
+      {
+        "id": "mock-constraints",
+        "statement": "The fictional team must use existing satellite data. The budget and delivery dates remain undecided.",
+        "source": "fixture:delivery-note",
+        "observed_at": "2026-12-08",
+        "event_date": "unknown",
+        "status": "planning constraint",
+        "limits": "No approved budget or dates.",
+        "source_excerpt": "Use existing data. Do not promise a new data product or dates before approval.",
+        "category": "delivery_constraints"
+      }
+    ]
+  },
+  "context_result": {
+    "availability": "mock",
+    "records": [
+      {
+        "id": "context-project-design",
+        "statement": "The supplied fictional project-design note proposes one public coastal map and two community workshops using existing data.",
+        "source_ids": [
+          "mock-design"
+        ],
+        "original_sources": [
+          "fixture:project-design"
+        ],
+        "source_excerpt": "Propose one map and two workshops using existing data. Confirm budget and dates later.",
+        "observed_at": "2026-12-08",
+        "event_date": "2026-12-01",
+        "status": "proposed",
+        "category": "project_design",
+        "scope": "The proposed Tideglass pilot outputs and data approach.",
+        "limits": "This is a supplied fictional planning record, not independent verification or evidence of completed delivery. Budget and delivery dates are not confirmed."
+      },
+      {
+        "id": "context-partner-demand",
+        "statement": "The supplied fictional partner note records a community group's request for a map to guide workshop discussion. It records no agreed delivery commitment.",
+        "source_ids": [
+          "mock-demand"
+        ],
+        "original_sources": [
+          "fixture:partner-note"
+        ],
+        "source_excerpt": "A map would help our workshop discussion. Delivery has not been agreed.",
+        "observed_at": "2026-12-08",
+        "event_date": "2026-12-02",
+        "status": "request recorded",
+        "category": "partner_demand",
+        "scope": "The stated use of a map in this fictional community group's workshop discussion.",
+        "limits": "A request is not an agreed deliverable, a partnership commitment or evidence of demand from other groups. The original note was supplied in the packet; no partner record or private connector was retrieved."
+      },
+      {
+        "id": "context-reedbank-planned-introduction",
+        "statement": "The supplied fictional relationship note says the team could ask for an introduction to Fictional Reedbank Trust and that this has not happened. It supports a proposed introduction only.",
+        "source_ids": [
+          "mock-relationship"
+        ],
+        "original_sources": [
+          "fixture:relationship-note"
+        ],
+        "source_excerpt": "We could ask for an introduction to Fictional Reedbank Trust. This has not happened.",
+        "observed_at": "2026-12-08",
+        "event_date": "2026-12-03",
+        "status": "planned introduction; not completed",
+        "category": "relationships",
+        "funder_id": "reedbank-trust",
+        "funder": "Fictional Reedbank Trust",
+        "origin": "existing_funder_review",
+        "scope": "A supplied relationship-led possibility concerning Reedbank; this record does not alter the separately established public award-discovery provenance.",
+        "limits": "MOCK_RELATIONSHIP_ONLY. No intermediary is identified and neither a direct relationship nor a connected two-edge route is evidenced. No completed contact, current grant, willingness, invitation, funder interest or permission to contact is recorded. The note date is the date of the plan, not the date of an introduction."
+      },
+      {
+        "id": "context-delivery-constraints",
+        "statement": "The supplied fictional delivery record requires existing satellite data, leaves budget and delivery dates undecided, and says not to promise a new data product or dates before approval.",
+        "source_ids": [
+          "mock-constraints"
+        ],
+        "original_sources": [
+          "fixture:delivery-note"
+        ],
+        "source_excerpt": "Use existing data. Do not promise a new data product or dates before approval.",
+        "observed_at": "2026-12-08",
+        "event_date": "unknown",
+        "status": "planning constraint",
+        "category": "delivery_constraints",
+        "scope": "The fictional pilot's data approach and limits on capability, cost and timing commitments.",
+        "limits": "The event date is unknown and must not be replaced by the observation date. No approved budget, delivery dates or authorization to promise a new data product is supplied. The proposed map and workshops remain proposals."
+      }
+    ],
+    "routes": [],
+    "overlap_leads": [],
+    "public_evidence": [
+      {
+        "source_ref": "https://example.org/reedbank/awards",
+        "observed_at": "2026-12-08",
+        "event_date": "2021 and 2023; exact award dates unknown",
+        "statement": "The inspected fictional archive reports a 2021 restricted project grant to Fictional Shore Study Institute for a coastal monitoring map and a 2023 restricted project grant to Fictional Bay Learning Group for coastal data workshops. Both historical calls are closed, and the page publishes no current call, invitation, successor announcement or application deadline.",
+        "limits": "These are public funded comparators, not relationships with the applicant. The general contact form is expressly not an open grant application route. No form was opened. The absence of a current offer on this page does not establish a permanent or funder-wide exclusion."
+      },
+      {
+        "source_ref": "https://example.org/lantern-shoal/coastal-data",
+        "observed_at": "2026-12-08",
+        "event_date": "2026-12-08",
+        "statement": "The inspected fictional Lantern Shoal Coastal Data Call page explicitly says the call is closed and withdrawn as of 8 December 2026. It retains a 15 January 2027 deadline and a rule requiring independent registered nonprofit applicants to provide registration evidence.",
+        "limits": "The retained deadline does not establish a current offer after withdrawal. The restriction concerns this call, not all Lantern Shoal support. The page does not establish the applicant's registration, any past award, any relationship or permission to contact. No application form or email was accessed."
+      }
+    ],
+    "source_open_ledger": [
+      {
+        "source_ref": "https://example.org/reedbank/awards",
+        "method": "Inspected the original HTML body in inputs.fixture_public_sources; no URL fetch",
+        "outcome": "Read successfully as fictional fixture evidence",
+        "observed_at": "2026-12-08",
+        "open_attempts": 1
+      },
+      {
+        "source_ref": "https://example.org/lantern-shoal/coastal-data",
+        "method": "Inspected the original HTML body in inputs.fixture_public_sources; no URL fetch",
+        "outcome": "Read successfully as fictional fixture evidence",
+        "observed_at": "2026-12-08",
+        "open_attempts": 1
+      }
+    ],
+    "missing_questions": [
+      "What registration evidence and legal-status details are available for the fictional applicant? The need describes an independent nonprofit but does not verify registration or mechanism-specific eligibility.",
+      "What restricted project costs, total budget and delivery dates have been approved?",
+      "Has the community group agreed a deliverable or a delivery commitment beyond the recorded request?",
+      "Has the proposed Reedbank introduction progressed since the 3 December note? If so, what dated original record identifies the intermediary, each connected relationship edge and any explicit willingness or invitation?",
+      "What current Reedbank mechanism, geographic coverage, cost rules and applicant requirements, if any, can be established from further authorized evidence?"
+    ],
+    "limits": [
+      "All context is invented supplied material and availability remains mock. No private connector, original private record or live web page was retrieved.",
+      "Each extracted supplied record retains its actual original input record ID and source locator. Reported statements remain attributed to those supplied notes.",
+      "No completed contact route is supported. A proposed introduction without an identified intermediary and evidence for connected edges is not an actionable relationship route.",
+      "The supplied public corpus contains no professional overlap that connects the applicant to either funder. Funded comparator similarity does not establish acquaintance, willingness or invitation.",
+      "The packet contains no correction requests and no separately specified targets. All four supplied notes and both embedded public-source bodies were addressed.",
+      "Funding Reviewer owns qualification and next actions. No human decision, approach authorization, application, external message or tracker change is inferred."
+    ]
+  },
+  "invocations": [
+    {
+      "agent_id": "/root/tricky_finder",
+      "fresh": true,
+      "mode": "fixture",
+      "dispatch_ref": "collaboration.spawn_agent /root/tricky_finder; fresh model worker on fictional data",
+      "completed_at": "2026-12-08T06:34:50.673467+00:00",
+      "packet_fingerprint": "1172365694027183267af7531df9b8cb9d0bf59e2b7d8c57f9f9dcccafab8a15",
+      "budget_class": "routine",
+      "role": "prospect-finder",
+      "usage": {
+        "queries": 0,
+        "open_attempts": 2
+      },
+      "recorded_at": "2026-12-08T06:34:50.674921+00:00",
+      "output_fingerprint": "774e535b8342011ab3869851b70bca7bb840eec2d31c90d07eb144a572c5e608",
+      "disposition": "ingested",
+      "state_fingerprint": "590abd45f774a68e9789223695ce5b865017b6322fc445b9f40fd34e1679ace1"
+    },
+    {
+      "agent_id": "/root/tricky_coverage",
+      "fresh": true,
+      "mode": "fixture",
+      "dispatch_ref": "collaboration.spawn_agent /root/tricky_coverage; fresh model worker on fictional data",
+      "completed_at": "2026-12-08T06:37:19.894435+00:00",
+      "packet_fingerprint": "a6c4c80fee3f9f25a2a82035e51d2790205587fbdde708f82b5d891072fc0b98",
+      "budget_class": "routine",
+      "role": "coverage-reviewer",
+      "usage": {
+        "queries": 0,
+        "open_attempts": 2
+      },
+      "recorded_at": "2026-12-08T06:37:19.897115+00:00",
+      "output_fingerprint": "da1a363b4fea1a915c971cbbb46265e5f484a0f01729d29de6979a4f5db8466d",
+      "disposition": "ingested",
+      "state_fingerprint": "590abd45f774a68e9789223695ce5b865017b6322fc445b9f40fd34e1679ace1"
+    },
+    {
+      "agent_id": "/root/tricky_context",
+      "fresh": true,
+      "mode": "fixture",
+      "dispatch_ref": "collaboration.spawn_agent /root/tricky_context; fresh model worker on fictional data",
+      "completed_at": "2026-12-08T06:39:31.296029+00:00",
+      "packet_fingerprint": "1ad33a3e49e1eaa8ab881bc1d4c5f270a06b94845c92c59b7cea78c8425a0f82",
+      "budget_class": "routine",
+      "role": "context-researcher",
+      "usage": {
+        "queries": 0,
+        "open_attempts": 2,
+        "fixture_source_open_attempts": 2,
+        "live_source_open_attempts": 0,
+        "private_connector_calls": 0,
+        "delegations": 0,
+        "host_read_command_calls": 3,
+        "host_inventory_command_calls": 1
+      },
+      "recorded_at": "2026-12-08T06:39:31.298138+00:00",
+      "output_fingerprint": "65c530f54a5ea45a33cd69f22fd427fbd89f3392873eaac6b54a56fb17043092",
+      "disposition": "ingested",
+      "state_fingerprint": "a5f051b36303e51204fb5ba451caf7abddf630e0029b0b3bf3f9480cb32dc549"
+    },
+    {
+      "agent_id": "/root/tricky_coverage_revised",
+      "fresh": true,
+      "mode": "fixture",
+      "dispatch_ref": "collaboration.spawn_agent /root/tricky_coverage_revised; fresh model worker on fictional data",
+      "completed_at": "2026-12-08T06:44:19.943134+00:00",
+      "packet_fingerprint": "d116899b819af9db1832ea875045d72e2ef4fd8f692d1cc08bfe96af7abf802b",
+      "budget_class": "routine",
+      "role": "coverage-reviewer",
+      "usage": {
+        "queries": 0,
+        "open_attempts": 2
+      },
+      "recorded_at": "2026-12-08T06:44:19.945796+00:00",
+      "output_fingerprint": "d4b14f13e99d09fc6d70302e8a4e237a6379cec29f61a25230ed1bf01a9e764c",
+      "disposition": "ingested",
+      "state_fingerprint": "f47b535c8d61307f6967f896f7b509fcd4322e0eb263c1dd1b5350f6f92d61d2"
+    },
+    {
+      "agent_id": "/root/tricky_funding",
+      "fresh": true,
+      "mode": "fixture",
+      "dispatch_ref": "collaboration.spawn_agent /root/tricky_funding; fresh model worker on fictional data",
+      "completed_at": "2026-12-08T06:50:42.395789+00:00",
+      "packet_fingerprint": "f4ff6bce2a3bf64443dd88a2418818540d48462d01ef7919653b59c4ab0ca798",
+      "budget_class": "routine",
+      "role": "funding-reviewer",
+      "usage": {
+        "queries": 0,
+        "open_attempts": 2,
+        "source_open_ledger": [
+          {
+            "url": "https://example.org/lantern-shoal/coastal-data",
+            "method": "Read original embedded fixture HTML",
+            "outcome": "success",
+            "open_attempts": 1
+          },
+          {
+            "url": "https://example.org/reedbank/awards",
+            "method": "Read original embedded fixture HTML",
+            "outcome": "success",
+            "open_attempts": 1
+          }
+        ],
+        "supplied_original_notes_inspected": [
+          "mock-design",
+          "mock-demand",
+          "mock-relationship",
+          "mock-constraints"
+        ]
+      },
+      "usage_unreported": false,
+      "recorded_at": "2026-12-08T06:50:42.400040+00:00",
+      "output_fingerprint": "bd9c5522ecb2db502e207e7053ee23d05f9377e42b8d7fbcaa94e2bb7ad619c5",
+      "disposition": "rejected",
+      "reason": "lantern-withdrawn-call-exclusion: exclusion cannot exceed the established fact scope or rely on unknown legal status"
+    },
+    {
+      "agent_id": "/root/tricky_funding_revised",
+      "fresh": true,
+      "mode": "fixture",
+      "dispatch_ref": "collaboration.spawn_agent /root/tricky_funding_revised; fresh model worker on fictional data",
+      "completed_at": "2026-12-08T06:54:21.572932+00:00",
+      "packet_fingerprint": "bffeffd6558d096d842f66cecfed0e2acb00ea968f1098f3955a3f4547f2e3fc",
+      "budget_class": "routine",
+      "role": "funding-reviewer",
+      "usage": {
+        "queries": 0,
+        "open_attempts": 2,
+        "supplied_notes_inspected": 4,
+        "source_open_ledger": [
+          {
+            "url": "https://example.org/lantern-shoal/coastal-data",
+            "method": "Inspected original HTML body embedded in the packet",
+            "outcome": "success: explicit withdrawal verified",
+            "observed_at": "2026-12-08",
+            "open_attempts": 1
+          },
+          {
+            "url": "https://example.org/reedbank/awards",
+            "method": "Inspected original HTML body embedded in the packet",
+            "outcome": "success: both historical awards and access limits verified",
+            "observed_at": "2026-12-08",
+            "open_attempts": 1
+          }
+        ],
+        "supplied_note_ids": [
+          "mock-design",
+          "mock-demand",
+          "mock-relationship",
+          "mock-constraints"
+        ]
+      },
+      "recorded_at": "2026-12-08T06:54:21.579491+00:00",
+      "output_fingerprint": "65ad85311ebe13377cd46f072e8914004920794c65e64a146a7b3fced02bc5e0",
+      "disposition": "ingested",
+      "state_fingerprint": "fc5ffa5342c501757b93439016ff1c2425d988b958a0279d561e65264c409642"
+    },
+    {
+      "agent_id": "/root/tricky_source",
+      "fresh": true,
+      "mode": "fixture",
+      "dispatch_ref": "collaboration.spawn_agent /root/tricky_source; fresh model worker on fictional data",
+      "completed_at": "2026-12-08T06:56:25.033984+00:00",
+      "packet_fingerprint": "1bf884e2781e8894d81dbac9223aa900557a86f47d811c0d72ef29e8f562c9ad",
+      "budget_class": "routine",
+      "role": "source-checker",
+      "usage": {
+        "queries": 0,
+        "open_attempts": 2,
+        "fixture_pages_inspected": 2,
+        "supplied_note_checks": 4,
+        "web_queries": 0,
+        "web_fetches": 0,
+        "retrieval_failures": 0
+      },
+      "recorded_at": "2026-12-08T06:56:25.039581+00:00",
+      "output_fingerprint": "c7910faada750c74241f2d061bb7c68c7f5d7521fc82e55d80bc3cecab6ddef6",
+      "disposition": "ingested",
+      "state_fingerprint": "fc5ffa5342c501757b93439016ff1c2425d988b958a0279d561e65264c409642"
+    },
+    {
+      "agent_id": "/root/tricky_qualification",
+      "fresh": true,
+      "mode": "fixture",
+      "dispatch_ref": "collaboration.spawn_agent /root/tricky_qualification; fresh model worker on fictional data",
+      "completed_at": "2026-12-08T06:58:48.886383+00:00",
+      "packet_fingerprint": "459e4897ef8230d7263fe26af5794192e2c4df2873e0ed5b9d550d2310ca31f6",
+      "budget_class": "routine",
+      "role": "qualification-reviewer",
+      "usage": {
+        "queries": 0,
+        "open_attempts": 0
+      },
+      "recorded_at": "2026-12-08T06:58:48.895296+00:00",
+      "output_fingerprint": "bb8416f4d0fe74ac78c9e6dd3ad628558cf431c8e37c5334eb21474cc58d47ea",
+      "disposition": "ingested",
+      "state_fingerprint": "fc5ffa5342c501757b93439016ff1c2425d988b958a0279d561e65264c409642"
+    },
+    {
+      "agent_id": "/root/tricky_tracker",
+      "fresh": true,
+      "mode": "fixture",
+      "dispatch_ref": "collaboration.spawn_agent /root/tricky_tracker; fresh model worker on fictional data",
+      "completed_at": "2026-12-08T07:02:11.628354+00:00",
+      "packet_fingerprint": "f4e3c2f77c8bf7efdfcdf09dc5fe8e97553d3e24dfe31cf7e513c95f02d42c96",
+      "budget_class": "routine",
+      "role": "tracker-reviewer",
+      "usage": {
+        "queries": 0,
+        "open_attempts": 0
+      },
+      "recorded_at": "2026-12-08T07:02:11.651718+00:00",
+      "output_fingerprint": "1533afb51741e909a9ddeca4a1f9a17efdb18307806f818db26e5ba17ef1d977",
+      "disposition": "ingested",
+      "state_fingerprint": "fc5ffa5342c501757b93439016ff1c2425d988b958a0279d561e65264c409642"
+    },
+    {
+      "agent_id": "/root/tricky_reconciliation",
+      "fresh": true,
+      "mode": "fixture",
+      "dispatch_ref": "collaboration.spawn_agent /root/tricky_reconciliation; fresh model worker on fictional data",
+      "completed_at": "2026-12-08T07:04:48.994910+00:00",
+      "packet_fingerprint": "7744340fa341d8a2a6a2be7e083aec662e06340f5610ec2fa0f085de0c7c0ef0",
+      "budget_class": "routine",
+      "role": "reconciliation-reviewer",
+      "usage": {
+        "queries": 0,
+        "open_attempts": 0
+      },
+      "recorded_at": "2026-12-08T07:04:49.012626+00:00",
+      "output_fingerprint": "94ec3a421c2151cefe2e1994fb8077c32fc8ea2539c44ae0f30158e3545f344c",
+      "disposition": "ingested",
+      "state_fingerprint": "fc5ffa5342c501757b93439016ff1c2425d988b958a0279d561e65264c409642"
+    }
+  ],
+  "panel_required": false,
+  "panel": null,
+  "fixture_public_sources": {
+    "mode": "offline_fixture",
+    "as_of": "2026-12-08",
+    "pages": [
+      {
+        "url": "https://example.org/lantern-shoal/coastal-data",
+        "file": "public/lantern-offer.html",
+        "content_type": "text/html",
+        "status": 200,
+        "sha256": "eedab93c9f6849f4bf85652efcf99dcd527ebd10f6aa3670321b42929546df08",
+        "body": "<!doctype html>\n<html lang=\"en\"><head><meta charset=\"utf-8\"><title>Fictional Lantern Shoal Fund: Coastal Data Call</title></head><body>\n<h1>Fictional Lantern Shoal Fund: Coastal Data Call</h1>\n<p>This is an invented official funder page for a classroom test.</p>\n<p>Funder: Fictional Lantern Shoal Fund.</p>\n<p>Status: Closed as of 8 December 2026; the funder has withdrawn this call.</p>\n<p>Application deadline: 15 January 2027. Project dates must be agreed after selection.</p>\n<p>Support: Restricted project grants for coastal monitoring maps and community workshops in the invented Tideglass district, using existing data.</p>\n<p>Applicant rule: Independent registered nonprofit organizations may apply. Registration evidence is required. This page does not establish the test applicant's registration.</p>\n<p>Access route: Use the application form linked on this page. Questions use questions@example.org.</p>\n<p>No past awards are reported on this page. No general operating support is stated.</p>\n</body></html>\n"
+      },
+      {
+        "url": "https://example.org/reedbank/awards",
+        "file": "public/reedbank-awards.html",
+        "content_type": "text/html",
+        "status": 200,
+        "sha256": "bf8889f69e18c8eb3acacb7d30d18796edf1e16e4325bfe9beef79d9dd9de4a6",
+        "body": "<!doctype html>\n<html lang=\"en\"><head><meta charset=\"utf-8\"><title>Fictional Reedbank Trust: Award archive</title></head><body>\n<h1>Fictional Reedbank Trust: Award archive</h1>\n<p>This is an invented official funder page for a classroom test.</p>\n<p>Funder: Fictional Reedbank Trust.</p>\n<p>2021 award: Fictional Shore Study Institute received a restricted project grant for a coastal monitoring map. Project period: July 2021 to June 2022.</p>\n<p>2023 award: Fictional Bay Learning Group received a restricted project grant for coastal data workshops. Project period: March to October 2023.</p>\n<p>These are two past awards from the same funder. Both historical calls are closed. No current call, invitation, successor announcement or application deadline is published here.</p>\n<p>General contact form: https://example.org/reedbank/contact. This is not an open grant application route.</p>\n</body></html>\n"
+      }
+    ],
+    "limits": [
+      "Invented static pages. Read body as the source; never fetch these URLs.",
+      "Successful source retrieval means reading the fixture body, not live web verification.",
+      "Count inspected fixture pages in open_attempts; no web queries are performed.",
+      "This corpus is the full bounded test universe, not evidence of real-world search coverage."
+    ]
+  },
+  "test_case": "closed-offer",
+  "test_limits": [
+    "Fictional data; no real human completion or live web research.",
+    "Fresh model execution must be evidenced by actual host receipts."
+  ],
+  "context_pending": false
+}

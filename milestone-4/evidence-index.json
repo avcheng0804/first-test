@@ -1,0 +1,252 @@
+[
+  {
+    "file": "runs/closed-offer/cases.json",
+    "sha256": "67ed6854001052f230cd505f810214ad9551d0bb194402c5ca18ec913334bbd6",
+    "bytes": 19187
+  },
+  {
+    "file": "runs/closed-offer/discovery.json",
+    "sha256": "c949ea1be9fcec8e5d45aa4f06c8c36d9433754106e7a71ec7e5b5c4f004861d",
+    "bytes": 7779
+  },
+  {
+    "file": "runs/closed-offer/human-decisions.jsonl",
+    "sha256": "3b62ac022993f854722da0b63b94a692f9a377c26541ff45cfdbf02bb605aed5",
+    "bytes": 2844
+  },
+  {
+    "file": "runs/closed-offer/invocations/invocation-001-117236569402.json",
+    "sha256": "6ec055d4dd0a60b1617a8c6858017c4ac608059e403540cbdd3e445b70464905",
+    "bytes": 21423
+  },
+  {
+    "file": "runs/closed-offer/invocations/invocation-002-a6c4c80fee3f.json",
+    "sha256": "edacb9bdb3f50f0c16c9fe53e4544fef83ecdeab0fa3bea1662e26bfcaf03ebf",
+    "bytes": 30187
+  },
+  {
+    "file": "runs/closed-offer/invocations/invocation-003-1ad33a3e49e1.json",
+    "sha256": "7d7f862f2fb2721af9b0687d27fe5ddd022cd932d7bb5719caf3596bd2b202d8",
+    "bytes": 33286
+  },
+  {
+    "file": "runs/closed-offer/invocations/invocation-004-d116899b819a.json",
+    "sha256": "189cacdf16ddab73d0a34b890014a989c9234cd042cff4f9e40c9c86fadb3287",
+    "bytes": 32139
+  },
+  {
+    "file": "runs/closed-offer/invocations/invocation-006-bffeffd6558d.json",
+    "sha256": "ec38b22444983674c51e6eb2b5089db3615146b80c19289cbf8766682fe0fcde",
+    "bytes": 80309
+  },
+  {
+    "file": "runs/closed-offer/invocations/invocation-007-1bf884e2781e.json",
+    "sha256": "23f87ee00017779376ea25e68297ca90f0d5f8578448f48caf88a314a236be4f",
+    "bytes": 92225
+  },
+  {
+    "file": "runs/closed-offer/invocations/invocation-008-459e4897ef82.json",
+    "sha256": "9beaaa630c078472c8437052e25790b79e87fdd64a389320ff0600b0d20f9a43",
+    "bytes": 95194
+  },
+  {
+    "file": "runs/closed-offer/invocations/invocation-009-f4e3c2f77c8b.json",
+    "sha256": "ca4ab6ed097c53813a8efbfc81fdab31e0dba7bc447a03c279d6f753236aad63",
+    "bytes": 62241
+  },
+  {
+    "file": "runs/closed-offer/invocations/invocation-010-7744340fa341.json",
+    "sha256": "44057da9d491a9db2d8d2538a9f0b5866982f0874a4576617967b9440a2ee07c",
+    "bytes": 88614
+  },
+  {
+    "file": "runs/closed-offer/invocations/rejected-005-f4ff6bce2a3b.json",
+    "sha256": "a93e1dd7290a54f94fb02ede35c1ad47426cc496502a1aea69d883c1c8edb0e4",
+    "bytes": 83320
+  },
+  {
+    "file": "runs/closed-offer/manifest.json",
+    "sha256": "4f8f7a06b0972ceac10c6c2d1c6bb212ccbc0d0211b52733fc15794e90ecb6c4",
+    "bytes": 28304
+  },
+  {
+    "file": "runs/closed-offer/proposals.json",
+    "sha256": "0c96ae2acb193aa66ebba435d14a24fd891d6dd9fa96b1586ca08c6a077c3541",
+    "bytes": 16034
+  },
+  {
+    "file": "runs/closed-offer/reviews.jsonl",
+    "sha256": "811939977851296f877c63b4952d3556a124fc9d40c84d7cf179bf4970962cc9",
+    "bytes": 48124
+  },
+  {
+    "file": "runs/closed-offer/status.json",
+    "sha256": "09393c1a2aace672ac8b30dbadc1344fe85c0a06d0fe13011c6c5391a602ffea",
+    "bytes": 3329
+  },
+  {
+    "file": "runs/closed-offer/views/candidates.md",
+    "sha256": "311cf8a0db029b6b4b4a02ee4e5ef91cb8d1f9cfd62e7e83490361c0d9515a33",
+    "bytes": 1412
+  },
+  {
+    "file": "runs/closed-offer/views/manager-review.md",
+    "sha256": "4d3e161b9de08a3f6e2153c043e19727b710ca98ff03c388c11d8aa58e989a84",
+    "bytes": 69
+  },
+  {
+    "file": "runs/closed-offer/views/proposed-rows.csv",
+    "sha256": "271f3fd507e896d19f3ea44eb78cf7a3002c42fb8da937db1e9327e227c58e6c",
+    "bytes": 8540
+  },
+  {
+    "file": "runs/closed-offer/views/qualified.csv",
+    "sha256": "02d8ad5abe2ffcce9f83a72a71bfd01e7d3974090cb4c381c99c4e8a71cb58b5",
+    "bytes": 3613
+  },
+  {
+    "file": "runs/closed-offer/views/source-review.md",
+    "sha256": "14ace9f5ee146a9920cc9189dda826502b8d6a65a099275d836f4fa4662134b1",
+    "bytes": 34508
+  },
+  {
+    "file": "runs/closed-offer/views/status.md",
+    "sha256": "a152584693489e54d34394a9717ef70eafefd36c3911467bdeaf6dcae8cd131f",
+    "bytes": 263
+  },
+  {
+    "file": "runs/closed-offer/views/tracker-review.md",
+    "sha256": "dc28dde36e1c2522906ca136541c3e10fa2b0aa7b72e5a78d4e8aa938acfbacb",
+    "bytes": 7419
+  },
+  {
+    "file": "runs/normal/cases.json",
+    "sha256": "53adb2cec7c946e2c8eabca6e71994779d2ef2732f3c594fa9478be9e48c1972",
+    "bytes": 23209
+  },
+  {
+    "file": "runs/normal/discovery.json",
+    "sha256": "b18bbe14a5e2ba8155766c04505a6e11a6ea88d4eafffeb8be5b02e6c3b91966",
+    "bytes": 8191
+  },
+  {
+    "file": "runs/normal/human-decisions.jsonl",
+    "sha256": "3bce22865989df74ad4a427513dfd607d81a61b81d4058599ad7cfee9c37307a",
+    "bytes": 2902
+  },
+  {
+    "file": "runs/normal/invocations/invocation-001-86c031171629.json",
+    "sha256": "248ba6bae47450051c8ab177812a01e6bd4d4ec1c99ff52ed0ebd4140c29a5bb",
+    "bytes": 21735
+  },
+  {
+    "file": "runs/normal/invocations/invocation-002-f52f8e3c6130.json",
+    "sha256": "f58628c0d296f684c54934e099583d432e4046f5e4e849df5b84e66defb53354",
+    "bytes": 31681
+  },
+  {
+    "file": "runs/normal/invocations/invocation-003-07c517ccea10.json",
+    "sha256": "9f1fa79c28546b79188a567e0517aa98063cef5ffb1f62aa8a6bca10ef7983af",
+    "bytes": 32490
+  },
+  {
+    "file": "runs/normal/invocations/invocation-005-4b98a5b583f9.json",
+    "sha256": "7fd1a55c562d0aa1f51e9268709605df6973d6997764c49d7a8a15c6d693fc6b",
+    "bytes": 31882
+  },
+  {
+    "file": "runs/normal/invocations/invocation-006-0b56b74f168c.json",
+    "sha256": "6526d2a4553d5ab1095be28a01ef0c151879340df5305f377da2b5f51eb34771",
+    "bytes": 83346
+  },
+  {
+    "file": "runs/normal/invocations/invocation-008-82bc4e7ad3a0.json",
+    "sha256": "f4f80464bb2f1e2875e476070733e5940b91a8efd68b8cd4448d4f25e7b83589",
+    "bytes": 100656
+  },
+  {
+    "file": "runs/normal/invocations/invocation-010-65890dbc866a.json",
+    "sha256": "0ae4d6ed66f924b779e40a5537bcf0db314f874c3cd2211511c9e01bc6af9c99",
+    "bytes": 107514
+  },
+  {
+    "file": "runs/normal/invocations/invocation-011-852e8c82f8eb.json",
+    "sha256": "b10cf626665c8c068e120558c7dcc6ba72a2274a035aafbcfad3ea8f6d2e523c",
+    "bytes": 62577
+  },
+  {
+    "file": "runs/normal/invocations/invocation-012-3c7cad879575.json",
+    "sha256": "b7db5a414286fb2329d22d7f77f9a072f413868084361bd8a900cfd15c4796a1",
+    "bytes": 83950
+  },
+  {
+    "file": "runs/normal/invocations/rejected-004-c5b035aa0619.json",
+    "sha256": "8e2a34cbf2449d6f6d4206b558fa8969e9f769cc713f901b843ce7339b01ae0a",
+    "bytes": 89530
+  },
+  {
+    "file": "runs/normal/invocations/rejected-007-1de04b68d6d1.json",
+    "sha256": "e1c1badf479e02f874e2f2e8885fdebf13fb6629ac9e5af798ea38244f98eef1",
+    "bytes": 92202
+  },
+  {
+    "file": "runs/normal/invocations/rejected-009-a099d806768c.json",
+    "sha256": "81e0801ee16bfc7adaacc9d2672a70117d76354ebfcc4fb6633a9ef0c15ef0f5",
+    "bytes": 104589
+  },
+  {
+    "file": "runs/normal/manifest.json",
+    "sha256": "c62c975a6690c2e86128ea4af50fa21de08afd9362e15d6357766c3b471e6269",
+    "bytes": 28333
+  },
+  {
+    "file": "runs/normal/proposals.json",
+    "sha256": "0aea412410dbdf4c35ed8f92b5810799d4ff23ae1c4fdab7d9c82465052a0080",
+    "bytes": 12228
+  },
+  {
+    "file": "runs/normal/reviews.jsonl",
+    "sha256": "ffc48a1514d30227e6753700c40dba081af167c7d731259dc9ade6e981328b92",
+    "bytes": 54491
+  },
+  {
+    "file": "runs/normal/status.json",
+    "sha256": "9f54a22269910b40a214248ff03e1b16eae23474cf11191ef5be2bfc4461b444",
+    "bytes": 3324
+  },
+  {
+    "file": "runs/normal/views/candidates.md",
+    "sha256": "bffb13ee4fd8fd1d373824e111276831ce9e65416f1f568188444a1e151e2fff",
+    "bytes": 1543
+  },
+  {
+    "file": "runs/normal/views/manager-review.md",
+    "sha256": "4d3e161b9de08a3f6e2153c043e19727b710ca98ff03c388c11d8aa58e989a84",
+    "bytes": 69
+  },
+  {
+    "file": "runs/normal/views/proposed-rows.csv",
+    "sha256": "315ba43679e799631df802960e9d2cbfcffb3d15aea4b249a7ef09310c5e57c4",
+    "bytes": 7850
+  },
+  {
+    "file": "runs/normal/views/qualified.csv",
+    "sha256": "906c372b39eaa704c8d0271cd29e7a69c67edd08f247556b18eb3b5e9dadb181",
+    "bytes": 3725
+  },
+  {
+    "file": "runs/normal/views/source-review.md",
+    "sha256": "f14090c5105c551b637dba3e7c761269cd099561fee16861aa56f52889cb66e8",
+    "bytes": 41823
+  },
+  {
+    "file": "runs/normal/views/status.md",
+    "sha256": "57f910dd234f600bacf6d3dc87e22ce39e5fe2bc7181f94bab703262111526d8",
+    "bytes": 263
+  },
+  {
+    "file": "runs/normal/views/tracker-review.md",
+    "sha256": "d80b44f561010de7b6181dc72d6234da7108a72267518ce222418f84e63bd1bd",
+    "bytes": 6709
+  }
+]

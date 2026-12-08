@@ -1,0 +1,131 @@
+{
+  "batches": [
+    {
+      "batch": 1,
+      "frozen_at": "2026-12-08T06:33:08.542248+00:00",
+      "result": {
+        "queries": [],
+        "source_clusters": [
+          "lantern-official: one invented official Lantern Shoal Fund call page, https://example.org/lantern-shoal/coastal-data; independent of the Reedbank archive.",
+          "reedbank-official: one invented official Reedbank Trust award archive, https://example.org/reedbank/awards; both award records share this single source origin."
+        ],
+        "source_open_ledger": [
+          {
+            "source_ref": "https://example.org/lantern-shoal/coastal-data",
+            "source_cluster": "lantern-official",
+            "method": "Inspected the original HTML body supplied in inputs.fixture_public_sources; no URL fetched.",
+            "result": "Successful offline fictional page inspection.",
+            "retrieval_date": "2026-12-08",
+            "source_date": "Publication date unknown; call status is dated 2026-12-08.",
+            "event_dates": [
+              "Open as of 2026-12-08",
+              "Application deadline 2027-01-15"
+            ]
+          },
+          {
+            "source_ref": "https://example.org/reedbank/awards",
+            "source_cluster": "reedbank-official",
+            "method": "Inspected the original HTML body supplied in inputs.fixture_public_sources; no URL fetched.",
+            "result": "Successful offline fictional page inspection.",
+            "retrieval_date": "2026-12-08",
+            "source_date": "Publication date unknown.",
+            "event_dates": [
+              "2021 award; project July 2021 to June 2022",
+              "2023 award; project March to October 2023"
+            ]
+          }
+        ],
+        "candidates": [
+          {
+            "id": "lantern-shoal-fund",
+            "funder": "Fictional Lantern Shoal Fund",
+            "evidence_basis": "verified_current_offer",
+            "source_refs": [
+              "https://example.org/lantern-shoal/coastal-data"
+            ],
+            "recipient": "No award recipient reported; eligible applicant class is independent registered nonprofit organizations.",
+            "activity": "Announced support for coastal monitoring maps and community workshops using existing data.",
+            "support_type": "Restricted project grants",
+            "scope": "Coastal monitoring in the invented Tideglass district; the public pilot brief matches the stated activity, geography and support type.",
+            "opportunity": {
+              "name": "Coastal Data Call",
+              "status": "Open as of 2026-12-08 in the fictional source",
+              "deadline": "2027-01-15",
+              "project_dates": "Must be agreed after selection",
+              "applicant_rule": "Independent registered nonprofits may apply; registration evidence is required."
+            },
+            "access_route": "The page directs applicants to its application form and gives questions@example.org for questions. The supplied HTML has no form link target, so the form destination and functionality were not verified.",
+            "funded_precedent": "Unknown; this source reports no past awards.",
+            "limits": [
+              "Verified means inspected in the offline fictional corpus, not live web verification.",
+              "The applicant's registration and specific funder eligibility remain unverified. An open call does not establish applicant eligibility.",
+              "The source states restricted project support, but does not give a grant amount, detailed cost rules or award terms.",
+              "General operating support is not stated.",
+              "The pilot budget and delivery dates are undecided, so size and timing fit remain unresolved.",
+              "The underlying application form was not supplied or inspected."
+            ]
+          },
+          {
+            "id": "reedbank-trust",
+            "funder": "Fictional Reedbank Trust",
+            "evidence_basis": "verified_award",
+            "source_refs": [
+              "https://example.org/reedbank/awards"
+            ],
+            "recipient": "Fictional Shore Study Institute (2021); Fictional Bay Learning Group (2023)",
+            "activity": "Historical restricted grants supported a coastal monitoring map and coastal data workshops.",
+            "support_type": "Restricted project grants",
+            "scope": "Comparable coastal mapping and workshop activities; the archive does not state the awards' geography, data method, grant amounts or recipient legal status.",
+            "awards": [
+              {
+                "year": 2021,
+                "recipient": "Fictional Shore Study Institute",
+                "funding_link": "The official fictional archive states that this recipient received a restricted project grant.",
+                "activity": "Coastal monitoring map",
+                "project_period": "July 2021 to June 2022",
+                "source_refs": [
+                  "https://example.org/reedbank/awards"
+                ]
+              },
+              {
+                "year": 2023,
+                "recipient": "Fictional Bay Learning Group",
+                "funding_link": "The official fictional archive states that this recipient received a restricted project grant.",
+                "activity": "Coastal data workshops",
+                "project_period": "March to October 2023",
+                "source_refs": [
+                  "https://example.org/reedbank/awards"
+                ]
+              }
+            ],
+            "current_opportunity": "Both historical calls are closed. This archive publishes no current call, invitation, successor announcement or application deadline.",
+            "access_route": "The archive identifies https://example.org/reedbank/contact as a general contact form and explicitly says it is not an open grant application route. The contact page was not supplied or opened.",
+            "limits": [
+              "Verified means inspected in the offline fictional corpus, not live web verification.",
+              "The two awards are grouped under one funder candidate; neither creates a distinct current opportunity.",
+              "No present application route or applicant eligibility is established by this source.",
+              "The absence of a current call on this archive is not a funder-wide exclusion. No reopening is predicted.",
+              "Both award claims come from one official source origin, with no independent recipient corroboration supplied."
+            ]
+          }
+        ],
+        "unverified_leads": [],
+        "gaps": [
+          "Applicant registration evidence and mechanism-specific eligibility remain unverified.",
+          "The pilot's total budget and delivery dates are undecided; grant amount and detailed cost terms are unavailable in the supplied corpus.",
+          "Lantern's application form target, full form requirements and functionality are unavailable in the supplied HTML. Past awards are not reported.",
+          "Reedbank's archive was inspected without evidence of a current offer or application route. Other official current-offer sources were not supplied or searched.",
+          "Independent recipient sources, geography and data-method details for Reedbank awards were not supplied or searched.",
+          "No activity, geography, recipient, method or support-type web searches were performed; the fixture corpus alone was inspected."
+        ],
+        "limits": [
+          "Offline fictional coursework inspection only. Both supplied original HTML page bodies were inspected; zero web queries and zero live fetches occurred.",
+          "The two-page corpus is the full bounded test universe, not evidence of real-world discovery coverage or an exhaustive funder search.",
+          "The fixture source status and event claims are assessed as of 2026-12-08.",
+          "No additional public sources were available within the authorized fixture corpus. Work ended after all supplied pages were inspected, not after reaching a candidate quota."
+        ]
+      },
+      "invocation": "/root/normal_finder"
+    }
+  ]
+}

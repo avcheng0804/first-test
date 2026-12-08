@@ -343,7 +343,16 @@
           "type": "string"
         },
         "status": {
-          "type": "string"
+          "type": "string",
+          "description": "For a route used by a current_opportunity decision, use exactly open, rolling, invited or published_inquiry, and set usable:true. The last value means a published call-specific question route, not an application route. Keep explanatory prose, missing form targets and access limits in separate fields. Other routes can use descriptive statuses but cannot satisfy this current-opportunity guard.",
+          "examples": [
+            "open",
+            "rolling",
+            "invited",
+            "published_inquiry",
+            "closed",
+            "unknown"
+          ]
         },
         "scope": {
           "type": "string"
@@ -534,7 +543,8 @@
           "type": "string"
         },
         "exclusion_scope": {
-          "type": "string"
+          "type": "string",
+          "description": "For exclude_scope, copy the referenced factual exclusion_claim record's scope string EXACTLY. Do not paraphrase or expand it, even to add useful limits. Put funder-wide and eligibility caveats in that claim's limits and Why Review."
         },
         "exclusion_claim": {
           "type": "string"
@@ -991,7 +1001,8 @@
           "type": "string"
         },
         "locator": {
-          "type": "string"
+          "type": "string",
+          "description": "Copy the canonical locator string from the evidence record with this evidence_id EXACTLY, including any passage suffix. Do not prepend packet paths, replace it with the fixture filename, or append page/paragraph notes. Put additional position detail in observation or a separate passage_location field."
         },
         "supported_scope": {
           "type": "string"

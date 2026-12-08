@@ -1,0 +1,622 @@
+{
+  "run": "work/runs/test",
+  "role": "tracker-reviewer",
+  "fixture": true,
+  "policy": {
+    "policy_version": "funding-v2-pilot-2",
+    "discovery": {
+      "initial_queries": 12,
+      "initial_opens": 24,
+      "expansion_rounds": 2,
+      "expansion_queries": 4,
+      "expansion_opens": 8,
+      "total_queries": 20,
+      "total_opens": 40
+    },
+    "coverage": {
+      "opens": 6
+    },
+    "qualification": {
+      "queries": 6,
+      "opens": 30
+    },
+    "verification": {
+      "queries": 6,
+      "opens": 30
+    },
+    "context": {
+      "opens": 8,
+      "overlap_leads_per_funder": 2,
+      "maximum_edges": 2
+    },
+    "total_source_open_attempts": 114,
+    "correction_cycles": 2,
+    "routine_invocations": 24,
+    "council": {
+      "members": 6,
+      "synthesizers": 2,
+      "adversarial_reviewers": 4,
+      "invocations": 12,
+      "repair_invocations": 3,
+      "maximum_total_invocations": 39,
+      "triggers": [
+        "user_request",
+        "material_policy_change",
+        "consequential_unresolved_conflict",
+        "unfamiliar_material_decision_rules"
+      ]
+    },
+    "notes": "Adjustable pilot ceilings, not quality thresholds. Failed/partial observed work counts. Research budgets are shared. Packets disclose remaining allowances. Runtime panel dispatch is host-managed; limited material repair requires three actual recorded fresh checks/correction steps and keeps the original twelve reports. No model API client."
+  },
+  "prepared_at": "2026-12-08T06:39:31.440321+00:00",
+  "remaining_budget": {
+    "routine_calls": 18,
+    "total_calls": 33,
+    "panel_repair_calls": 3,
+    "shared_open_attempts": 111,
+    "shared_queries": 31,
+    "role_open_attempts": 0,
+    "role_queries": 0
+  },
+  "budget_class": "routine",
+  "no_retrieval_reason": null,
+  "inputs": {
+    "cases": {
+      "need": {
+        "id": "need",
+        "title": "Support coastal monitoring by applicant status unknown.",
+        "brief": "Support coastal monitoring by applicant status unknown.\n",
+        "revision": 1,
+        "deps": []
+      },
+      "cases": [
+        {
+          "id": "case-aurora",
+          "funder": {
+            "name": "Synthetic Aurora Fund",
+            "origin": "public_discovery",
+            "aliases": [
+              "Fonds Aurore Synthetique"
+            ]
+          },
+          "evidence": [
+            {
+              "id": "e-offer",
+              "locator": "https://example.org/aurora/current-offer",
+              "passage": "Synthetic 2026 offer supports monitoring costs. Questions use the published route; applicant legal form remains to check. Official fictional identity statement: Synthetic Aurora Fund and Fonds Aurore Synthetique name the same legal funder.",
+              "opened_at": "2026-12-06",
+              "source_date": "2026-12-01",
+              "retrieval": "success",
+              "content_revision": "1",
+              "deps": []
+            }
+          ],
+          "claims": [
+            {
+              "id": "c-offer",
+              "statement": "A current official synthetic offer funds monitoring costs; this applicant's eligibility remains unknown.",
+              "scope": "2026 Aurora monitoring offer",
+              "classification": "fact",
+              "limits": "No past awards verified; an open offer does not prove applicant eligibility.",
+              "deps": [
+                "e-offer"
+              ]
+            },
+            {
+              "id": "c-identity",
+              "statement": "Synthetic Aurora Fund and Fonds Aurore Synthetique are the same legal funder.",
+              "scope": "Funder identity",
+              "classification": "fact",
+              "limits": "Fictional official identity evidence only.",
+              "deps": [
+                "e-offer"
+              ]
+            }
+          ],
+          "funding_examples": [],
+          "routes": [
+            {
+              "id": "r-offer",
+              "type": "published_inquiry",
+              "status": "published_inquiry",
+              "usable": true,
+              "scope": "2026 Aurora monitoring offer",
+              "deps": [
+                "c-offer"
+              ]
+            }
+          ],
+          "opportunities": [
+            {
+              "id": "o-offer",
+              "name": "2026 monitoring offer",
+              "status": "open",
+              "status_checked_at": "2026-12-06",
+              "funded_purpose": "Monitoring costs",
+              "terms": "Applicant legal form requires clarification; published question route is usable.",
+              "route_id": "r-offer",
+              "deps": [
+                "c-offer",
+                "r-offer"
+              ]
+            }
+          ],
+          "decisions": [
+            {
+              "id": "d-offer",
+              "revision": 1,
+              "outcome": "current_opportunity",
+              "scope": "2026 Aurora monitoring offer",
+              "evidence_basis": "verified_current_offer",
+              "funded_precedent": "unknown",
+              "Action": "Ask the Manager whether to approve an inquiry about this applicant's legal status through the published question route.",
+              "Why Review": "A relevant current offer and question route are documented; applicant eligibility needs clarification.",
+              "strategic_value": {
+                "level": "relevant",
+                "reason": "Funds the requested monitoring costs."
+              },
+              "urgency": {
+                "level": "routine",
+                "basis": "No verified application deadline.",
+                "date": null
+              },
+              "unknowns": [
+                "Applicant legal form",
+                "Prior comparable awards"
+              ],
+              "manager_step": {
+                "question": "Does this applicant's legal form qualify?",
+                "route": "Published question route",
+                "risk": "Applicant status unverified",
+                "timing": "No verified deadline"
+              },
+              "display": {
+                "Opportunity": "2026 monitoring offer",
+                "Access path": "Published question route",
+                "Verified support type": "Monitoring project costs",
+                "Timing": "Current offer checked 2026-12-06; no verified deadline",
+                "Relationship status": "No relationship evidence"
+              },
+              "deps": [
+                "o-offer",
+                "c-offer",
+                "c-identity"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "case-estuary",
+          "funder": {
+            "name": "Synthetic Estuary Trust",
+            "origin": "public_discovery",
+            "aliases": []
+          },
+          "evidence": [
+            {
+              "id": "e-award",
+              "locator": "https://example.org/estuary/award",
+              "passage": "Synthetic university received a restricted monitoring grant in 2021.",
+              "opened_at": "2026-12-06",
+              "source_date": "2021-06-01",
+              "retrieval": "success",
+              "content_revision": "1",
+              "deps": []
+            }
+          ],
+          "claims": [
+            {
+              "id": "c-award",
+              "statement": "The funder made a restricted monitoring project grant to a university in 2021.",
+              "scope": "2021 university monitoring award",
+              "classification": "fact",
+              "limits": "Historical support does not establish current access or this applicant's eligibility.",
+              "deps": [
+                "e-award"
+              ]
+            }
+          ],
+          "funding_examples": [
+            {
+              "id": "a-award",
+              "recipient": "Synthetic Coast University",
+              "activity": "Coastal monitoring",
+              "support_type": "restricted project grant",
+              "award_date": "2021",
+              "deps": [
+                "c-award"
+              ]
+            }
+          ],
+          "routes": [],
+          "opportunities": [],
+          "decisions": [
+            {
+              "id": "d-award",
+              "revision": 1,
+              "outcome": "radar",
+              "scope": "Future monitoring mechanism from Estuary Trust",
+              "evidence_basis": "verified_award",
+              "Action": "Review the official program page when a successor monitoring call is announced, or on the fallback date.",
+              "Why Review": "Historical fit is documented; no current route has been verified.",
+              "strategic_value": {
+                "level": "relevant",
+                "reason": "Past support matches coastal monitoring."
+              },
+              "urgency": {
+                "level": "routine",
+                "basis": "No current call or deadline verified.",
+                "date": null
+              },
+              "unknowns": [
+                "Current access",
+                "Applicant eligibility"
+              ],
+              "revisit": {
+                "trigger": "Official successor monitoring-call notice",
+                "source": "https://example.org/estuary/programs",
+                "fallback_date": "2027-03-01"
+              },
+              "display": {
+                "Opportunity": "Historical monitoring award; successor unknown",
+                "Verified support type": "Restricted project support",
+                "Timing": "2021 award; no current application dates"
+              },
+              "deps": [
+                "a-award",
+                "c-award"
+              ]
+            }
+          ]
+        }
+      ],
+      "shared_evidence": []
+    },
+    "tracker": {
+      "date": "2026-12-06",
+      "source": "inputs/tracker.csv",
+      "columns": [
+        "Row ID",
+        "Funder",
+        "Opportunity",
+        "Description & Fit",
+        "Verified support type",
+        "Access path",
+        "Action",
+        "Why Review"
+      ],
+      "rows": [
+        {
+          "Row ID": "SYN-001",
+          "Funder": "Fonds Aurore Synthetique",
+          "Opportunity": "Historical 2020 equipment grant",
+          "Description & Fit": "Historical equipment purpose",
+          "Verified support type": "Restricted equipment support",
+          "Access path": "Old access information",
+          "Action": "Old action",
+          "Why Review": "Old reason"
+        },
+        {
+          "Row ID": "SYN-002",
+          "Funder": "Synthetic Estuary Foundation",
+          "Opportunity": "Historical monitoring award",
+          "Description & Fit": "Historical monitoring purpose",
+          "Verified support type": "Restricted project grant",
+          "Access path": "Unknown",
+          "Action": "Review the official program page when a successor monitoring call is announced, or on the fallback date.",
+          "Why Review": "Historical fit is documented; no current route has been verified."
+        }
+      ]
+    },
+    "decisions": [
+      "d-offer",
+      "d-award"
+    ],
+    "source_approvals": [
+      {
+        "gate": "source",
+        "target_id": "d-offer",
+        "decision": "evidence_matches",
+        "mode": "fixture",
+        "attribution": "Synthetic person",
+        "observed_at": "2026-12-06",
+        "host_event_ref": "fixture-event",
+        "fingerprint": "c2fb0ff150fa918e152ddfbd1bc95e2c8b2c7da3562a854f50b72900733b1406",
+        "policy": "cb3808238454862808872e620636aaff36b937773c362565dc390b977bad1759",
+        "recorded_at": "2026-12-08T06:39:31.418530+00:00",
+        "reply": "evidence matches",
+        "displayed_scope": "2026 Aurora monitoring offer",
+        "raw_reply_audit_ref": "fixture-event"
+      },
+      {
+        "gate": "source",
+        "target_id": "d-award",
+        "decision": "evidence_matches",
+        "mode": "fixture",
+        "attribution": "Synthetic person",
+        "observed_at": "2026-12-06",
+        "host_event_ref": "fixture-event",
+        "fingerprint": "685d8ece0b4c85a83ebc3da6cb8c52db7e840dcfca996725e7ae5a24238de622",
+        "policy": "cb3808238454862808872e620636aaff36b937773c362565dc390b977bad1759",
+        "recorded_at": "2026-12-08T06:39:31.427959+00:00",
+        "reply": "evidence matches",
+        "displayed_scope": "Future monitoring mechanism from Estuary Trust",
+        "raw_reply_audit_ref": "fixture-event"
+      }
+    ],
+    "supplied_context": {
+      "availability": "mock",
+      "extractions": [],
+      "originals": []
+    },
+    "prior_reconciliation": {
+      "proposals": [],
+      "dispositions": []
+    },
+    "decision_fingerprints": {
+      "d-offer": "c2fb0ff150fa918e152ddfbd1bc95e2c8b2c7da3562a854f50b72900733b1406",
+      "d-award": "685d8ece0b4c85a83ebc3da6cb8c52db7e840dcfca996725e7ae5a24238de622"
+    },
+    "tracker_fingerprint": "2f52d038fd9ac442dae6da63da1fe71cf9809bfdba75c9e57f064faa04072f83",
+    "correction_findings": [],
+    "corrections": [],
+    "corrections_to_verify": []
+  },
+  "input_fingerprint": "0bab748706322039138112d109ea1a2fcd74f82eacca8266935fd0db5d83f817",
+  "targets": {},
+  "output_contract": {
+    "template": {
+      "result": {
+        "input_scope": [],
+        "proposals": [],
+        "dispositions": []
+      },
+      "usage": {
+        "queries": 0,
+        "open_attempts": 0
+      },
+      "limits": [],
+      "correction_resolutions": []
+    },
+    "json_schema": {
+      "type": "object",
+      "required": [
+        "result",
+        "usage",
+        "limits"
+      ],
+      "properties": {
+        "usage": {
+          "$ref": "#/$defs/usage"
+        },
+        "limits": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "result": {
+          "$ref": "#/$defs/proposals"
+        },
+        "correction_resolutions": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/correction_resolution"
+          }
+        }
+      },
+      "$schema": "https://json-schema.org/draft/2020-12/schema",
+      "$defs": {
+        "usage": {
+          "type": "object",
+          "properties": {
+            "queries": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "open_attempts": {
+              "type": "integer",
+              "minimum": 0
+            }
+          },
+          "required": [
+            "queries",
+            "open_attempts"
+          ],
+          "additionalProperties": true,
+          "description": "Actual invocation report; failures count. No fabricated billing/token usage."
+        },
+        "proposals": {
+          "type": "object",
+          "properties": {
+            "input_scope": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "proposals": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/proposal"
+              }
+            },
+            "dispositions": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/disposition"
+              }
+            }
+          },
+          "required": [
+            "input_scope",
+            "proposals",
+            "dispositions"
+          ],
+          "additionalProperties": true,
+          "description": "input_scope exactly equals packet.inputs.decisions. Account for every input once. Subset replacement preserves other current dispositions. Fresh reconciliation reviews the entire disposition set, including unchanged and hold."
+        },
+        "proposal": {
+          "type": "object",
+          "properties": {
+            "id": {
+              "type": "string"
+            },
+            "kind": {
+              "enum": [
+                "Add",
+                "Update"
+              ]
+            },
+            "target_row_id": {
+              "type": "string"
+            },
+            "decision_id": {
+              "type": "string"
+            },
+            "decision_fingerprint": {
+              "type": "string"
+            },
+            "tracker_fingerprint": {
+              "type": "string"
+            },
+            "match_basis": {
+              "type": "string"
+            },
+            "Action": {
+              "type": "string"
+            },
+            "Why Review": {
+              "type": "string"
+            },
+            "changes": {
+              "type": "object",
+              "minProperties": 1,
+              "additionalProperties": {
+                "$ref": "#/$defs/change"
+              }
+            }
+          },
+          "required": [
+            "id",
+            "kind",
+            "decision_id",
+            "decision_fingerprint",
+            "tracker_fingerprint",
+            "match_basis",
+            "Action",
+            "Why Review",
+            "changes"
+          ],
+          "additionalProperties": true,
+          "description": "Use packet decision_fingerprints and tracker_fingerprint. One proposal per material decision/target. Update requires existing target. Add old values are null. Preserve exact owner Action/Why Review in proposal and resulting row. Preserve historical Opportunity, Description & Fit, Verified support type, Recipient, Amount, Award date, Project dates; access changes belong in access field or dated note."
+        },
+        "change": {
+          "type": "object",
+          "properties": {
+            "old": {},
+            "new": {},
+            "reason": {
+              "type": "string"
+            },
+            "decision_refs": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            }
+          },
+          "required": [
+            "old",
+            "new",
+            "reason",
+            "decision_refs"
+          ],
+          "additionalProperties": true,
+          "description": "Old equals exact dated snapshot value; absent fields use null. New must differ. Historical fields need owner evidence-backed supersession."
+        },
+        "disposition": {
+          "type": "object",
+          "properties": {
+            "decision_id": {
+              "type": "string"
+            },
+            "decision_fingerprint": {
+              "type": "string"
+            },
+            "tracker_fingerprint": {
+              "type": "string"
+            },
+            "kind": {
+              "enum": [
+                "proposal",
+                "unchanged",
+                "hold"
+              ]
+            },
+            "reason": {
+              "type": "string"
+            },
+            "proposal_id": {
+              "type": "string"
+            },
+            "row_id": {
+              "type": "string"
+            },
+            "question": {
+              "type": "string"
+            },
+            "owner": {
+              "enum": [
+                "funding-reviewer",
+                "tracker-reviewer"
+              ]
+            }
+          },
+          "required": [
+            "decision_id",
+            "decision_fingerprint",
+            "tracker_fingerprint",
+            "kind",
+            "reason"
+          ],
+          "additionalProperties": true,
+          "description": "Exactly one per selected decision. Proposal references its patch; unchanged identifies matched existing row and exact current Action/Why Review; hold identifies exact conflict/question and responsible owner. All bind current research and tracker versions."
+        },
+        "correction_resolution": {
+          "type": "object",
+          "properties": {
+            "id": {
+              "type": "string"
+            },
+            "disposition": {
+              "enum": [
+                "addressed",
+                "hold",
+                "superseded"
+              ]
+            },
+            "reason": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "id",
+            "disposition",
+            "reason"
+          ],
+          "additionalProperties": true,
+          "description": "Author addresses each delivered inputs.corrections item exactly once. Addressed/superseded is awaiting fresh verification, not closed."
+        }
+      }
+    },
+    "instruction": "Write only the output object matching this schema. All required evidence/dependency/patch fields are described here. Never claim an unperformed open or human decision. No expected test answers are included."
+  },
+  "dispatch": {
+    "required": "actual fresh agent",
+    "status": "prepared_only",
+    "output": "work/active/tracker-reviewer/output.json",
+    "permissions": "instruction-based unless host separately verifies enforcement"
+  },
+  "focused_test_note": "Fictional identity-match role test. Upstream reviews and approvals are deterministic fixtures, not actual human or model reviews. Execute only this role against the actual supplied records."
+}

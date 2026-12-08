@@ -1,0 +1,74 @@
+{
+  "normal": {
+    "model_invocations": 12,
+    "rejected_attempts": 3,
+    "funder_decisions": [
+      [
+        "Fictional Lantern Shoal Fund",
+        [
+          [
+            "decision-lantern-coastal-data",
+            "current_opportunity"
+          ]
+        ]
+      ],
+      [
+        "Fictional Reedbank Trust",
+        [
+          [
+            "decision-reedbank-relationship",
+            "relationship_development"
+          ]
+        ]
+      ]
+    ],
+    "proposals": [
+      "Add",
+      "Update"
+    ],
+    "fixture_accepted": 2,
+    "queries": 0,
+    "fixture_page_inspections": 18,
+    "missing_dispositions": [],
+    "final_validation": {
+      "valid": true,
+      "note": "Structural/dependency validation only; source truth and host/human provenance require review."
+    }
+  },
+  "closed-offer": {
+    "model_invocations": 10,
+    "rejected_attempts": 1,
+    "funder_decisions": [
+      [
+        "Fictional Reedbank Trust",
+        [
+          [
+            "reedbank-decision",
+            "relationship_development"
+          ]
+        ]
+      ],
+      [
+        "Fictional Lantern Shoal Fund",
+        [
+          [
+            "lantern-decision",
+            "exclude_scope"
+          ]
+        ]
+      ]
+    ],
+    "proposals": [
+      "Update",
+      "Add"
+    ],
+    "fixture_accepted": 2,
+    "queries": 0,
+    "fixture_page_inspections": 14,
+    "missing_dispositions": [],
+    "final_validation": {
+      "valid": true,
+      "note": "Structural/dependency validation only; source truth and host/human provenance require review."
+    }
+  }
+}
