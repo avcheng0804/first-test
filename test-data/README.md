@@ -1,6 +1,6 @@
 # Milestone 4 test data
 
-All organizations, places, records and replies here are invented. The only email is `questions@example.org`. No phone numbers, personal names, credentials or real project records are included. The example.org pages are labels for local HTML, not websites to visit.
+All organizations, places, records and replies here are made up. The only email is `questions@example.org`. There are no real personal details or credentials. The example.org URLs stand for local HTML files; do not visit them.
 
 ## Run it
 
@@ -29,7 +29,7 @@ For deterministic checks, run `python3 -m unittest discover -s tests -v`. This i
 | Source and final tracker replies | Researcher | Coordinator after required checks | Plain exact-label replies, stored as JSON script inputs here | No external account | `*/human-replies.json`; host binds each to the displayed version using the normal event contract |
 | Actual runtime capabilities, date and applicant ID | Host | Helpers | Capabilities JSON and CLI arguments | Model runtime may need the instructor's own login | Generated honestly by `prepare_test_run.py`; fixed fictional date and applicant ID |
 
-The design and expected results are configuration/check material, not research inputs. The separate Claude demo is outside this assignment. No expected results are included in worker packets.
+Agents do not receive the expected answers listed here. The separate Claude demo is outside this assignment.
 
 ## Cases
 
@@ -82,4 +82,4 @@ Each case has the same files. The normal case should reach checked proposed chan
 
 `tests/test_milestone4.py` validates the JSON, matching brief/context copies, exact tracker header, one changed file per tricky case, source-path bounds, fixture-only packets, stale packet rejection and new-run protection. Full-suite tests also cover source gates, ambiguous replies, failed opens, history preservation and source-count recovery. `milestone-4/results.md` records what was actually run and what remains untested.
 
-Data creation is a separate change set from the system's test-mode adapter and revision log. Source files and historical outputs remain intact. A successful fake reply is never a real source pass, final tracker approval or Manager decision.
+The test data was saved separately from the system changes. Original source files and outputs are preserved. Scripted test replies do not count as my approval or a Manager decision.
