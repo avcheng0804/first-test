@@ -19,7 +19,7 @@ Started 8 December 2026. Current remote starting point: `f134bbd`. Confirmed gra
 - [x] Normal and withdrawn-call runs completed with actual fresh workers and labeled fixture gates.
 - [x] Eight revision rows record failures, fixes, reruns and the unresolved OpenCode limit.
 - [x] All 80 deterministic checks pass; final run artifacts, privacy and public-packet separation checked.
-- [ ] GitHub contains the checked final files.
+- [x] GitHub contains the checked final files. All 111 changed file blobs matched the reviewed local files; all 103 untouched remote files were preserved. See [the Milestone 4 pull request](https://github.com/avcheng0804/first-test/pull/1).
 
 ## Scope
 
