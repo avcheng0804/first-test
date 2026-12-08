@@ -13,6 +13,10 @@ Revision 2 adds broader public discovery, current official calls, scoped relatio
 - [Data and command contracts](spec/run-contract-v2.md)
 - [Gather project and relationship context](spec/context-intake-v2.md)
 
+## Milestone 4
+
+Start with [fictional test inputs](test-data/README.md), [the plan](milestone-4/plan.md), [feedback response](milestone-4/feedback.md), and [observed test results](milestone-4/results.md). `/run-test normal` runs the same roles against local fictional website responses. The [Revision Log](run-note.md#revision-log) records changes and rerun results. Scripted fixture replies do not count as real human approvals.
+
 ## Use the original project in OpenCode
 
 OpenCode needs an available model connection, local Python 3 and Git. The intake helper uses Git to check that its private output paths are ignored. The current checks use Python 3.12.16 and OpenCode 1.19.6. Start OpenCode **from this repository folder**. In its chat, enter:
@@ -33,7 +37,7 @@ The helper CLI prepares, checks and renders files. It **does not call a model**.
 
 ## Original run preserved
 
-The [Milestone 2 design](design/milestone-2-final.md), historical `sources/`, `drafts/`, `outputs/`, [run note](run-note.md), [events](run-events.md) and [build check](build-check.md) are unchanged. Four source-passed records produced three Adds and one Update; final tracker acceptance remains pending. The consolidated Biodiversidad record awaits a fresh source check. These are historical statuses, not results of revision 2.
+The [Milestone 2 design](design/milestone-2-final.md), historical `sources/`, `drafts/`, `outputs/`, [events](run-events.md) and [build check](build-check.md) are unchanged. The historical [run note](run-note.md) text is preserved, with the Milestone 4 Revision Log appended. Four source-passed records produced three Adds and one Update; final tracker acceptance remains pending. The consolidated Biodiversidad record awaits a fresh source check. These are historical statuses, not results of revision 2.
 
 That original run used fresh Codex agents in ChatGPT Work Mode. OpenCode 1.19.6 loaded its configuration; it did not perform that model run or enforce the Codex workers' access. New configuration and helper tests do not turn it into a completed live evaluation.
 

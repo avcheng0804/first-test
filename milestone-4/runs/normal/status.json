@@ -1,0 +1,85 @@
+{
+  "mode": "fixture",
+  "dispatch": "host-managed; preparation is not execution",
+  "invocations_recorded": 12,
+  "council_invocations_recorded": 0,
+  "decisions": [
+    {
+      "id": "decision-lantern-coastal-data",
+      "name": "Fictional Lantern Shoal Fund",
+      "outcome": "current_opportunity",
+      "source_checks_current": true,
+      "qualification_current": true,
+      "evidence_gate_current": true,
+      "human_evidence_decision": "evidence_matches",
+      "next": "reconciliation"
+    },
+    {
+      "id": "decision-reedbank-relationship",
+      "name": "Fictional Reedbank Trust",
+      "outcome": "relationship_development",
+      "source_checks_current": true,
+      "qualification_current": true,
+      "evidence_gate_current": true,
+      "human_evidence_decision": "evidence_matches",
+      "next": "reconciliation"
+    }
+  ],
+  "proposals": [
+    {
+      "id": "proposal-lantern-coastal-data",
+      "kind": "Add",
+      "current": true,
+      "review_current": true,
+      "human_tracker_decision": "accept",
+      "accepted": true
+    },
+    {
+      "id": "proposal-reedbank-relationship",
+      "kind": "Update",
+      "current": true,
+      "review_current": true,
+      "human_tracker_decision": "accept",
+      "accepted": true
+    }
+  ],
+  "remaining_budget": {
+    "routine_calls": 12,
+    "total_calls": 27,
+    "panel_repair_calls": 3,
+    "shared_open_attempts": 96,
+    "shared_queries": 32
+  },
+  "usage_blocker": null,
+  "reviewed_holds": [],
+  "dispositions": [
+    {
+      "decision_id": "decision-lantern-coastal-data",
+      "decision_fingerprint": "3dba281e3325366c2c32f07b0e104c0ec3f7b947c00980d1a23fcbc9bcc615fc",
+      "tracker_fingerprint": "e99f347e8b3c16ad0d39e6af23f5b431efbcc10157ac01d8edd02d258417b891",
+      "kind": "proposal",
+      "proposal_id": "proposal-lantern-coastal-data",
+      "reason": "Current fixture source event matches the selected decision fingerprint and displayed scope. The current Coastal Data Call is absent from the snapshot and differs from MOCK-101's historical equipment award; a separate Add preserves that historical record."
+    },
+    {
+      "decision_id": "decision-reedbank-relationship",
+      "decision_fingerprint": "4b9e2b824c740858c5cd315437bc03c146b2b2b251769e351ede5bc86f601b96",
+      "tracker_fingerprint": "e99f347e8b3c16ad0d39e6af23f5b431efbcc10157ac01d8edd02d258417b891",
+      "kind": "proposal",
+      "proposal_id": "proposal-reedbank-relationship",
+      "row_id": "MOCK-102",
+      "reason": "Current fixture source event matches the selected decision fingerprint and displayed scope. Exact funder and original relationship-note identity support an Update of the existing grouped historical record. Four current evidence, access and decision fields change; historical and unrelated fields remain exact."
+    }
+  ],
+  "retired_decisions": [],
+  "obsolete_proposals": [],
+  "corrections": [],
+  "missing_dispositions": [],
+  "next_required": "all current inputs accounted for: proposed content accepted/held, unchanged records checked, conflicts held as recorded; no live tracker write or Manager approval implied",
+  "limits": {
+    "source_truth": "not mechanically proven",
+    "human_events": "host-observed attribution required",
+    "fixture_completion": "never real human completion",
+    "context": "mock"
+  }
+}

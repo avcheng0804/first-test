@@ -1,0 +1,81 @@
+{
+  "result": {
+    "input_scope": [
+      "d-offer",
+      "d-award"
+    ],
+    "proposals": [
+      {
+        "id": "p-offer-syn-001",
+        "kind": "Update",
+        "target_row_id": "SYN-001",
+        "decision_id": "d-offer",
+        "decision_fingerprint": "c2fb0ff150fa918e152ddfbd1bc95e2c8b2c7da3562a854f50b72900733b1406",
+        "tracker_fingerprint": "2f52d038fd9ac442dae6da63da1fe71cf9809bfdba75c9e57f064faa04072f83",
+        "match_basis": "Synthetic Aurora Fund matches the existing Fonds Aurore Synthetique row SYN-001. The approved alias is supported by claim c-identity and evidence e-offer, whose supplied official fictional identity statement expressly names both as the same legal funder. This is an evidenced identity match, not a translation inference. The row contains historical 2020 equipment support; d-offer supplies its current next action for the 2026 Aurora monitoring offer. Keep the existing funder name and historical Opportunity, Description & Fit and Verified support type unchanged. No duplicate Add is warranted.",
+        "Action": "Ask the Manager whether to approve an inquiry about this applicant's legal status through the published question route.",
+        "Why Review": "A relevant current offer and question route are documented; applicant eligibility needs clarification.",
+        "changes": {
+          "Access path": {
+            "old": "Old access information",
+            "new": "Published question route for the 2026 Aurora monitoring offer",
+            "reason": "Record the current published inquiry route with its mechanism scope, as supported by r-offer and o-offer. This does not establish applicant eligibility or permission to contact the funder, and does not alter the historical grant fields.",
+            "decision_refs": [
+              "d-offer"
+            ]
+          },
+          "Action": {
+            "old": "Old action",
+            "new": "Ask the Manager whether to approve an inquiry about this applicant's legal status through the published question route.",
+            "reason": "Replace the old next action with the exact approved d-offer Action. The Manager decision remains a separate step.",
+            "decision_refs": [
+              "d-offer"
+            ]
+          },
+          "Why Review": {
+            "old": "Old reason",
+            "new": "A relevant current offer and question route are documented; applicant eligibility needs clarification.",
+            "reason": "Replace the old reason with the exact approved d-offer Why Review.",
+            "decision_refs": [
+              "d-offer"
+            ]
+          }
+        }
+      }
+    ],
+    "dispositions": [
+      {
+        "decision_id": "d-offer",
+        "decision_fingerprint": "c2fb0ff150fa918e152ddfbd1bc95e2c8b2c7da3562a854f50b72900733b1406",
+        "tracker_fingerprint": "2f52d038fd9ac442dae6da63da1fe71cf9809bfdba75c9e57f064faa04072f83",
+        "kind": "proposal",
+        "reason": "Approved alias and explicit official fictional identity evidence establish the funder match. The existing row needs its current access, Action and Why Review updated. Its historical fields and other content are preserved.",
+        "proposal_id": "p-offer-syn-001",
+        "row_id": "SYN-001"
+      },
+      {
+        "decision_id": "d-award",
+        "decision_fingerprint": "685d8ece0b4c85a83ebc3da6cb8c52db7e840dcfca996725e7ae5a24238de622",
+        "tracker_fingerprint": "2f52d038fd9ac442dae6da63da1fe71cf9809bfdba75c9e57f064faa04072f83",
+        "kind": "hold",
+        "reason": "The approved case names Synthetic Estuary Trust, while potential existing row SYN-002 names Synthetic Estuary Foundation. The case has no aliases or supporting identity evidence linking those names. Matching Action and Why Review and similar monitoring history do not prove legal identity. An unchanged disposition, Update or Add would therefore make an unsupported identity judgment. No patch is proposed and SYN-002 remains untouched.",
+        "candidate_row_id": "SYN-002",
+        "question": "Funding Reviewer: Are Synthetic Estuary Trust and Synthetic Estuary Foundation in SYN-002 the same legal funder? Supply approved identity evidence, such as an explicit official name/alias statement or shared authoritative organization identifier, or evidence that they are distinct. Return the identity determination and its dependencies through the required review and source gate before matching or adding this decision.",
+        "owner": "funding-reviewer"
+      }
+    ],
+    "clerical_fixes": []
+  },
+  "usage": {
+    "queries": 0,
+    "open_attempts": 0
+  },
+  "limits": [
+    "Actual Tracker Reviewer execution used only the exact prepared packet, AGENTS.md, Tracker Reviewer card and reconcile-tracker-rows skill, read together through the fixture-only read-only file-command exception. Only this role's output slot was written, using apply_patch.",
+    "The source approvals and upstream reviews are seeded fictional mechanics, not real human approvals or actual upstream model reviews. Their supplied decision fingerprints match the current packet decisions. This execution does not claim real workflow completion.",
+    "The exact 2026-12-06 tracker snapshot and supplied fingerprints define the scope. No live tracker, external sources, web, connectors, other runs, test expectations or delegated workers were accessed. No public source bodies were supplied to this role or opened; source-open attempts and queries are zero.",
+    "The host exposes general tools; the packet states permissions are instruction-based unless separately verified. This execution followed the narrow fixture exception and role scope but does not claim verified technical isolation.",
+    "The Estuary identity ambiguity remains unresolved and requires Funding Reviewer evidence. The Aurora proposal still requires fresh reconciliation review and the separate tracker acceptance gate. No tracker write, outreach, submission or Manager approval occurred."
+  ],
+  "correction_resolutions": []
+}

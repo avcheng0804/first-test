@@ -47,3 +47,13 @@ Context intake is host-managed. When the user authorizes connected-source resear
 Use `config/pilot-v2.json` for effort limits and the packet's remaining allowance before dispatch. Partial and rejected calls still count. An honest checked search can end with no supported results; never invent a human acceptance for a nonexistent patch. Report actual available tools, invoked agents, source-open attempts, unfinished work and costs when exposed. Configuration loading, helper tests, model execution, human completion and useful results are separate evidence levels.
 
 Ordinary runs use fresh stage checks. For a material unresolved policy/strategy choice or an explicit request, follow `design/review-protocol-v2.md`: independent whole-task council proposals, fresh synthesis, separate fresh adversarial review, different fresh synthesis. Do not substitute specialist task splitting or majority voting for that process. Never simulate missing workers.
+
+## Offline coursework tests
+
+`/run-test` uses only the selected fictional `test-data/` case. The host prepares an explicitly labeled fixture run, with original HTML page bodies in the authorized public roles' packets. Workers inspect those bodies instead of searching or fetching the internet; each inspected document counts as a fixture source-open attempt. A successful fixture read does not claim current web verification. No expected answers are worker inputs. Tracker roles do not receive public-source bodies.
+
+Fresh Codex workers may read their exact handbook, card, assigned skill and packet through read-only file commands naming only those exact paths when a native file reader is unavailable. Bounded repeat reads of the same file are allowed to recover truncated output. This narrow fixture-only host adaptation grants no other shell use, path search or access. Output is still restricted to their own slot. OpenCode permissions remain unchanged. Report the host and instruction-based limits.
+
+The host may use the scripted fictional reviewer replies only in fixture mode and only after the normal review prerequisites pass. Those replies never count as this user's decisions or as real workflow completion. Source and tracker gates, stale-version guards and correction rules remain active. A tricky case may end at an explicit hold.
+
+Qualification Reviewer receives the checked cases and Source Checker observations, not the offline HTML corpus. Its current policy gives it zero new retrieval attempts. It returns new source questions to Funding Reviewer/Source Checker. Tracker roles also receive no corpus.

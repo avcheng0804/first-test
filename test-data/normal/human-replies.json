@@ -1,0 +1,12 @@
+{
+  "mode": "fixture",
+  "attribution": "Fictional reviewer script; not the user",
+  "source": {
+    "reply": "Evidence matches",
+    "condition": "Use only after fresh source and qualification checks pass for the displayed current version."
+  },
+  "tracker": {
+    "reply": "Accept",
+    "condition": "Use only after fresh reconciliation passes. No real tracker write or Manager approval."
+  }
+}

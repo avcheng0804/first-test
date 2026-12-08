@@ -1,6 +1,12 @@
 # Revision 2: build and evidence
 
-## Current checkpoint: 7 December 2026
+## Current checkpoint: 8 December 2026
+
+Milestone 4 adds fictional input sets, an offline test command, clearer machine-field contracts, supported alias matching and a zero-retrieval Qualification Reviewer. Two full fictional runs completed with fresh Codex workers and explicitly scripted fixture replies. All 80 deterministic tests pass. Rejected attempts and successful reruns remain in [the test record](../milestone-4/results.md).
+
+The instructor's graded baseline is `3696a13`. The appended [Revision Log](../run-note.md#revision-log) maps feedback and observed fixes. An actual OpenCode `/run` attempt hit service and free-usage errors before model output, so live OpenCode permission enforcement and the Balearic comparison remain unresolved. No real human gate, outreach or tracker edit is claimed.
+
+## Previous checkpoint: 7 December 2026
 
 The original system now requires coordinator intake from primary project, partner and relationship records. It separates a public discovery brief from scoped review context, retains source dates and coverage gaps, and exports files into ignored work paths. The helper validates supplied data; it does not retrieve records, establish source truth or approve a human gate.
 
