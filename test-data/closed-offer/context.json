@@ -1,0 +1,50 @@
+{
+  "public_safe": true,
+  "availability": "mock",
+  "records": [
+    {
+      "id": "mock-design",
+      "statement": "The fictional team proposes one public coastal map and two community workshops using existing data.",
+      "source": "fixture:project-design",
+      "observed_at": "2026-12-08",
+      "event_date": "2026-12-01",
+      "status": "proposed",
+      "limits": "Budget and delivery dates are not confirmed.",
+      "source_excerpt": "Propose one map and two workshops using existing data. Confirm budget and dates later.",
+      "evidence_kind": "project_design"
+    },
+    {
+      "id": "mock-demand",
+      "statement": "A fictional community group requested a map to guide workshop discussion; no delivery commitment is recorded.",
+      "source": "fixture:partner-note",
+      "observed_at": "2026-12-08",
+      "event_date": "2026-12-02",
+      "status": "request recorded",
+      "limits": "A request is not an agreed deliverable.",
+      "source_excerpt": "A map would help our workshop discussion. Delivery has not been agreed.",
+      "category": "partner_demand"
+    },
+    {
+      "id": "mock-relationship",
+      "statement": "The fictional team planned to ask for an introduction to Fictional Reedbank Trust. No completed introduction or invitation is recorded.",
+      "source": "fixture:relationship-note",
+      "observed_at": "2026-12-08",
+      "event_date": "2026-12-03",
+      "status": "planned introduction",
+      "limits": "MOCK_RELATIONSHIP_ONLY: no completed contact, willingness, invitation or permission to contact.",
+      "source_excerpt": "We could ask for an introduction to Fictional Reedbank Trust. This has not happened.",
+      "category": "relationships"
+    },
+    {
+      "id": "mock-constraints",
+      "statement": "The fictional team must use existing satellite data. The budget and delivery dates remain undecided.",
+      "source": "fixture:delivery-note",
+      "observed_at": "2026-12-08",
+      "event_date": "unknown",
+      "status": "planning constraint",
+      "limits": "No approved budget or dates.",
+      "source_excerpt": "Use existing data. Do not promise a new data product or dates before approval.",
+      "category": "delivery_constraints"
+    }
+  ]
+}

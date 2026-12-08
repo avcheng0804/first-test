@@ -1,0 +1,147 @@
+{
+  "version": 1,
+  "title": "Fictional Tideglass coastal data pilot",
+  "public_brief": {
+    "text": "# Fictional Tideglass coastal data pilot\n\nFind support for a fictional six-month coastal monitoring pilot in the invented Tideglass district. The proposed work would use existing satellite data to produce one public map and run two community workshops. Delivery is not yet agreed; outputs, budget and dates require approval. No new data product or delivery date is promised before approval. The fictional applicant is an independent nonprofit; registration and specific funder eligibility remain unverified. Seek restricted project costs, not a new technology build. The total budget and delivery dates remain undecided. No funder contact or live tracker edit is authorized.\n",
+    "reviewed_for_discovery": true,
+    "reviewed_by": "Test fixture author; public/private separation checked",
+    "limits": [
+      "All facts are invented. This is not a real project or a human source approval."
+    ]
+  },
+  "context": {
+    "public_safe": true,
+    "availability": "mock",
+    "records": [
+      {
+        "id": "mock-design",
+        "statement": "The fictional team proposes one public coastal map and two community workshops using existing data.",
+        "source": "fixture:project-design",
+        "observed_at": "2026-12-08",
+        "event_date": "2026-12-01",
+        "status": "proposed",
+        "limits": "Budget and delivery dates are not confirmed.",
+        "source_excerpt": "Propose one map and two workshops using existing data. Confirm budget and dates later.",
+        "evidence_kind": "project_design"
+      },
+      {
+        "id": "mock-demand",
+        "statement": "A fictional community group requested a map to guide workshop discussion; no delivery commitment is recorded.",
+        "source": "fixture:partner-note",
+        "observed_at": "2026-12-08",
+        "event_date": "2026-12-02",
+        "status": "request recorded",
+        "limits": "A request is not an agreed deliverable.",
+        "source_excerpt": "A map would help our workshop discussion. Delivery has not been agreed.",
+        "category": "partner_demand"
+      },
+      {
+        "id": "mock-relationship",
+        "statement": "The fictional team planned to ask for an introduction to Fictional Reedbank Trust. No completed introduction or invitation is recorded.",
+        "source": "fixture:relationship-note",
+        "observed_at": "2026-12-08",
+        "event_date": "2026-12-03",
+        "status": "planned introduction",
+        "limits": "MOCK_RELATIONSHIP_ONLY: no completed contact, willingness, invitation or permission to contact.",
+        "source_excerpt": "We could ask for an introduction to Fictional Reedbank Trust. This has not happened.",
+        "category": "relationships"
+      },
+      {
+        "id": "mock-constraints",
+        "statement": "The fictional team must use existing satellite data. The budget and delivery dates remain undecided.",
+        "source": "fixture:delivery-note",
+        "observed_at": "2026-12-08",
+        "event_date": "unknown",
+        "status": "planning constraint",
+        "limits": "No approved budget or dates.",
+        "source_excerpt": "Use existing data. Do not promise a new data product or dates before approval.",
+        "category": "delivery_constraints"
+      }
+    ]
+  },
+  "retrieval": {
+    "mode": "mock",
+    "performed_at": "2026-12-08",
+    "scope": "Made-up project, partner, relationship and delivery records.",
+    "limitations": [
+      "No connector or real account was used."
+    ],
+    "reads": [
+      {
+        "id": "mock-read-0",
+        "service": "fixture",
+        "locator": "fixture:project-design",
+        "observed_at": "2026-12-08",
+        "status": "success",
+        "record_ids": [
+          "mock-design"
+        ]
+      },
+      {
+        "id": "mock-read-1",
+        "service": "fixture",
+        "locator": "fixture:partner-note",
+        "observed_at": "2026-12-08",
+        "status": "success",
+        "record_ids": [
+          "mock-demand"
+        ]
+      },
+      {
+        "id": "mock-read-2",
+        "service": "fixture",
+        "locator": "fixture:relationship-note",
+        "observed_at": "2026-12-08",
+        "status": "success",
+        "record_ids": [
+          "mock-relationship"
+        ]
+      },
+      {
+        "id": "mock-read-3",
+        "service": "fixture",
+        "locator": "fixture:delivery-note",
+        "observed_at": "2026-12-08",
+        "status": "success",
+        "record_ids": [
+          "mock-constraints"
+        ]
+      }
+    ]
+  },
+  "coverage": {
+    "project_design": {
+      "status": "reviewed",
+      "record_ids": [
+        "mock-design"
+      ],
+      "reason": "Relevant fictional original is included with limits."
+    },
+    "partner_demand": {
+      "status": "reviewed",
+      "record_ids": [
+        "mock-demand"
+      ],
+      "reason": "Relevant fictional original is included with limits."
+    },
+    "relationships": {
+      "status": "reviewed",
+      "record_ids": [
+        "mock-relationship"
+      ],
+      "reason": "Relevant fictional original is included with limits."
+    },
+    "delivery_constraints": {
+      "status": "reviewed",
+      "record_ids": [
+        "mock-constraints"
+      ],
+      "reason": "Relevant fictional original is included with limits."
+    }
+  },
+  "blockers": [],
+  "open_questions": [
+    "What budget and delivery dates will be approved?",
+    "What registration evidence supports applicant eligibility?"
+  ]
+}
