@@ -2,9 +2,9 @@
 
 ## Current checkpoint: 8 December 2026
 
-Milestone 4 adds fictional input sets, an offline test command, clearer machine-field contracts, supported alias matching and a zero-retrieval Qualification Reviewer. Two full fictional runs completed with fresh Codex workers and explicitly scripted fixture replies. All 80 deterministic tests pass. Rejected attempts and successful reruns remain in [the test record](../milestone-4/results.md).
+Milestone 4 adds made-up inputs and an offline test command. It also fixes unclear output fields, name matching and source access. The normal and withdrawn-call cases passed their final checks in Codex, using scripted test replies. All 80 automated tests passed. Failures and reruns are saved in [the test record](../milestone-4/results.md).
 
-The instructor's graded baseline is `3696a13`. The appended [Revision Log](../run-note.md#revision-log) maps feedback and observed fixes. An actual OpenCode `/run` attempt hit service and free-usage errors before model output, so live OpenCode permission enforcement and the Balearic comparison remain unresolved. No real human gate, outreach or tracker edit is claimed.
+The instructor graded `3696a13`. The [Revision Log](../run-note.md#revision-log) covers his feedback and the new fixes. The OpenCode attempt stopped at provider errors before model output, so its live permissions and the Balearic comparison remain untested. The fictional runs did not approve or change real tracker records.
 
 ## Previous checkpoint: 7 December 2026
 

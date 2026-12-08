@@ -1,54 +1,53 @@
 # Milestone 4 results
 
-Test date: 8 December 2026. Graded baseline: `3696a13`. Implementation starting point: `f134bbd`. The current original workflow was tested, with historical coursework preserved.
+Tested on 8 December 2026. **The normal and withdrawn-call cases passed their final checks. All 80 automated tests also passed.** The live OpenCode run failed before model output because of provider errors.
 
-**Normal and withdrawn-call runs completed through checked tracker proposals and scripted fixture acceptance. All 80 automated tests pass.** The OpenCode live run remains blocked by its provider's service/usage errors. That limit is recorded in the Revision Log, not counted as a successful run.
+## The two runs
 
-## What actually ran
+Both used separate Codex agents in ChatGPT Work Mode. All inputs were made up, including the local HTML pages and scripted approval replies. Those replies were marked `fixture`, meaning test data. They were not my source or tracker decisions.
 
-| Check | Execution | Observed result |
+| Case | Agent attempts | Rejected attempts | Final result |
+| --- | --- | --- | --- |
+| Normal | 12 | 3 | Lantern's open call led to an internal readiness check. Reedbank's past awards and possible introduction led to a relationship check. |
+| Withdrawn call | 10 | 1 | Lantern's call was excluded because it had been withdrawn, despite its future printed deadline. Reedbank's relationship check remained. |
+
+Each run produced one Add and one Update. Both proposals passed separate reconciliation review before the scripted acceptance. The Add kept the new Lantern call separate from its old equipment grant. The Update preserved Reedbank's historical fields. Every selected decision had a recorded result.
+
+## Check against the quality standards
+
+| Standard | Normal case | Withdrawn-call case |
 | --- | --- | --- |
-| Normal case | 12 actual fresh Codex role invocations, including 3 rejected attempts | One current Lantern call and one Reedbank relationship decision. One Add for the distinct current call and one Update to the existing Reedbank row. Both passed independent reconciliation and scripted fixture acceptance. |
-| Withdrawn-call case | 10 actual fresh Codex role invocations, including 1 rejected attempt | Lantern's call was excluded only within its withdrawn scope, despite the future printed deadline. Reedbank remained a relationship decision. One scoped Add and one Update passed reconciliation and fixture acceptance. No current opportunity was claimed. |
-| Alias check | One actual fresh Tracker Reviewer; upstream events seeded by a deterministic fixture | Supported bilingual identity became an Update; a similar-name pair without identity evidence was held. This was a focused role test, not another full model run. |
-| Intake review | Independent reviewer inspected original inputs/exports, then rechecked revised files | Found a lost approval condition. Revised public briefs preserve proposed work, unagreed delivery and approval requirements. No relationship leakage found. |
-| Regression suite | Python unittest, 80 tests | All passed. Covers existing workflow safeguards plus fixture format, one-change cases, source boundaries, stale packets and literal source constraints. |
-| OpenCode | `/run` attempted on the Balearic brief in 1.19.6; configuration also inspected | Provider returned Service Unavailable, then Free usage limit reached. No model output or role dispatch completed. `/run` and `/run-test` load; configuration is not proof of live permission enforcement. |
-| Other two tricky cases | Input/format and preparation checks | Both initialize as fixture runs and differ from normal in one file. No fresh full model run is claimed for them. |
+| Show why the prospect fits and what support was verified. | Passed. The current offer stayed separate from past awards. Restricted funding was not called flexible. | Passed. Old awards stayed historical; the withdrawn call was not treated as an award. |
+| Keep sources, access, dates and eligibility accurate. | Passed after fixes. Registration was still unverified, and the missing application-form link stayed unknown. | Passed after a fix. Withdrawal overrode the printed deadline and applied only to that call. |
+| Avoid duplicates and identify what changed. | Passed. Reedbank's two old awards supported one decision. The Update named the existing row and its changes. | Passed. Review confirmed that the withdrawn call and historical equipment grant were different records. |
+| Give each result a supported next step. | Passed. Check readiness for Lantern and whether the Reedbank introduction idea has progressed. | Passed. Do not pursue the withdrawn call; check the possible Reedbank introduction internally. |
+| Keep relationship claims within the notes. | Passed. An introduction idea did not become a completed introduction or invitation. | Passed. The same limits held. |
 
-The 22 full-run role attempts used fresh Codex sessions in ChatGPT Work Mode. The host recorded each returned agent identifier and bound its receipt to the prepared packet. The tool did not expose a specific underlying model version. There were zero web queries or live website fetches. The reported 18 normal and 14 withdrawn-case source inspections count fictional page bodies inspected across roles, including rejected work; they are not internet requests. No token-cost or timing advantage is claimed.
+## What needed fixing
 
-## Quality standards
+The normal run failed first on a route status written in prose, then on a changed source reference, then on source access given to a reviewer whose rules allowed no new retrieval. The withdrawn-call run failed because the model reworded a field that had to match its source claim exactly. The instructions and handoffs were fixed, and new agents reran those stages. The rejected outputs remain in the record.
 
-| Standard | Normal result | Withdrawn-call result |
-| --- | --- | --- |
-| Trace each prospect to the need, funded activity and support type | Pass: current offered support stays distinct from historical awards; restricted support is not called flexible. | Pass: old awards retain their purpose; the withdrawn offer is not treated as an award. |
-| Keep evidence, routes, dates and eligibility faithful | Pass after reruns: missing form target and registration remain unknown. | Pass after rerun: closure overrides the retained deadline; exclusion stays limited to this call. |
-| Avoid duplicate records and identify changes | Pass: two old Reedbank awards support one decision. Distinct Lantern call Add preserves MOCK-101; Reedbank Update names MOCK-102 and old/new values. | Pass: scoped excluded-call Add preserves the historical equipment row. Independent reviewer found no duplicate scope. |
-| Give each decision a supported next action | Pass: confirm internal readiness for Lantern; recheck the possible Reedbank introduction. | Pass: do not pursue the withdrawn call; recheck the Reedbank introduction internally. No successor is predicted. |
-| Do not invent relationships or permission | Pass: planned introduction stays uncompleted; no invitation, Manager approval or outreach claimed. | Pass: same relationship limits hold. |
+An independent intake review also caught a lost approval condition: the brief made proposed work sound agreed. The briefs were corrected and rechecked. Both runs then received a new coverage review before proceeding. The [Revision Log](../run-note.md#revision-log) names the files changed for each fix.
 
-Both final states account for all selected decisions, with no missing dispositions. No existing historical tracker field was overwritten. The tracker files in test-data were not edited by the runs. All source/acceptance events use `mode: fixture` and the fictional script attribution; none represents the user's approval. No Manager event or live tracker write occurred.
+## Other checks
 
-## Failures and fixes
+- **80 automated tests passed.** They cover input formats, one-change cases, restricted inputs, changed records, approvals, source checks and recovery from failed work.
+- **The name-matching test passed.** A separate Tracker Reviewer updated a supported bilingual name match and held an unsupported similar-name pair. Earlier approvals were supplied as test data for this focused test.
+- **The other two tricky cases passed input and preparation checks.** They did not receive full model runs.
+- **OpenCode remains untested in use.** Version 1.19.6 loaded `/run` and `/run-test`, but the Balearic `/run` attempt returned “Service Unavailable” and “Free usage limit reached.” No agent completed work there, so there is no result to compare with Milestone 3.
 
-The preserved rejected attempts are part of the evidence. The normal run first failed on a prose route status, then an expanded source locator, then a mismatch between fixture source routing and the Qualification Reviewer's zero-retrieval policy. The withdrawn run failed on a paraphrased exclusion-scope field. The contract, role instructions and fixture routing were fixed; fresh workers reran the affected stages. The host did not rewrite the rejected outputs into passes.
+The 22 role attempts in the two full runs inspected 18 fictional pages in the normal case and 14 in the withdrawn-call case, counting repeated inspections across agents and rejected attempts. They made no live web requests. The host saved each agent's identifier and exact input. It did not expose the underlying model version.
 
-The public-brief correction changed the need revision, so both cases received fresh coverage review before continuing. Source and tracker gates still used the current content fingerprints. See the eight rows at the bottom of [run-note.md](../run-note.md#revision-log).
+These are small fictional tests, not evidence of how well the system finds real funding. Codex workers followed access instructions; OpenCode did not enforce their access. Two early workers reported extra path or filename checks, but neither reported reading unauthorized file contents. Those reports remain saved. No real tracker, outreach or Milestone 3 approval changed.
 
-## Evidence and reproduction
+## Files and commands
 
-- [Input inventory and commands](../test-data/README.md)
-- [Plan](plan.md) and [instructor feedback map](feedback.md)
-- [Normal readable source view](runs/normal/views/source-review.md) and [tracker view](runs/normal/views/tracker-review.md)
-- [Withdrawn-call source view](runs/closed-offer/views/source-review.md) and [tracker view](runs/closed-offer/views/tracker-review.md)
-- [Run counts and final validation](run-summary.json), [automated test output](checks.txt), [OpenCode attempt](opencode-check.json), [alias check](alias-test/README.md), and [intake review](intake-review.md)
-- `runs/*/invocations/` contains the actual prepared packets, raw outputs and host receipts, including rejected attempts. `evidence-index.json` records file sizes and SHA-256 values.
+- [Test inputs and inventory](../test-data/README.md)
+- [Plan](plan.md), [feedback response](feedback.md) and [intake review](intake-review.md)
+- [Normal source review](runs/normal/views/source-review.md) and [tracker review](runs/normal/views/tracker-review.md)
+- [Withdrawn-call source review](runs/closed-offer/views/source-review.md) and [tracker review](runs/closed-offer/views/tracker-review.md)
+- [Run counts](run-summary.json), [test output](checks.txt), [OpenCode attempt](opencode-check.json) and [name-matching test](alias-test/README.md)
 
-Run `python3 -m unittest discover -s tests -v` for deterministic checks. Use `/run-test normal` or `/run-test closed-offer` in a working model host for fresh model runs; use unique run names. The Python helpers prepare and validate files but do not call models. Outputs may vary across fresh models and require the same checks.
+The detailed source views and `runs/*/invocations/` files are the saved test evidence. They include the original inputs, model outputs, rejected attempts and execution records. [The file index](evidence-index.json) records their sizes and hashes so changes can be detected.
 
-## Limits
-
-These runs establish behavior on a small fictional corpus, not real-world funding quality or comprehensive discovery. Worker separation in Codex was instruction-based. Two earlier workers disclosed preliminary path/filename checks outside the narrow read procedure; neither reported unauthorized file contents. Their disclosures remain in raw outputs. Later dispatches named exact permitted paths and allowed bounded recovery from truncated reads. No OS isolation or OpenCode enforcement claim is made.
-
-The live Balearic OpenCode comparison needs an available model connection before it can be completed. No real source decisions, real final tracker acceptance, live records, outreach or applications were supplied by these tests. The original Milestone 3 pending decisions remain pending.
+Run `python3 -m unittest discover -s tests -v` for the automated checks. Use `/run-test normal` or `/run-test closed-offer` in a working model host for a new model run. Choose a new run name each time. The Python helpers do not call models, and a new model run may produce different results.

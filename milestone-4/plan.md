@@ -1,26 +1,23 @@
 # Milestone 4 work plan
 
-Started 8 December 2026. Current remote starting point: `f134bbd`. Confirmed graded Milestone 3 baseline: `3696a13`, read in the instructor's Canvas comment. Feedback is mapped in `feedback.md`.
+Started 8 December 2026. The instructor graded `3696a13`; this work started from the later version `f134bbd` already on GitHub.
 
-## Deliverables and checks
+## Steps and checks
 
-1. Verify current GitHub files and preserve the original run. Check instructor access. Request the actual Milestone 3 feedback; never invent it.
-2. Map the current inputs and create `test-data/README.md`, one normal case and at most three cases with one controlled change each. Match native JSON, Markdown, CSV and website HTML formats. Use only invented organizations, example.org URLs and synthetic IDs. No credentials or real personal data.
-3. Add an explicit offline test entry point. Feed public fixture pages only to the roles that may read public research. Keep relationship notes, tracker records and expected answers out of discovery. Keep test events labeled synthetic and preserve the real human gates.
-4. Execute the normal case and at least one tricky case with fresh agents. Preserve actual outputs, receipts and findings. Run regression tests for prior fixes, and distinguish model execution from deterministic replay.
-5. Append at least two evidenced rows to `run-note.md`, with failure, model/design judgment, named files and observed rerun results. Do not rewrite the historical run.
-6. Check coverage, one-change fixture diffs, privacy, output quality, human-gate behavior and all regressions. Inspect the complete patch. Save changes to the same private GitHub repo, verify its final files, and provide the submission URL.
+1. Read the instructor's comments and check access to the same private repo. Keep the original run intact. Map each comment to a fix or a reason it remains open.
+2. List the system's inputs. Make a small fictional version of each in the same format. Add one normal case and up to three tricky cases, each changing one thing. Check names, keys, columns and the file inventory.
+3. Add an offline test command. Keep relationship notes and tracker rows out of discovery. Label all scripted replies as tests and keep the usual review steps.
+4. Run the normal case and at least one tricky case with separate agents. Read the outputs against the five quality standards. Save failures, fix the instructions or handoffs, and rerun the affected stages.
+5. Append the Revision Log. For each row, name the problem, whether it came from the model or design, the changed file, and the result after the fix.
+6. Check the final files, run the automated tests, and merge the changes on GitHub. Confirm the submitted link points to that repo.
 
-## Completion gates
+## Completed
 
-- [x] Repo identity, current remote contents and instructor access checked.
-- [x] Instructor comments and graded version confirmed directly in Canvas.
-- [x] Every required input has a same-format fictional replacement.
-- [x] Normal and withdrawn-call runs completed with actual fresh workers and labeled fixture gates.
-- [x] Eight revision rows record failures, fixes, reruns and the unresolved OpenCode limit.
-- [x] All 80 deterministic checks pass; final run artifacts, privacy and public-packet separation checked.
-- [x] GitHub contains the checked final files. All 111 changed file blobs matched the reviewed local files; all 103 untouched remote files were preserved. See [the Milestone 4 pull request](https://github.com/avcheng0804/first-test/pull/1).
+- [x] Instructor feedback, graded version and repo access checked.
+- [x] Fictional inputs match the required formats; every file is listed in the test README.
+- [x] Normal and withdrawn-call runs completed, with failed attempts and reruns saved.
+- [x] Eight revision rows cover the fixes and the blocked OpenCode check.
+- [x] All 80 automated tests passed. Checks also covered private input separation and preservation of tracker history.
+- [x] Changes merged and the repo link submitted to Canvas. Before submission, all 111 changed files matched the checked local copies and all 103 untouched files were preserved. See [the initial Milestone 4 pull request](https://github.com/avcheng0804/first-test/pull/1).
 
-## Scope
-
-This work completes the assignment using the current original workflow. No real funder outreach, application or live tracker change is part of it. Test-only replies must never be reported as the user's source approval or tracker acceptance. The separate Claude demo is outside scope.
+The tests used made-up data and scripted approvals. They did not approve real prospects, contact funders or change a live tracker. The live OpenCode comparison remains blocked by provider errors, as recorded in the log.
