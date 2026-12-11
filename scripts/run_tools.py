@@ -437,7 +437,7 @@ def project_tracker_envelopes(run, state, inputs, ids):
         inputs[field] = rows
     approvals = {}
     for event in inputs.get("source_approvals", []):
-        item = {key: event[key] for key in ("gate", "target_id", "decision", "mode", "attribution", "observed_at", "host_event_ref", "fingerprint", "policy", "recorded_at") if key in event}
+        item = {key: event[key] for key in ("gate", "target_id", "decision", "mode", "reply_origin", "attribution", "observed_at", "host_event_ref", "fingerprint", "policy", "recorded_at") if key in event}
         item["reply"] = event.get("quote", event["reply"])
         item["displayed_scope"] = decisions(state["cases"])[event["target_id"]]["scope"]
         item["raw_reply_audit_ref"] = event["host_event_ref"]
@@ -1119,6 +1119,9 @@ def human(run, event_path):
     state = load(run)
     raw = read(event_path)
     require(raw.get("mode") == ("fixture" if state["manifest"]["fixture"] else "real"), "Fixture human events never complete a real gate")
+    interactive = state["manifest"].get("review_mode") == "interactive"
+    if interactive:
+        require(raw.get("reply_origin") == "user", "Interactive demo requires an observed user reply; scripted replies are not allowed")
     for field in ("reply", "attribution", "host_event_ref", "observed_at"):
         require(isinstance(raw.get(field), str) and raw[field].strip(), f"Human record needs actual host-observed {field}")
     mappings = raw.get("mappings")
@@ -1126,6 +1129,8 @@ def human(run, event_path):
     records, seen = [], set()
     for mapping in mappings if mappings is not None else [raw]:
         event = {**{k: v for k, v in raw.items() if k != "mappings"}, **mapping, "reply": raw["reply"]}
+        if interactive:
+            require(event.get("reply_origin") == "user", "A mapped demo decision cannot substitute a scripted reply")
         gate, target = event.get("gate"), event.get("target_id")
         require((gate, target) not in seen, "Duplicate human mapping target")
         seen.add((gate, target))
@@ -1325,7 +1330,7 @@ def validate(run, stage=None):
 def status(run):
     run = run_path(run)
     state = load(run)
-    result = {"mode": "fixture" if state["manifest"]["fixture"] else "real", "dispatch": "host-managed; preparation is not execution", "invocations_recorded": len(state["manifest"]["invocations"]), "council_invocations_recorded": len(state["manifest"].get("panel_invocations", [])), "decisions": [], "proposals": []}
+    result = {"mode": "fixture" if state["manifest"]["fixture"] else "real", "review_mode": state["manifest"].get("review_mode", "scripted" if state["manifest"]["fixture"] else "interactive"), "dispatch": "host-managed; preparation is not execution", "invocations_recorded": len(state["manifest"]["invocations"]), "council_invocations_recorded": len(state["manifest"].get("panel_invocations", [])), "decisions": [], "proposals": []}
     result["remaining_budget"] = remaining_budget(state["manifest"])
     result["usage_blocker"] = state["manifest"].get("usage_blocker")
     ds = decisions(state["cases"])
@@ -1415,6 +1420,8 @@ def render(run):
     folder.mkdir(exist_ok=True)
     rows, by_id = [], {}
     lines = ["# Evidence and next moves", "", "Synthetic fixture run." if state["manifest"]["fixture"] else "Host-recorded run. Preparation alone is not model execution.", "", "After checking these links, do the claims and their limits match? Choose Evidence matches, Needs correction, or Hold.", "", "This decision reviews the evidence record. It does not confirm eligibility, tracker inclusion, or contact."]
+    if state["manifest"].get("review_mode") == "interactive":
+        lines += ["", "Interactive demo: fictional data, with decisions supplied by the user. Scripted replies are disabled."]
     lines += ["", "## Funding need: " + state["cases"]["need"].get("title", "Unnamed funding need"), "", state["cases"]["need"]["brief"]]
     records, owners, kinds = index_records(state["cases"])
     for case in state["cases"]["cases"]:
@@ -1478,6 +1485,8 @@ def render(run):
     write_csv("qualified.csv", COLUMNS + EXTRA, rows)
     (folder / "source-review.md").write_text("\n".join(lines) + "\n")
     proposal_rows, patch_lines = [], ["# Proposed tracker changes", "", "Accept this proposed Add or Update, hold it, or request a correction?", "", "Acceptance records proposed content only. No live tracker write is made."]
+    if state["manifest"].get("review_mode") == "interactive":
+        patch_lines += ["", "Interactive demo: wait for the user's decision on each proposal. These decisions apply only to fictional data."]
     for p in state["proposals"]["proposals"]:
         row = {k: by_id[p["decision_id"]].get(k, "") for k in COLUMNS}
         detail = "; ".join(f"{field}: {change['old']} → {change['new']} ({change['reason']})" for field, change in p["changes"].items())

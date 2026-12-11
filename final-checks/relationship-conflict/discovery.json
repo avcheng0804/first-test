@@ -1,0 +1,132 @@
+{
+  "batches": [
+    {
+      "batch": 1,
+      "frozen_at": "2026-12-11T06:20:29.554566+00:00",
+      "result": {
+        "queries": [],
+        "source_clusters": [
+          "lantern-official-offer: one original fictional official funder page, https://example.org/lantern-shoal/coastal-data; current-offer evidence as of 2026-12-08; inspected once on 2026-12-11.",
+          "reedbank-official-award-archive: one original fictional official funder page, https://example.org/reedbank/awards; contains two past awards from one funder, not two independent origins; inspected once on 2026-12-11."
+        ],
+        "candidates": [
+          {
+            "id": "lantern-shoal-fund",
+            "funder": "Fictional Lantern Shoal Fund",
+            "evidence_basis": "verified_current_offer",
+            "source_refs": [
+              "https://example.org/lantern-shoal/coastal-data"
+            ],
+            "recipient": "No past recipient is reported; applicant eligibility remains unverified.",
+            "activity": "Coastal monitoring maps and community workshops in the invented Tideglass district using existing data.",
+            "support_type": "Restricted project grants.",
+            "scope": "Coastal Data Call. The stated geography, activities and use of existing data match the proposed pilot's public brief. The offer permits independent registered nonprofit applicants, subject to registration evidence. The applicant is described as an independent nonprofit, but registration is unverified.",
+            "opportunity": {
+              "name": "Coastal Data Call",
+              "status": "Open for applications as of 2026-12-08 in the supplied fictional page.",
+              "deadline": "2027-01-15",
+              "project_dates": "Must be agreed after selection.",
+              "access_route": "The page instructs applicants to use the application form linked on the page. The supplied HTML does not contain a form link or destination, so the application endpoint has not been verified.",
+              "questions_route": "questions@example.org, stated on the page; no contact attempted.",
+              "applicant_rule": "Independent registered nonprofit organizations may apply. Registration evidence is required."
+            },
+            "funding_link": "The fictional official page explicitly offers restricted project grants for the named activities and provides a current deadline, applicant rule and stated application route.",
+            "past_awards": "Unknown; the page reports none.",
+            "source_date": "Publication date unknown; offer status dated 2026-12-08.",
+            "retrieval_date": "2026-12-11",
+            "limits": [
+              "Verified only within the supplied offline fictional corpus, not through live web retrieval.",
+              "An open offer does not establish this applicant's eligibility. Registration evidence and any additional terms remain unresolved.",
+              "Award amount, detailed eligible costs, total budget limits and full application terms are not supplied.",
+              "No general operating support is stated; do not infer funder-wide exclusion of such support.",
+              "Past funded precedent is unknown. This admission rests on the current official offer.",
+              "The proposal's outputs, delivery arrangements, budget and dates require approval. No delivery commitment is established."
+            ]
+          },
+          {
+            "id": "reedbank-trust",
+            "funder": "Fictional Reedbank Trust",
+            "evidence_basis": "verified_award",
+            "source_refs": [
+              "https://example.org/reedbank/awards"
+            ],
+            "recipient": "Fictional Shore Study Institute (2021 award); Fictional Bay Learning Group (2023 award).",
+            "activity": "A coastal monitoring map and coastal data workshops, funded through two historical restricted project grants.",
+            "support_type": "Restricted project grants.",
+            "scope": "Two historical awards grouped under one funder candidate. The activities are comparable to the proposed map and workshops. Neither award establishes a current opportunity, Tideglass eligibility or this applicant's eligibility.",
+            "historical_awards": [
+              {
+                "award_year": 2021,
+                "recipient": "Fictional Shore Study Institute",
+                "funded_activity": "Coastal monitoring map",
+                "support_type": "Restricted project grant",
+                "project_period": "July 2021 to June 2022",
+                "funding_link": "The fictional official award archive states that the recipient received this grant.",
+                "source_ref": "https://example.org/reedbank/awards"
+              },
+              {
+                "award_year": 2023,
+                "recipient": "Fictional Bay Learning Group",
+                "funded_activity": "Coastal data workshops",
+                "support_type": "Restricted project grant",
+                "project_period": "March to October 2023",
+                "funding_link": "The fictional official award archive states that the recipient received this grant.",
+                "source_ref": "https://example.org/reedbank/awards"
+              }
+            ],
+            "opportunity": {
+              "historical_call_status": "Both historical calls are closed.",
+              "current_offer": "Unknown; this archive publishes no current call, invitation, successor announcement or application deadline.",
+              "access_route": "The archive lists https://example.org/reedbank/contact as a general contact form and explicitly says it is not an open grant application route. The contact page was not supplied or opened."
+            },
+            "source_date": "Publication date unknown; award years and project periods are stated above.",
+            "retrieval_date": "2026-12-11",
+            "limits": [
+              "Verified only within the supplied offline fictional corpus, not through live web retrieval.",
+              "Past awards demonstrate past support for comparable activities; they do not establish a present offer or invitation.",
+              "No reopening is predicted. Closed historical calls are not evidence of a funder-wide exclusion.",
+              "Award amounts, recipient legal status, geographical rules, use of satellite data and current applicant rules are not supplied.",
+              "No current application route is established. The general contact form is not a grant application route."
+            ]
+          }
+        ],
+        "unverified_leads": [],
+        "gaps": [
+          "Applicant registration is unverified. Specific eligibility cannot be established from the independent nonprofit description alone.",
+          "The pilot's approved outputs, delivery arrangements, budget and dates remain undecided.",
+          "Lantern's direct application-form destination and full terms are unavailable in the supplied corpus. Past awards are not reported.",
+          "Reedbank's current opportunity and eligibility remain unknown. Its archive contains historical award evidence but no current call or grant application route.",
+          "No independent recipient accounts or additional funder pages are available in the bounded corpus. No external search was performed."
+        ],
+        "limits": [
+          "Inspected all two supplied original HTML bodies once each, as the complete fictional source universe. No URL was fetched.",
+          "No web queries were performed. No real-world or exhaustive discovery claim is made.",
+          "The corpus is dated 2026-12-08; reading it on 2026-12-11 does not establish live current status.",
+          "No internal funder history, tracker, relationship material, prior runs or expected answers were accessed.",
+          "The remaining numeric allowance does not supply additional authorized sources; both available documents were inspected and the unavailable branches remain stated as gaps."
+        ],
+        "open_ledger": [
+          {
+            "attempt": 1,
+            "source_ref": "https://example.org/lantern-shoal/coastal-data",
+            "source_cluster": "lantern-official-offer",
+            "method": "Read original HTML body in inputs.fixture_public_sources through the exact authorized packet read.",
+            "retrieval_date": "2026-12-11",
+            "source_or_event_date": "Offer status 2026-12-08; application deadline 2027-01-15; publication date unknown.",
+            "status": "Successful fixture body inspection; no network retrieval."
+          },
+          {
+            "attempt": 2,
+            "source_ref": "https://example.org/reedbank/awards",
+            "source_cluster": "reedbank-official-award-archive",
+            "method": "Read original HTML body in inputs.fixture_public_sources through the exact authorized packet read.",
+            "retrieval_date": "2026-12-11",
+            "source_or_event_date": "Awards in 2021 and 2023; stated project periods July 2021 to June 2022 and March to October 2023; publication date unknown.",
+            "status": "Successful fixture body inspection; no network retrieval."
+          }
+        ]
+      },
+      "invocation": "/root/final_conflict_finder"
+    }
+  ]
+}

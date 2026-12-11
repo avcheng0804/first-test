@@ -1,0 +1,122 @@
+[
+  {
+    "file": "relationship-conflict/blocked-tracker-check.json",
+    "sha256": "9b326c900607fee6938c2fe727d204af43a0be38f74c2cd4300094cb60f6c5f3",
+    "bytes": 297
+  },
+  {
+    "file": "relationship-conflict/cases.json",
+    "sha256": "e7b73453315c1c266fe10b527ed16178a889e2ca76c60f883075edffb72cf07a",
+    "bytes": 30755
+  },
+  {
+    "file": "relationship-conflict/discovery.json",
+    "sha256": "72ea8cd06e727c5ccb59272ade81c24a5b51ea1762afe5413e29d961293abd45",
+    "bytes": 9298
+  },
+  {
+    "file": "relationship-conflict/human-decisions.jsonl",
+    "sha256": "86c28e60630cfbf2ec3b5f34bf84dabc0b306648939fc655ce3f4487a6075154",
+    "bytes": 1526
+  },
+  {
+    "file": "relationship-conflict/intake-review.md",
+    "sha256": "2b3a989de7f8d93fdde449cfb7bc375eb56cb79740b5853e8bc71f71a624ad35",
+    "bytes": 3232
+  },
+  {
+    "file": "relationship-conflict/invocations/invocation-001-e4759ff7986d.json",
+    "sha256": "067088dd0ccb2e2afe8744af3f06293574d2a1449c5c72a24fd3b4938087b369",
+    "bytes": 22923
+  },
+  {
+    "file": "relationship-conflict/invocations/invocation-002-def367bcd6c0.json",
+    "sha256": "b632e8fb191bc29376d2e9741a27a83659422f6ce06dc635ef8cb9f366753a34",
+    "bytes": 34396
+  },
+  {
+    "file": "relationship-conflict/invocations/invocation-003-7ef3378d6788.json",
+    "sha256": "759e17d5c09dd7a23f3f315545d1cf52728ece69b86d9b8677b7e8663327d9f5",
+    "bytes": 36802
+  },
+  {
+    "file": "relationship-conflict/invocations/invocation-004-2a8919f26b7a.json",
+    "sha256": "bd68252de94539736f4b525955110c6b6603431b8caa907f8a6ea85bf5ce98b3",
+    "bytes": 96362
+  },
+  {
+    "file": "relationship-conflict/invocations/invocation-005-5b94421611a4.json",
+    "sha256": "fb37eec24804429236d40823c37be733f50545075ab460b5ad243e89e822c922",
+    "bytes": 139554
+  },
+  {
+    "file": "relationship-conflict/invocations/invocation-006-965b9df5de63.json",
+    "sha256": "540703b09d4ff5c58a055a47dcb84b33319daf41ec95d8cb31495b9148180a9d",
+    "bytes": 149965
+  },
+  {
+    "file": "relationship-conflict/invocations/invocation-007-6a9eaf4e96c2.json",
+    "sha256": "98bfef60376a0b0845017486a332464ea5d78565613968ab8b68ef72e845b682",
+    "bytes": 69626
+  },
+  {
+    "file": "relationship-conflict/invocations/invocation-008-bb60ae6a7aa2.json",
+    "sha256": "fb643c1828f6b5f9b010463dbe459ea82f7020710ad0c1ed5eb89da800ae3e68",
+    "bytes": 92365
+  },
+  {
+    "file": "relationship-conflict/manifest.json",
+    "sha256": "dd4570713c41d664fdcac90aef50faeb600fac14387bfb7918ca59275d57d029",
+    "bytes": 49855
+  },
+  {
+    "file": "relationship-conflict/proposals.json",
+    "sha256": "c6a11e0714c33a9084ed53819eacda92a833a010cfd4b598d9438118dc9c815d",
+    "bytes": 10482
+  },
+  {
+    "file": "relationship-conflict/reviews.jsonl",
+    "sha256": "3dda31e701805c6b5ec2f0e783a428095dde09df9058da8f38a7d2e66cac10ee",
+    "bytes": 81061
+  },
+  {
+    "file": "relationship-conflict/status.json",
+    "sha256": "e097cb4de3af5232ab4ac6a75b218f840f87eebf5d2d4645775e586960bdccb4",
+    "bytes": 6195
+  },
+  {
+    "file": "relationship-conflict/views/candidates.md",
+    "sha256": "c1475c1038858c6f07974626c767d3de6c8174f70475b51f90dff9aa9b7d136c",
+    "bytes": 1465
+  },
+  {
+    "file": "relationship-conflict/views/manager-review.md",
+    "sha256": "4d3e161b9de08a3f6e2153c043e19727b710ca98ff03c388c11d8aa58e989a84",
+    "bytes": 69
+  },
+  {
+    "file": "relationship-conflict/views/proposed-rows.csv",
+    "sha256": "04afad8319bb1acd02f4159b1a759d0992de3413424da329a694215506cf7fa2",
+    "bytes": 4635
+  },
+  {
+    "file": "relationship-conflict/views/qualified.csv",
+    "sha256": "a120d4f3a2d8478149d6d7120367429509ccd1f3247976ea6192c6dc290992be",
+    "bytes": 4543
+  },
+  {
+    "file": "relationship-conflict/views/source-review.md",
+    "sha256": "ba7f2b8ae6f5758e1e1ae1b0f99a65b0c635604f5382e3d9a89dd077f2099cd3",
+    "bytes": 71982
+  },
+  {
+    "file": "relationship-conflict/views/status.md",
+    "sha256": "d7bfbd270093c513cd2887517a4a9898689b16bb6a91599a4e471f597d3eb569",
+    "bytes": 197
+  },
+  {
+    "file": "relationship-conflict/views/tracker-review.md",
+    "sha256": "94e908e1d6965ddfaba0202f252252195a7e40f880837d6181f268011c2e0cbc",
+    "bytes": 5618
+  }
+]

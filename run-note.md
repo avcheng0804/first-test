@@ -62,3 +62,12 @@ The new inputs were all made up. Website pages were local HTML files, and script
 | 8 | The OpenCode permissions and the requested comparison with the Balearic run were still untested. | Design: the earlier tests used a different host. The current block is provider access. | Tried `/run` in OpenCode 1.19.6 with the Balearic brief and mock inputs. Saved the errors in `milestone-4/opencode-check.json`. | **Still unfinished.** The provider returned Service Unavailable, then Free usage limit reached, before model output. Loading the settings does not show whether the permissions work during a run. |
 
 The rejected outputs are saved alongside the successful reruns. The original Milestone 3 note and its pending source and tracker decisions remain unchanged.
+
+## Final preparation, December 11
+
+| # | What needed work | Model or design | Change | Check |
+| --- | --- | --- | --- | --- |
+| 9 | The repeatable tests use scripted replies, but the recorded demo needs my actual source and tracker decisions. | Design: the demo needed a separate review mode. | Added `/run-demo`, `--interactive` preparation, and a required user-origin field. The coordinator must wait at each review step and preserve my actual words. | All 84 tests pass. New checks reject scripted, stale and conditional approvals and keep source review separate from tracker acceptance. CLI preparation records no approvals. The live interactive recording is still to be done. |
+| 10 | OpenCode still needed a fresh normal-case attempt before the final. | Host/provider limit: no worker ran, so this does not establish a model or permission-rule failure. | Retried `/run-test normal` in OpenCode 1.19.6 on an isolated fictional test copy. Added the fallback and its access limits to `final-demo.md`. | The provider returned Free usage limit reached. No worker output or tool event was observed. Stopped the command after the errors; permission enforcement remains unverified. See `final-checks/opencode-check.json`. |
+
+The full relationship-conflict test also ran through all eight fresh roles. Both tracker reviewers caught the unsupported completion and invitation claim. The final review held the batch and returned the conflict to Funding Reviewer; a scripted acceptance attempt was blocked. This met the case's expected stop, so no relationship rule was changed to force it through. See [the run evidence](final-checks/README.md). OpenCode permission enforcement remains unverified.

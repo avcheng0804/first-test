@@ -52,6 +52,15 @@ class Milestone4(unittest.TestCase):
         for case in pt.CASES[1:]:
             pt.prepare(case,case)
             self.assertTrue(pt.rt.read(self.root/'work/runs'/case/'manifest.json')['fixture'])
+    def test_interactive_demo_keeps_fictional_data_and_separate_review_mode(self):
+        result=pt.prepare('normal','demo',interactive=True)
+        state=pt.rt.read(self.root/'work/runs/demo/manifest.json')
+        self.assertTrue(state['fixture'])
+        self.assertEqual(result['review_mode'],'interactive')
+        self.assertEqual(pt.rt.status(self.root/'work/runs/demo')['review_mode'],'interactive')
+        self.assertEqual((self.root/'work/runs/demo/human-decisions.jsonl').read_text(),'')
+        pt.rt.render(self.root/'work/runs/demo')
+        self.assertIn('Scripted replies are disabled',(self.root/'work/runs/demo/views/source-review.md').read_text())
     def test_reject_live_url_duplicate_and_path_escape(self):
         case=self.root/'test-data/normal';path=case/'public-sources.json';base=pt.rt.read(path)
         for change in ('url','duplicate','escape'):

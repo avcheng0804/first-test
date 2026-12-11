@@ -8,6 +8,8 @@ Dispatch real fresh workers. Each public research role reads the original HTML b
 
 The standard source and tracker gates still apply. Only in a run with fixture:true, the coordinator may transcribe the scripted replies in the selected case's human-replies.json after the required fresh checks pass. Record mode:fixture, the script attribution and exact current displayed fingerprint. Never label these as the user's decisions. Do not apply a fixture reply to a real run, a failed check or a held conflict. Stop and report any unresolved issue or exhausted allowance. Manager approval, messages and live tracker writes remain outside the test.
 
+For a live demonstration, use `/run-demo` instead. It prepares `review_mode: interactive` and requires actual user replies at both review steps. Never apply this command's scripted-reply procedure to an interactive run.
+
 Preserve packets, outputs and actual invocation receipts. Finish by rendering the run and reporting the quality standards, findings, corrections and limits. The Python helpers do not call a model; a replay or unit test is not a fresh agent run.
 
 Qualification Reviewer receives the checked cases and Source Checker observations, not the offline HTML corpus. Its current policy gives it zero new retrieval attempts. It returns new source questions to Funding Reviewer/Source Checker. Tracker roles also receive no corpus.

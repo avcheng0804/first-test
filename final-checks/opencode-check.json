@@ -1,0 +1,24 @@
+{
+  "attempt_date": "2026-12-11",
+  "opencode_version": "1.19.6",
+  "requested_command": "/run-test normal",
+  "cli_command": "opencode run --command run-test normal --format json --print-logs --log-level INFO",
+  "input_scope": "Isolated copy of agent instructions, helper code, schemas, configuration and fictional test data. Original work records, credentials and prior runs excluded.",
+  "provider": "opencode",
+  "model": "big-pickle",
+  "outcome": "provider_blocked",
+  "observed_error": "Free usage limit reached",
+  "worker_output_observed": false,
+  "tool_events_observed": 0,
+  "run_directory_created": false,
+  "permission_enforcement_tested": false,
+  "ending": "Stopped the command after the provider errors; exit code 130.",
+  "error_log_excerpts": [
+    "timestamp=2026-12-11T06:47:37.076Z level=ERROR run=d26910b2 message=\"stream error\" providerID=opencode modelID=big-pickle session.id=ses_d9c24a194ffeJfoOKWqKdeknLR small=false agent=build mode=primary error.error=\"AI_APICallError: Free usage limit reached. Free models work in OpenCode (https://opencode.ai); subscribe to OpenCode Go to keep going: https://opencode.ai/go?utm_source=gateway&utm_medium=refusal&utm_campaign=free-limit\"",
+    "timestamp=2026-12-11T06:47:43.312Z level=ERROR run=d26910b2 message=\"stream error\" providerID=opencode modelID=big-pickle session.id=ses_d9c24a194ffeJfoOKWqKdeknLR small=true agent=title mode=primary error.error=\"AI_RetryError: Failed after 3 attempts. Last error: Free usage limit reached. Free models work in OpenCode (https://opencode.ai); subscribe to OpenCode Go to keep going: https://opencode.ai/go?utm_source=gateway&utm_medium=refusal&utm_campaign=free-limit\""
+  ],
+  "limits": [
+    "Configuration loading and provider connection are not evidence of worker execution or permission enforcement.",
+    "The successful Codex conflict run used instruction-based access limits."
+  ]
+}
