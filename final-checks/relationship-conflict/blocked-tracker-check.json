@@ -1,0 +1,8 @@
+{
+  "check": "Scripted tracker acceptance after aggregate reconciliation hold",
+  "result": "blocked",
+  "reason": "proposal-lantern-coastal-data-add: current reconciliation-reviewer pass is required",
+  "human_event_file_unchanged": true,
+  "mode": "fixture",
+  "user_approval_recorded": false
+}

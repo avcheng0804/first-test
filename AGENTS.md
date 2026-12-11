@@ -56,4 +56,6 @@ Fresh Codex workers may read their exact handbook, card, assigned skill and pack
 
 The host may use the scripted fictional reviewer replies only in fixture mode and only after the normal review prerequisites pass. Those replies never count as this user's decisions or as real workflow completion. Source and tracker gates, stale-version guards and correction rules remain active. A tricky case may end at an explicit hold.
 
+`/run-demo` keeps fictional inputs but sets interactive review. The coordinator must wait for the user's source and tracker replies, record their actual words and conversation reference with `reply_origin: user`, and never substitute a test script. Those user decisions apply only to the fictional demo. The helper checks the declared origin and review prerequisites; it does not prove who authored a reply.
+
 Qualification Reviewer receives the checked cases and Source Checker observations, not the offline HTML corpus. Its current policy gives it zero new retrieval attempts. It returns new source questions to Funding Reviewer/Source Checker. Tracker roles also receive no corpus.

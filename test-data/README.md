@@ -15,7 +15,9 @@ python3 scripts/run_tools.py prepare work/runs/instructor-normal prospect-finder
 
 This creates a packet; Python does not call the model. Follow `.opencode/commands/run-test.md` to dispatch fresh workers. Use a new run name each time. Model-enabled hosts may add `--fresh-agents --host 'actual host name'`. Do not declare capabilities you lack.
 
-For deterministic checks, run `python3 -m unittest discover -s tests -v`. This is separate evidence from fresh agent execution. Actual coursework runs and results are indexed in `milestone-4/results.md`.
+For deterministic checks, run `python3 -m unittest discover -s tests -v`. This is separate evidence from fresh agent execution. Earlier coursework runs are indexed in `milestone-4/results.md`; the full December 11 relationship-conflict run is in `final-checks/README.md`.
+
+For a live demo with user decisions, enter `/run-demo normal`. This keeps the fictional data but waits at both review steps. It does not use `human-replies.json`. The preparation helper's `--interactive` option selects this review mode; the coordinator must record the user's actual reply and conversation reference.
 
 ## Input map
 

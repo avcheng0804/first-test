@@ -2,6 +2,13 @@
 
 This system takes one funding need and researches which funders might support it, what the evidence says, and what to do next. It has three main jobs: find prospects, assess them, and propose tracker changes. Separate reviewers check the work. I make the source and tracker decisions.
 
+## Final preparation
+
+- [December 11 checks](final-checks/README.md): the full relationship-conflict run caught the contradiction and stopped acceptance; all 84 automated tests pass.
+- [Recording walkthrough](final-demo.md): use `/run-demo normal` for a fresh run that waits for my two decisions. The command is prepared and its gates are tested; the live recording remains to be done.
+
+The December 11 OpenCode retry reached the provider but returned a free-usage limit before any worker ran. Its permission enforcement is still unverified. The walkthrough includes the Codex fallback and the limit to explain in the recording.
+
 ## Milestone 4
 
 - [Revision Log](run-note.md#revision-log): what broke, what changed, and what happened on the next run.
@@ -20,6 +27,8 @@ Open OpenCode from this repository folder with an available model connection, Py
 ```
 
 Or use `/run-test closed-offer` for the withdrawn-call case. These commands use local, fictional HTML pages. The instructor does not need my accounts or keys. The [test README](test-data/README.md) lists the inputs and explains the other cases.
+
+For the recorded final demo, use `/run-demo normal`. It runs fresh agents on the same fictional inputs and waits for my source and tracker decisions. Scripted approvals are disabled. See [the recording walkthrough](final-demo.md).
 
 The Python helpers prepare and check files. They do not call a model. To run the automated checks:
 

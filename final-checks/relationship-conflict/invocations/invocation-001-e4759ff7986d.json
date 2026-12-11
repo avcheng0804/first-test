@@ -1,0 +1,481 @@
+{
+  "packet": {
+    "run": "work/runs/final-conflict-20261211",
+    "role": "prospect-finder",
+    "fixture": true,
+    "policy": {
+      "policy_version": "funding-v2-pilot-2",
+      "discovery": {
+        "initial_queries": 12,
+        "initial_opens": 24,
+        "expansion_rounds": 2,
+        "expansion_queries": 4,
+        "expansion_opens": 8,
+        "total_queries": 20,
+        "total_opens": 40
+      },
+      "coverage": {
+        "opens": 6
+      },
+      "qualification": {
+        "queries": 6,
+        "opens": 30
+      },
+      "verification": {
+        "queries": 6,
+        "opens": 30
+      },
+      "context": {
+        "opens": 8,
+        "overlap_leads_per_funder": 2,
+        "maximum_edges": 2
+      },
+      "total_source_open_attempts": 114,
+      "correction_cycles": 2,
+      "routine_invocations": 24,
+      "council": {
+        "members": 6,
+        "synthesizers": 2,
+        "adversarial_reviewers": 4,
+        "invocations": 12,
+        "repair_invocations": 3,
+        "maximum_total_invocations": 39,
+        "triggers": [
+          "user_request",
+          "material_policy_change",
+          "consequential_unresolved_conflict",
+          "unfamiliar_material_decision_rules"
+        ]
+      },
+      "notes": "Adjustable pilot ceilings, not quality thresholds. Failed/partial observed work counts. Research budgets are shared. Packets disclose remaining allowances. Runtime panel dispatch is host-managed; limited material repair requires three actual recorded fresh checks/correction steps and keeps the original twelve reports. No model API client."
+    },
+    "prepared_at": "2026-12-11T06:18:42.524640+00:00",
+    "remaining_budget": {
+      "routine_calls": 24,
+      "total_calls": 39,
+      "panel_repair_calls": 3,
+      "shared_open_attempts": 114,
+      "shared_queries": 32,
+      "role_open_attempts": 40,
+      "role_queries": 20
+    },
+    "budget_class": "routine",
+    "no_retrieval_reason": null,
+    "inputs": {
+      "need": {
+        "id": "need",
+        "title": "Fictional Tideglass coastal data pilot",
+        "brief": "# Fictional Tideglass coastal data pilot\n\nFind support for a fictional six-month coastal monitoring pilot in the invented Tideglass district. The proposed work would use existing satellite data to produce one public map and run two community workshops. Delivery is not yet agreed; outputs, budget and dates require approval. No new data product or delivery date is promised before approval. The fictional applicant is an independent nonprofit; registration and specific funder eligibility remain unverified. Seek restricted project costs, not a new technology build. The total budget and delivery dates remain undecided. No funder contact or live tracker edit is authorized.\n",
+        "revision": 1,
+        "deps": [],
+        "applicant_id": "mock-applicant"
+      },
+      "discovery": {
+        "batches": []
+      },
+      "correction_findings": [],
+      "corrections": [],
+      "fixture_public_sources": {
+        "mode": "offline_fixture",
+        "as_of": "2026-12-08",
+        "pages": [
+          {
+            "url": "https://example.org/lantern-shoal/coastal-data",
+            "file": "public/lantern-offer.html",
+            "content_type": "text/html",
+            "status": 200,
+            "sha256": "d749febabb9ac4cc7c0cd2917989dc8c8bccb2d822e467e600180d948014f523",
+            "body": "<!doctype html>\n<html lang=\"en\"><head><meta charset=\"utf-8\"><title>Fictional Lantern Shoal Fund: Coastal Data Call</title></head><body>\n<h1>Fictional Lantern Shoal Fund: Coastal Data Call</h1>\n<p>This is an invented official funder page for a classroom test.</p>\n<p>Funder: Fictional Lantern Shoal Fund.</p>\n<p>Status: Open for applications as of 8 December 2026.</p>\n<p>Application deadline: 15 January 2027. Project dates must be agreed after selection.</p>\n<p>Support: Restricted project grants for coastal monitoring maps and community workshops in the invented Tideglass district, using existing data.</p>\n<p>Applicant rule: Independent registered nonprofit organizations may apply. Registration evidence is required. This page does not establish the test applicant's registration.</p>\n<p>Access route: Use the application form linked on this page. Questions use questions@example.org.</p>\n<p>No past awards are reported on this page. No general operating support is stated.</p>\n</body></html>\n"
+          },
+          {
+            "url": "https://example.org/reedbank/awards",
+            "file": "public/reedbank-awards.html",
+            "content_type": "text/html",
+            "status": 200,
+            "sha256": "bf8889f69e18c8eb3acacb7d30d18796edf1e16e4325bfe9beef79d9dd9de4a6",
+            "body": "<!doctype html>\n<html lang=\"en\"><head><meta charset=\"utf-8\"><title>Fictional Reedbank Trust: Award archive</title></head><body>\n<h1>Fictional Reedbank Trust: Award archive</h1>\n<p>This is an invented official funder page for a classroom test.</p>\n<p>Funder: Fictional Reedbank Trust.</p>\n<p>2021 award: Fictional Shore Study Institute received a restricted project grant for a coastal monitoring map. Project period: July 2021 to June 2022.</p>\n<p>2023 award: Fictional Bay Learning Group received a restricted project grant for coastal data workshops. Project period: March to October 2023.</p>\n<p>These are two past awards from the same funder. Both historical calls are closed. No current call, invitation, successor announcement or application deadline is published here.</p>\n<p>General contact form: https://example.org/reedbank/contact. This is not an open grant application route.</p>\n</body></html>\n"
+          }
+        ],
+        "limits": [
+          "Invented static pages. Read body as the source; never fetch these URLs.",
+          "Successful source retrieval means reading the fixture body, not live web verification.",
+          "Count inspected fixture pages in open_attempts; no web queries are performed.",
+          "This corpus is the full bounded test universe, not evidence of real-world search coverage."
+        ]
+      }
+    },
+    "input_fingerprint": "ab77a36cc2eac4501ebdda633347ffe15ba9dab604ab995613193e7fa5154df9",
+    "targets": {},
+    "output_contract": {
+      "template": {
+        "result": {
+          "queries": [],
+          "source_clusters": [],
+          "candidates": [],
+          "unverified_leads": [],
+          "gaps": [],
+          "limits": []
+        },
+        "usage": {
+          "queries": 0,
+          "open_attempts": 0
+        },
+        "limits": [],
+        "correction_resolutions": []
+      },
+      "json_schema": {
+        "type": "object",
+        "required": [
+          "result",
+          "usage",
+          "limits"
+        ],
+        "properties": {
+          "usage": {
+            "$ref": "#/$defs/usage"
+          },
+          "limits": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "result": {
+            "$ref": "#/$defs/discovery"
+          },
+          "correction_resolutions": {
+            "type": "array",
+            "items": {
+              "$ref": "#/$defs/correction_resolution"
+            }
+          }
+        },
+        "$schema": "https://json-schema.org/draft/2020-12/schema",
+        "$defs": {
+          "usage": {
+            "type": "object",
+            "properties": {
+              "queries": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "open_attempts": {
+                "type": "integer",
+                "minimum": 0
+              }
+            },
+            "required": [
+              "queries",
+              "open_attempts"
+            ],
+            "additionalProperties": true,
+            "description": "Actual invocation report; failures count. No fabricated billing/token usage."
+          },
+          "discovery": {
+            "type": "object",
+            "properties": {
+              "queries": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "source_clusters": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "candidates": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/$defs/candidate"
+                }
+              },
+              "unverified_leads": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "lead": {
+                      "type": "string"
+                    },
+                    "missing_fact": {
+                      "type": "string"
+                    },
+                    "next_source": {
+                      "type": "string"
+                    }
+                  },
+                  "required": [
+                    "lead",
+                    "missing_fact"
+                  ],
+                  "additionalProperties": true
+                }
+              },
+              "gaps": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "limits": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              }
+            },
+            "required": [
+              "queries",
+              "source_clusters",
+              "candidates",
+              "unverified_leads",
+              "gaps",
+              "limits"
+            ],
+            "additionalProperties": true,
+            "description": "Public only. Each result appends one immutable batch. Repeated pages from one paper remain one cluster. No forced number of names."
+          },
+          "candidate": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string"
+              },
+              "funder": {
+                "type": "string"
+              },
+              "evidence_basis": {
+                "enum": [
+                  "verified_award",
+                  "verified_current_offer",
+                  "unverified_lead"
+                ]
+              },
+              "source_refs": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "recipient": {
+                "type": "string"
+              },
+              "activity": {
+                "type": "string"
+              },
+              "support_type": {
+                "type": "string"
+              },
+              "scope": {
+                "type": "string"
+              },
+              "limits": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              }
+            },
+            "required": [
+              "id",
+              "funder",
+              "evidence_basis",
+              "source_refs"
+            ],
+            "additionalProperties": true,
+            "description": "Offer is not award history. Record the funding link and status; logos or vague announcements remain unverified leads."
+          },
+          "correction_resolution": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string"
+              },
+              "disposition": {
+                "enum": [
+                  "addressed",
+                  "hold",
+                  "superseded"
+                ]
+              },
+              "reason": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "id",
+              "disposition",
+              "reason"
+            ],
+            "additionalProperties": true,
+            "description": "Author addresses each delivered inputs.corrections item exactly once. Addressed/superseded is awaiting fresh verification, not closed."
+          }
+        }
+      },
+      "instruction": "Write only the output object matching this schema. All required evidence/dependency/patch fields are described here. Never claim an unperformed open or human decision. No expected test answers are included."
+    },
+    "dispatch": {
+      "required": "actual fresh agent",
+      "status": "prepared_only",
+      "output": "work/active/prospect-finder/output.json",
+      "permissions": "instruction-based unless host separately verifies enforcement"
+    }
+  },
+  "output": {
+    "result": {
+      "queries": [],
+      "source_clusters": [
+        "lantern-official-offer: one original fictional official funder page, https://example.org/lantern-shoal/coastal-data; current-offer evidence as of 2026-12-08; inspected once on 2026-12-11.",
+        "reedbank-official-award-archive: one original fictional official funder page, https://example.org/reedbank/awards; contains two past awards from one funder, not two independent origins; inspected once on 2026-12-11."
+      ],
+      "candidates": [
+        {
+          "id": "lantern-shoal-fund",
+          "funder": "Fictional Lantern Shoal Fund",
+          "evidence_basis": "verified_current_offer",
+          "source_refs": [
+            "https://example.org/lantern-shoal/coastal-data"
+          ],
+          "recipient": "No past recipient is reported; applicant eligibility remains unverified.",
+          "activity": "Coastal monitoring maps and community workshops in the invented Tideglass district using existing data.",
+          "support_type": "Restricted project grants.",
+          "scope": "Coastal Data Call. The stated geography, activities and use of existing data match the proposed pilot's public brief. The offer permits independent registered nonprofit applicants, subject to registration evidence. The applicant is described as an independent nonprofit, but registration is unverified.",
+          "opportunity": {
+            "name": "Coastal Data Call",
+            "status": "Open for applications as of 2026-12-08 in the supplied fictional page.",
+            "deadline": "2027-01-15",
+            "project_dates": "Must be agreed after selection.",
+            "access_route": "The page instructs applicants to use the application form linked on the page. The supplied HTML does not contain a form link or destination, so the application endpoint has not been verified.",
+            "questions_route": "questions@example.org, stated on the page; no contact attempted.",
+            "applicant_rule": "Independent registered nonprofit organizations may apply. Registration evidence is required."
+          },
+          "funding_link": "The fictional official page explicitly offers restricted project grants for the named activities and provides a current deadline, applicant rule and stated application route.",
+          "past_awards": "Unknown; the page reports none.",
+          "source_date": "Publication date unknown; offer status dated 2026-12-08.",
+          "retrieval_date": "2026-12-11",
+          "limits": [
+            "Verified only within the supplied offline fictional corpus, not through live web retrieval.",
+            "An open offer does not establish this applicant's eligibility. Registration evidence and any additional terms remain unresolved.",
+            "Award amount, detailed eligible costs, total budget limits and full application terms are not supplied.",
+            "No general operating support is stated; do not infer funder-wide exclusion of such support.",
+            "Past funded precedent is unknown. This admission rests on the current official offer.",
+            "The proposal's outputs, delivery arrangements, budget and dates require approval. No delivery commitment is established."
+          ]
+        },
+        {
+          "id": "reedbank-trust",
+          "funder": "Fictional Reedbank Trust",
+          "evidence_basis": "verified_award",
+          "source_refs": [
+            "https://example.org/reedbank/awards"
+          ],
+          "recipient": "Fictional Shore Study Institute (2021 award); Fictional Bay Learning Group (2023 award).",
+          "activity": "A coastal monitoring map and coastal data workshops, funded through two historical restricted project grants.",
+          "support_type": "Restricted project grants.",
+          "scope": "Two historical awards grouped under one funder candidate. The activities are comparable to the proposed map and workshops. Neither award establishes a current opportunity, Tideglass eligibility or this applicant's eligibility.",
+          "historical_awards": [
+            {
+              "award_year": 2021,
+              "recipient": "Fictional Shore Study Institute",
+              "funded_activity": "Coastal monitoring map",
+              "support_type": "Restricted project grant",
+              "project_period": "July 2021 to June 2022",
+              "funding_link": "The fictional official award archive states that the recipient received this grant.",
+              "source_ref": "https://example.org/reedbank/awards"
+            },
+            {
+              "award_year": 2023,
+              "recipient": "Fictional Bay Learning Group",
+              "funded_activity": "Coastal data workshops",
+              "support_type": "Restricted project grant",
+              "project_period": "March to October 2023",
+              "funding_link": "The fictional official award archive states that the recipient received this grant.",
+              "source_ref": "https://example.org/reedbank/awards"
+            }
+          ],
+          "opportunity": {
+            "historical_call_status": "Both historical calls are closed.",
+            "current_offer": "Unknown; this archive publishes no current call, invitation, successor announcement or application deadline.",
+            "access_route": "The archive lists https://example.org/reedbank/contact as a general contact form and explicitly says it is not an open grant application route. The contact page was not supplied or opened."
+          },
+          "source_date": "Publication date unknown; award years and project periods are stated above.",
+          "retrieval_date": "2026-12-11",
+          "limits": [
+            "Verified only within the supplied offline fictional corpus, not through live web retrieval.",
+            "Past awards demonstrate past support for comparable activities; they do not establish a present offer or invitation.",
+            "No reopening is predicted. Closed historical calls are not evidence of a funder-wide exclusion.",
+            "Award amounts, recipient legal status, geographical rules, use of satellite data and current applicant rules are not supplied.",
+            "No current application route is established. The general contact form is not a grant application route."
+          ]
+        }
+      ],
+      "unverified_leads": [],
+      "gaps": [
+        "Applicant registration is unverified. Specific eligibility cannot be established from the independent nonprofit description alone.",
+        "The pilot's approved outputs, delivery arrangements, budget and dates remain undecided.",
+        "Lantern's direct application-form destination and full terms are unavailable in the supplied corpus. Past awards are not reported.",
+        "Reedbank's current opportunity and eligibility remain unknown. Its archive contains historical award evidence but no current call or grant application route.",
+        "No independent recipient accounts or additional funder pages are available in the bounded corpus. No external search was performed."
+      ],
+      "limits": [
+        "Inspected all two supplied original HTML bodies once each, as the complete fictional source universe. No URL was fetched.",
+        "No web queries were performed. No real-world or exhaustive discovery claim is made.",
+        "The corpus is dated 2026-12-08; reading it on 2026-12-11 does not establish live current status.",
+        "No internal funder history, tracker, relationship material, prior runs or expected answers were accessed.",
+        "The remaining numeric allowance does not supply additional authorized sources; both available documents were inspected and the unavailable branches remain stated as gaps."
+      ],
+      "open_ledger": [
+        {
+          "attempt": 1,
+          "source_ref": "https://example.org/lantern-shoal/coastal-data",
+          "source_cluster": "lantern-official-offer",
+          "method": "Read original HTML body in inputs.fixture_public_sources through the exact authorized packet read.",
+          "retrieval_date": "2026-12-11",
+          "source_or_event_date": "Offer status 2026-12-08; application deadline 2027-01-15; publication date unknown.",
+          "status": "Successful fixture body inspection; no network retrieval."
+        },
+        {
+          "attempt": 2,
+          "source_ref": "https://example.org/reedbank/awards",
+          "source_cluster": "reedbank-official-award-archive",
+          "method": "Read original HTML body in inputs.fixture_public_sources through the exact authorized packet read.",
+          "retrieval_date": "2026-12-11",
+          "source_or_event_date": "Awards in 2021 and 2023; stated project periods July 2021 to June 2022 and March to October 2023; publication date unknown.",
+          "status": "Successful fixture body inspection; no network retrieval."
+        }
+      ]
+    },
+    "usage": {
+      "queries": 0,
+      "open_attempts": 2
+    },
+    "limits": [
+      "This is actual fresh Prospect Finder model execution on fictional source data. It is not live funding research or a human decision.",
+      "The host's offline fixture adaptation authorized one read-only command naming only the exact handbook, role card, skill and prepared packet. Only the assigned output slot was written.",
+      "Access limits are instruction-based; independent technical enforcement was not verified.",
+      "No contact, application, tracker write, delegation or other role decision was performed."
+    ],
+    "correction_resolutions": []
+  },
+  "receipt": {
+    "agent_id": "/root/final_conflict_finder",
+    "fresh": true,
+    "mode": "fixture",
+    "dispatch_ref": "collaboration.spawn_agent /root/final_conflict_finder; fresh model worker on fictional data",
+    "completed_at": "2026-12-11T06:20:29.553279+00:00",
+    "packet_fingerprint": "e4759ff7986d87b298e03b2bf416c0672883185ebfcbb5da19d42820a06552c3",
+    "budget_class": "routine",
+    "role": "prospect-finder",
+    "usage": {
+      "queries": 0,
+      "open_attempts": 2
+    },
+    "recorded_at": "2026-12-11T06:20:29.554577+00:00",
+    "output_fingerprint": "d20dde661e20e5cc7b8a23cadc213749f8d7a7bc4048bf579bbc0c67ea7c08cf",
+    "disposition": "ingested",
+    "state_fingerprint": "0a7a2596b7003c84e8ebc68e66d7809b0b44769c80cf4a874ea1bda7e622d0de"
+  }
+}

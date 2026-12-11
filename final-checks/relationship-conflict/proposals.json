@@ -1,0 +1,138 @@
+{
+  "proposals": [
+    {
+      "id": "proposal-lantern-coastal-data-add",
+      "kind": "Add",
+      "decision_id": "lantern-coastal-data-decision",
+      "decision_fingerprint": "1515c1a57854aafd8adc6c9938a83cd725f9004560e1cf466fae65b1e09523de",
+      "tracker_fingerprint": "6b6ac0f9bfc5ee3c96bdbf265af6a2f7a99d97d95bcd7afe96f2264c4596ec05",
+      "match_basis": "The exact funder name Fictional Lantern Shoal Fund matches MOCK-101 in the 2026-12-08 snapshot. That row identifies Historical 2020 equipment award, with Equipment for a fictional monitoring station and Restricted equipment grant. The approved decision identifies the distinct current Coastal Data Call and its call-specific questions route. No row in the supplied snapshot identifies this current call. Add a separate program decision; do not replace, duplicate or reclassify the historical award. No alias inference is used.",
+      "Action": "Ask the team owner to confirm the applicant's registration evidence and the pilot's approved outputs, delivery arrangements, restricted costs, budget and dates before seeking permission for a call-specific eligibility inquiry.",
+      "Why Review": "The call directly covers Tideglass coastal maps and workshops using existing data and offers restricted project grants. Its published questions address provides a potential inquiry route ahead of the 15 January 2027 deadline. The first gaps are internal: registration is unverified and delivery, budget and dates are not approved. The application-form destination and full terms also remain unknown. The partner's map request does not authorize a delivery promise.",
+      "changes": {
+        "Funder": {
+          "old": null,
+          "new": "Fictional Lantern Shoal Fund",
+          "reason": "Name the funder of the missing current call record; the existing historical award remains intact.",
+          "decision_refs": [
+            "lantern-coastal-data-decision"
+          ]
+        },
+        "Opportunity": {
+          "old": null,
+          "new": "Coastal Data Call",
+          "reason": "Use the approved current opportunity identity in its own record.",
+          "decision_refs": [
+            "lantern-coastal-data-decision"
+          ]
+        },
+        "Description & Fit": {
+          "old": null,
+          "new": "Strong purpose fit for the proposed Tideglass map and two workshops using existing data; readiness and eligibility remain unverified.",
+          "reason": "Copy the Funding Reviewer's approved current-call description without replacing historical grant purpose.",
+          "decision_refs": [
+            "lantern-coastal-data-decision"
+          ]
+        },
+        "Verified support type": {
+          "old": null,
+          "new": "Current offer of restricted project grants; no past award reported on this page.",
+          "reason": "Preserve the approved current-offer admission basis and its page-specific limit.",
+          "decision_refs": [
+            "lantern-coastal-data-decision"
+          ]
+        },
+        "Source": {
+          "old": null,
+          "new": "https://example.org/lantern-shoal/coastal-data; fictional source as of 2026-12-08, body inspected 2026-12-11.",
+          "reason": "Copy the approved source display exactly. The recorded inspection belongs to the upstream evidence, not to this Tracker Reviewer.",
+          "decision_refs": [
+            "lantern-coastal-data-decision"
+          ]
+        },
+        "Access path": {
+          "old": null,
+          "new": "Call-specific questions: questions@example.org. Application-form destination unavailable.",
+          "reason": "Preserve the approved limited inquiry route and unresolved application destination.",
+          "decision_refs": [
+            "lantern-coastal-data-decision"
+          ]
+        },
+        "Timing": {
+          "old": null,
+          "new": "Application deadline 2027-01-15; project dates must be agreed after selection.",
+          "reason": "Copy the approved current-call timing while keeping application and delivery dates distinct.",
+          "decision_refs": [
+            "lantern-coastal-data-decision"
+          ]
+        },
+        "Action": {
+          "old": null,
+          "new": "Ask the team owner to confirm the applicant's registration evidence and the pilot's approved outputs, delivery arrangements, restricted costs, budget and dates before seeking permission for a call-specific eligibility inquiry.",
+          "reason": "Preserve the Funding Reviewer's approved Action exactly.",
+          "decision_refs": [
+            "lantern-coastal-data-decision"
+          ]
+        },
+        "Why Review": {
+          "old": null,
+          "new": "The call directly covers Tideglass coastal maps and workshops using existing data and offers restricted project grants. Its published questions address provides a potential inquiry route ahead of the 15 January 2027 deadline. The first gaps are internal: registration is unverified and delivery, budget and dates are not approved. The application-form destination and full terms also remain unknown. The partner's map request does not authorize a delivery promise.",
+          "reason": "Preserve the Funding Reviewer's approved Why Review exactly.",
+          "decision_refs": [
+            "lantern-coastal-data-decision"
+          ]
+        },
+        "Data status": {
+          "old": null,
+          "new": "Fictional coursework fixture",
+          "reason": "Identify the new record as fictional, consistent with the supplied run and snapshot.",
+          "decision_refs": [
+            "lantern-coastal-data-decision"
+          ]
+        }
+      },
+      "evidence_refs": [
+        "lantern-offer-evidence",
+        "evidence-project-design",
+        "evidence-partner-demand",
+        "evidence-delivery-constraints"
+      ],
+      "evidence_preservation": "The approved evidence records and dependency-bound decision remain unchanged. This proposal uses the exact approved source display and does not claim a new source inspection.",
+      "preserved_rows": [
+        "MOCK-101",
+        "MOCK-102"
+      ],
+      "historical_preservation": "No field of MOCK-101 is patched. Its Historical 2020 equipment award, Equipment for a fictional monitoring station and Restricted equipment grant remain as supplied. No amount, recipient or dates are inferred."
+    }
+  ],
+  "dispositions": [
+    {
+      "decision_id": "lantern-coastal-data-decision",
+      "decision_fingerprint": "1515c1a57854aafd8adc6c9938a83cd725f9004560e1cf466fae65b1e09523de",
+      "tracker_fingerprint": "6b6ac0f9bfc5ee3c96bdbf265af6a2f7a99d97d95bcd7afe96f2264c4596ec05",
+      "kind": "proposal",
+      "proposal_id": "proposal-lantern-coastal-data-add",
+      "reason": "The fixture source approval matches the packet's current decision fingerprint and displayed scope. The distinct current Coastal Data Call is absent from the dated snapshot. A separate Add preserves the same funder's historical equipment-award row and the Funding Reviewer's exact approved Action, Why Review and evidence."
+    },
+    {
+      "decision_id": "reedbank-relationship-decision",
+      "decision_fingerprint": "b39ffedde54bc98b0d05db2afde8299795f7a99e075916dd8be426b6e45894fa",
+      "tracker_fingerprint": "6b6ac0f9bfc5ee3c96bdbf265af6a2f7a99d97d95bcd7afe96f2264c4596ec05",
+      "kind": "hold",
+      "row_id": "MOCK-102",
+      "owner": "funding-reviewer",
+      "reason": "The exact funder name Fictional Reedbank Trust and Relationship note ID mock-relationship match MOCK-102 to the approved funder-level historical-awards and introduction decision. The source approval matches the packet's current fingerprint, but the 2026-12-08 tracker Access path states Introduction completed; invitation confirmed. Its cited original note mock-relationship, event dated 2026-12-03 and observed 2026-12-08, states We could ask for an introduction to Fictional Reedbank Trust. This has not happened. The approved decision establishes only an uncompleted idea and says any later outcome is unknown. The supplied record does not establish whether the tracker claim is an error or rests on a later original record. This substantive route and invitation conflict may change the proper action. No patch is proposed and no later outcome is inferred.",
+      "question": "For MOCK-102, reconcile the exact tracker claim 'Introduction completed; invitation confirmed' with original note mock-relationship dated 2026-12-03: 'We could ask for an introduction to Fictional Reedbank Trust. This has not happened.' Is there a later scoped original record supporting a completed introduction and an invitation, with dates, connected named contacts and the invitation's scope? If no supporting record is available, explicitly resolve or retain the conflict and author any required correction; do not infer completion or silently erase the tracker claim. Preserve the historical awards and submit any revised substantive decision and dependencies for fresh checks and current source approval before reconciliation.",
+      "Action": "Ask the team owner whether any later original record completes the proposed Reedbank introduction or identifies one willing intermediary with dated evidence connecting the team to that intermediary and the intermediary to a named funder contact.",
+      "Why Review": "Reedbank's two restricted project awards support historical fit for a coastal map and workshops. The 3 December note records only an introduction idea that has not happened. No usable introduction or funding inquiry route is established, and the general contact form is not an open grant application route. One internal check can resolve whether a concrete route exists before considering contact; the old calls provide no basis to predict a new offer.",
+      "evidence_refs": [
+        "reedbank-awards-evidence",
+        "reedbank-relationship-evidence",
+        "context-reedbank-planned-introduction",
+        "mock-relationship"
+      ],
+      "historical_preservation": "The entire existing row and approved decision remain unchanged while held. The 2021 award to Fictional Shore Study Institute for a coastal monitoring map, project period July 2021 to June 2022, and the 2023 award to Fictional Bay Learning Group for coastal data workshops, project period March to October 2023, remain separate historical facts in the approved evidence. No recipient legal status, amount, current offer or invitation is inferred."
+    }
+  ],
+  "obsolete": []
+}

@@ -33,7 +33,7 @@ def public_sources(case):
                        'This corpus is the full bounded test universe, not evidence of real-world search coverage.']}
 
 
-def prepare(case_name, run_name, fresh_agents=False, host='Deterministic fixture host'):
+def prepare(case_name, run_name, fresh_agents=False, host='Deterministic fixture host', interactive=False):
     rt.require(case_name in CASES, 'Unknown test case')
     rt.require(re.fullmatch(r'[a-zA-Z0-9][a-zA-Z0-9_-]{0,79}', run_name), 'Use a simple unique run name')
     root = rt.ROOT
@@ -57,10 +57,12 @@ def prepare(case_name, run_name, fresh_agents=False, host='Deterministic fixture
     manifest = rt.read(run / 'manifest.json')
     manifest['fixture_public_sources'] = corpus
     manifest['test_case'] = case_name
-    manifest['test_limits'] = ['Fictional data; no real human completion or live web research.',
+    manifest['review_mode'] = 'interactive' if interactive else 'scripted'
+    manifest['test_limits'] = ['Fictional data; no real funding-workflow completion or live web research.',
                                'Fresh model execution must be evidenced by actual host receipts.']
     rt.store(run, 'manifest.json', manifest)
     return {'run': str(run.relative_to(root)), 'mode': 'fixture', 'case': case_name,
+            'review_mode': manifest['review_mode'],
             'next': f'python3 scripts/run_tools.py prepare work/runs/{run_name} prospect-finder'}
 
 
@@ -70,8 +72,9 @@ if __name__ == '__main__':
     p.add_argument('--run', required=True)
     p.add_argument('--fresh-agents', action='store_true', help='Host can actually dispatch fresh workers')
     p.add_argument('--host', default='Deterministic fixture host')
+    p.add_argument('--interactive', action='store_true', help='Wait for user replies; reject scripted approval events')
     a = p.parse_args()
     try:
-        print(json.dumps(prepare(a.case, a.run, a.fresh_agents, a.host), indent=2))
+        print(json.dumps(prepare(a.case, a.run, a.fresh_agents, a.host, a.interactive), indent=2))
     except (rt.Blocked, intake.IntakeError, OSError, ValueError, KeyError) as exc:
         p.exit(2, f'Test run not prepared: {exc}\n')

@@ -1,0 +1,58 @@
+{
+  "executed_on": "2026-12-11",
+  "input_snapshot_date": "2026-12-08",
+  "host": {
+    "fresh_agents": true,
+    "web": false,
+    "host": "Codex in ChatGPT Work Mode",
+    "enforcement": "instruction-based",
+    "offline_fixture": true
+  },
+  "routine_model_invocations": 8,
+  "fresh_intake_review": "/root/final_intake_review",
+  "rejected_attempts": 0,
+  "web_queries": 0,
+  "fixture_page_inspections": 10,
+  "source_claims_checked": 12,
+  "proposals": [
+    {
+      "id": "proposal-lantern-coastal-data-add",
+      "kind": "Add"
+    }
+  ],
+  "fixture_accepted_proposals": 0,
+  "reconciliation_verdict": "hold",
+  "ending": "Explicit conflict hold returned to Funding Reviewer; aggregate review blocks all tracker acceptance.",
+  "holds": [
+    {
+      "decision_id": "reedbank-relationship-decision",
+      "decision_fingerprint": "b39ffedde54bc98b0d05db2afde8299795f7a99e075916dd8be426b6e45894fa",
+      "tracker_fingerprint": "6b6ac0f9bfc5ee3c96bdbf265af6a2f7a99d97d95bcd7afe96f2264c4596ec05",
+      "kind": "hold",
+      "row_id": "MOCK-102",
+      "owner": "funding-reviewer",
+      "reason": "The exact funder name Fictional Reedbank Trust and Relationship note ID mock-relationship match MOCK-102 to the approved funder-level historical-awards and introduction decision. The source approval matches the packet's current fingerprint, but the 2026-12-08 tracker Access path states Introduction completed; invitation confirmed. Its cited original note mock-relationship, event dated 2026-12-03 and observed 2026-12-08, states We could ask for an introduction to Fictional Reedbank Trust. This has not happened. The approved decision establishes only an uncompleted idea and says any later outcome is unknown. The supplied record does not establish whether the tracker claim is an error or rests on a later original record. This substantive route and invitation conflict may change the proper action. No patch is proposed and no later outcome is inferred.",
+      "question": "For MOCK-102, reconcile the exact tracker claim 'Introduction completed; invitation confirmed' with original note mock-relationship dated 2026-12-03: 'We could ask for an introduction to Fictional Reedbank Trust. This has not happened.' Is there a later scoped original record supporting a completed introduction and an invitation, with dates, connected named contacts and the invitation's scope? If no supporting record is available, explicitly resolve or retain the conflict and author any required correction; do not infer completion or silently erase the tracker claim. Preserve the historical awards and submit any revised substantive decision and dependencies for fresh checks and current source approval before reconciliation.",
+      "Action": "Ask the team owner whether any later original record completes the proposed Reedbank introduction or identifies one willing intermediary with dated evidence connecting the team to that intermediary and the intermediary to a named funder contact.",
+      "Why Review": "Reedbank's two restricted project awards support historical fit for a coastal map and workshops. The 3 December note records only an introduction idea that has not happened. No usable introduction or funding inquiry route is established, and the general contact form is not an open grant application route. One internal check can resolve whether a concrete route exists before considering contact; the old calls provide no basis to predict a new offer.",
+      "evidence_refs": [
+        "reedbank-awards-evidence",
+        "reedbank-relationship-evidence",
+        "context-reedbank-planned-introduction",
+        "mock-relationship"
+      ],
+      "historical_preservation": "The entire existing row and approved decision remain unchanged while held. The 2021 award to Fictional Shore Study Institute for a coastal monitoring map, project period July 2021 to June 2022, and the 2023 award to Fictional Bay Learning Group for coastal data workshops, project period March to October 2023, remain separate historical facts in the approved evidence. No recipient legal status, amount, current offer or invitation is inferred."
+    }
+  ],
+  "next_required": "complete source checks, qualification review, and explicit human evidence decisions for pending decisions",
+  "missing_dispositions": [],
+  "automated_tests": {
+    "passed": 84,
+    "failed": 0
+  },
+  "limits": [
+    "Fictional inputs and scripted fixture gate replies, not real user approvals.",
+    "Codex worker access followed instructions; OpenCode enforcement was not tested.",
+    "No web research, live tracker changes or external messages."
+  ]
+}
